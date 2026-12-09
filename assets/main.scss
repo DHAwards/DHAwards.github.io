@@ -17,7 +17,7 @@
 /* every nested level */
 .dh-menu li ul {
   display: none; position: absolute; top: 100%; left: 0; min-width: 220px;
-  background: $background-color; border: 1px solid $grey-light;
+  background: $background-color; border: 1px solid $grey-color-light;
   box-shadow: 0 3px 8px rgba(0,0,0,.12); z-index: 100; line-height: 1.4; padding: 4px 0;
 }
 .dh-menu li ul li { display: block; position: relative; margin: 0; }
