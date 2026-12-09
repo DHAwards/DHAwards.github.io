@@ -1,0 +1,17 @@
+{%- comment -%} Recursive: renders one <li> per menu entry, and a nested <ul> for children (any depth). {%- endcomment -%}
+{%- for item in include.items -%}
+  {%- assign u = item.url -%}
+  {%- if u and u contains '://' -%}{%- else -%}{%- assign u = u | relative_url -%}{%- endif -%}
+  <li{% if item.children %} class="has-children"{% endif %}>
+    {%- if item.url -%}
+    <a href="{{ u }}">{{ item.title }}</a>
+    {%- else -%}
+    <span class="menu-label" tabindex="0">{{ item.title }}</span>
+    {%- endif -%}
+    {%- if item.children -%}
+    <ul>
+      {%- include menu-items.html items=item.children -%}
+    </ul>
+    {%- endif -%}
+  </li>
+{%- endfor -%}

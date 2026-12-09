@@ -1,0 +1,13 @@
+<header class="site-header" role="banner">
+  <div class="wrapper">
+    <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+
+    <nav class="dh-nav" aria-label="Main menu">
+      <input type="checkbox" id="dh-nav-trigger" class="dh-nav-trigger" />
+      <label for="dh-nav-trigger" class="dh-nav-toggle">&#9776; Menu</label>
+      <ul class="dh-menu">
+        {%- include menu-items.html items=site.data.menu -%}
+      </ul>
+    </nav>
+  </div>
+</header>

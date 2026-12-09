@@ -1,0 +1,164 @@
+---
+id: 1898
+title: 'DH Awards 2025 Voting'
+date: '2026-03-21T18:14:56+00:00'
+author: James-C
+excerpt: ''
+layout: page
+guid: 'http://dhawards.org/?page_id=1898'
+---
+
+Please vote for the following resources in the DH Awards 2025. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [http://dhawards.org/dhawards2025/faqs/](/dhawards2025/faqs/) for more information. We *are* sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
+
+**Note:** Nominations are not filtered for quality and resources may self-nominate. If you own the resource and there are errors in your title or URL please email james at dhawards.org and we will correct these.
+
+**Voting will be open until 2026-04-17**
+
+## DH DATA VISUALIZATION (e.g. a visualization of DH data)
+
+- Arthur Schnitzler Briefe: <https://schnitzler-briefe.acdh.oeaw.ac.at/statistiken.html>
+- Digital Ghosts exhibition: <https://inspace.ed.ac.uk/digital-ghosts/>
+- Gallicagram — An ngram viewer for French press and heritage corpora: <https://www.gallicagram.com/>
+- Hidden Incidents of Pet Food: Why is the incident data hidden, and why are those lives forgotten like ghosts?: <https://hidden-incidents-of-pet-food.com/>
+- Hong Kong Pop Culture Map (香港流行文化地圖): <https://digital.lib.hkbu.edu.hk/culture-map/>
+- Onassis Foundation Visualizations: The Alexandria of C.P. Cavafy (map): <https://cavafy-map.onassis.org/>, C.P. Cavafy (timeline): <https://cavafy-timeline.onassis.org/>, and Aristotle Onassis (timeline): <https://asonassis-timeline.onassis.org/timeline>
+- Senfl's World: <https://senfls-world.humap.site/map>
+- The Distinctiveness of Party Manifestos Visualized: <https://www.rubenros.nl/partijtaal>
+- Thiep 3D: <https://thiep3d.univ-littoral.fr/>
+- Tracing Early Digital Art: <https://tracingdigital.art/>
+- Visualization on Lee Yonggang's Diary during the final months of the War of Resistance in 1945: <https://digitalhumanities.hkust.edu.hk/leeyonggang-diary/map_1945>
+- Vystavka1896 goda (Выставка 1896 года): <https://gis.flexatel.xyz/viewer/20b5b827-42c1-4d8c-8277-6003fa1922ce>
+- Word Rain: <https://wordrain.org/>
+
+## DH DATASET OR MODEL (e.g. a corpus of texts, table of data, model, or similar used for DH research)
+
+- Ancient-Chinese-Translation-Dataset:[ https://github.com/chowshelly101-jpg/Ancient-Chinese-Translation-Dataset/tree/main](%20https://github.com/chowshelly101-jpg/Ancient-Chinese-Translation-Dataset/tree/main)
+- Digital Reconstruction and Comparative Platform for the Yunjing: <https://yunjing-new.onrender.com>
+- FicSim: A Dataset for Multi-Faceted Semantic Similarity in Long-Form Fiction: <https://aclanthology.org/2025.findings-emnlp.1375/>
+- Heritage – Semantic Tools and Interoperability Survey: <https://h-setis.cnr.it/>
+- Historia del internet y la Web en Colombia. Una historia a muchas voces 1988-1996 (History of the Internet and the Web in Colombia. A story told in many voices 1988-1996) : <https://historiasinternet.uniandes.edu.co/>
+- iberz: a database of Yiddish translations: <https://iberz.org>
+- Journal Digital Corpus: <https://zenodo.org/records/18093888> and <https://github.com/Modern36/journal_digital_corpus>
+- KPoEM (Korean Poetry Emotion Mapping) Dataset: <https://huggingface.co/datasets/AKS-DHLAB/KPoEM>
+- Ontologie: Textgenese (Ontology: Text Genesis): <http://gams.uni-graz.at/archive/objects/o:kofleraural.genontology/methods/sdef:Ontology/get>
+- Pleiades gazetteer of ancient places: <https://pleiades.stoa.org>
+- PoeTree – Poetry corpora in 11 languages: <https://poetree.org>
+- PREMOVE – A diachronic dataset of Ancient Greek and Latin annotated PREverbed MOtion VErbs: <https://doi.org/10.5281/zenodo.19183130>
+- Sappho Digital: <https://sappho-digital.com/index.html>
+- Strangers / Helpers at Home: Hong Kong Families with Foreign Domestic Workers: <https://digital.lib.hkbu.edu.hk/helper-at-home/en/home.html>
+- Time Horizons of Futuristic Fiction, *Post45 Data Collective*: <https://doi.org/10.18737/552626>
+- 水族水书文字数据库和识别平台 (Shui script database and recognition platform): <https://shuishu.ihanzi.net/>
+
+## DH RESOURCE (e.g. digital scholarly edition, archive, or repository for DH)
+
+- African American Poetry: A Digital Anthology: <https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/index>
+- A parade of Digital Humanities projects: <https://bik.sfu-kras.ru/elib/view?id=BOOK1-%D0%91%D0%91%D0%9A71/%D0%9F%20180-445824>
+- Architectural Archives of 20th century India, PAHA (Pune Architectural History Archive): <https://paha.site>
+- A three-dimensional reconstruction of Königsberg during the time of Immanuel Kant: <https://worldkant.ru/>
+- BASIRA: Books as Symbols in Renaissance Art: <https://basira.library.upenn.edu/>
+- Beowulf's Afterlives Bibliographic Database: <https://beowulf.dh.tamu.edu>
+- Black Latin American Writers in Translation (BLAWiT): <https://www.blawit.org>
+- CATALOG of DISTINCTIVE TYPE (CDT): <https://cdt.library.cmu.edu/>
+- Corpus Musicae Ottomanicae: <https://corpus-musicae-ottomanicae.de/content/index.xml?lang=en>
+- Cronicas Viesquences (Viesquences Chronicles): <https://cronicasviesquences.omeka.net/>
+- Deep Into Seoul Project: <http://deepseoul.net>
+- Dianjin: Global Image Catalogue of Ancient Chinese Book Collections: <https://guji.cckb.cn>
+- Digital Edition of the Viaje al Río de la Plata, by Ulrich Schmidel: <https://hdlab.space/viaje-al-rio-de-la-plata/>
+- デジタル源氏物語 (Digital Tale of Genji): <https://genji.dl.itc.u-tokyo.ac.jp/en>
+- Digital T\[H\]Readings \[1994–2025\]: <https://archive.mezbreezedesign.com/threadings/>
+- Elfenomeno.com: <https://www.elfenomeno.com/en/>
+- El Proyecto de la literatura puertorriqueña / The Puerto Rican Literature Project: <https://plpr.uh.edu/>
+- Equality Before the Law: An Open Educational Resource: <https://teachinglegalhistory.unl.edu/>
+- Game Poems Magazine, Issue #1: First Moves: <https://www.gamepoems.com/issue01/>
+- GAMS - Geisteswissenschaftliches Asset Management System // Humanities' Asset Management System: <https://gams.uni-graz.at/>
+- Gentlemen Prefer Blondes: A Critical Edition: <https://doi.org/10.21900/wd.13>
+- Intuition — AI-powered books for deep readers: <https://readintuition.online>
+- Invisible East Digital Corpus: <https://www.invisible-east.org/>
+- John Snow - Historical Giant in Epidemiology: <https://epi-snow.ph.ucla.edu/>
+- La écfrasis en el Libro de Alexandre: <https://gabrielcalarco.github.io/ecfrasis.alexandre/>
+- Making Marieval Indian Residential School Archival Documents Accessible Through an Inclusive Digital Archive: <https://gorgeous-blancmange-abbf90.netlify.app/>
+- Museion AI reader: <https://en.museion.me>
+- Onassis Digital Exhibitions and Virtual Library Tour: <https://exhibitions.onassis.org/> and <https://librarytour.onassis.org/>
+- Points Like A Man: The Shakespearean Breeches Performance Catalogue: <https://pointslikeaman.com>
+- Post45 Data Collective: <https://data.post45.org/>
+- Practical Necromancy for Beginners: <https://thedigitalpress.org/practical-necromancy-for-beginners/>
+- Revista digital académica Ñeatá, especializada en Semiótica, discursividad social y análisis del discurso (GESEM; SGCyT-UNNE, Argentina): <https://revistas.unne.edu.ar/index.php/nea>
+- Stolen Relations: Recovering Stories of Indigenous Enslavement in the Americas: <https://stolenrelations.org/>
+- The Atlas of Italian Digital Projects: <https://dh-atlas.github.io/>
+- The Comic Book Burnings Project: <https://storymaps.arcgis.com/stories/7deec3e3e8da4517907d266faccd2323>
+- The Virtual John Donne Project: <https://virtualdonne.chass.ncsu.edu/>
+- Treasure fo Nature and Culture\_Nanjing Museum\_Application: <https://vr.njmuseum.org.cn/index.html>
+- Viajeros del Orinoco Siglo XIX: <https://biblioteca.uniandes.edu.co/proyectos/viajeros-orinoco/index.html>
+- Цифровизация исторической памяти: виртуальная реконструкция штаба 11-й гвардейской армии (1945 года) (Digitalization of Historical Memory: A Virtual Reconstruction of the 11th Guards Army Headquarters (1945)): <http://11-ga.ru/>
+- 世界文献遗产丝绸档案数字保护与传承平台 (World Documentary Heritage Digital Protection and Inheritance Platform for Silk Archives): <http://silkmemory.dag.suzhou.com.cn/>
+
+## DH SHORT PUBLICATION (e.g. blog, article, video, on DH)
+
+- Berry, David M. Stunlaw: <https://stunlaw.blogspot.com/2025/>
+- Ciula, Arianna. 'Living well with brokenness in an inclusive research culture: what we can learn from failures and processes in a digital humanities lab', in Reframing Failure in Digital Scholarship: <https://read.uolpress.co.uk/read/316fdea1-5051-4f50-8957-afbc51342998/section/2e8944d9-ba98-4ef9-bcb8-159fa546e237#ch7>
+- Dombrowski, Quinn. 'Stop lying to yourself: Collective delusion and Digital Humanities grant funding', in Reframing Failure in Digital Scholarship: <https://read.uolpress.co.uk/read/reframing-failure-in-digital-scholarship-a56118ab-e4eb-4eb4-9dca-e8c343c6441b/section/9bbd0f75-6d96-48e2-bcc1-e8e5a6d07ce9#ch1>
+- Humphries, Mark. 'Gemini 3 Solves Handwriting Recognition and it’s a Bitter Lesson', Generative Histories: <https://generativehistory.substack.com/p/gemini-3-solves-handwriting-recognition>
+- Johnson, Natasha. 'Computing the Formal and Institutional Boundaries of Contemporary Genre and Literary Fiction', Anthology of Computers and the Humanities, Vol 3: <https://doi.org/10.63744/Ztw8stkvUjM1>
+- Meizhi, Qi. 'Selling Culture vs. Lived Reality: A Computational Analysis of Chinatown’s Language Commodification in Post- Pandemic NYT Discourse': <https://drive.google.com/file/d/14inHNCFj-k08kblQXChWl2WoFMkl0YvP/view?usp=sharing>
+- Narayan Sankaran, Aditya (et al.). 'Global beats, local tongue: studying code switching in K-pop hits on billboard charts', The 6th edition of the Computational Humanities Research (CHR): <https://hal.science/hal-05409951v1>
+- Walsh, Melanie (et al.). 'Bears Will Be Boys', The Pudding: <https://pudding.cool/2025/07/kids-books/>
+- Wermer-Colan, Alex (et al.). 'Alternative Infrastructures for Digital Equity: Community-Based Internet Access' in Critical Infrastructure Studies and Digital Humanities: <https://drive.google.com/file/d/15qDahbfbuF8j9QaDxG-pZgI5Uorjn1Vd/view>
+- Wyatt Visconti, Amanda. 'What is #DHMakes Now?', Literature Geek: <https://literaturegeek.com/2025/12/31/what-is-dhmakes-now>
+- Подрядчикова, Мария. 'Под капотом у языкового корпуса: как нейросети и NLP-библиотеки используются в НКРЯ' (Under the hood of the language corpus: how neural networks and NLP libraries are used at the RNC): <https://sysblok.ru/linguistics/pod-kapotom-u-jazykovogo-korpusa-kak-nejroseti-i-nlp-biblioteki-ispolzujutsja-v-nkrja/>
+- Пронина, Дмитрия. 'Скриптор умер, да здравствует автор! — есть ли место человеческому тексту в эпоху больших языковых моделей?' (The scriptor is dead, long live the author! – is there a place for human text in the age of large language models?), Системный Блокъ: <https://sysblok.ru/blog/blog_dmitrii_pronin/skriptor-umer-da-zdravstvuet-avtor-est-li-mesto-chelovecheskomu-tekstu-v-jepohu-bolshih-jazykovyh-modelej/>
+
+## DH TOOL OR SUITE OF TOOLS (e.g. something used to build a DH resource)
+
+- ArtVis - Art History visualized: <https://artvis.cvast.tuwien.ac.at/>
+- Multilingual Intelligent Data Processing and Knowledge Service System/多民族语言智能数据处理与知识服务系统: <http://106.12.154.220:15001/>
+- CERatosaurus - A Character Error Rate (CER) calculation tool for text comparison and analysis: <https://ceratosaurus.humanities.tools>
+- DaMSym - Tool for semantic retrieval: <https://damsym-itserr.d4science.org/>
+- Distant Viewing Explorer: <https://distantviewing.org/dvexplorer/>
+- LogosLink: <http://www.iatml.org/en/LogosLink/>
+- Mobile Open Resilient Electronic Libraries (MOREL): <https://morelrep.github.io>
+- Pandore Toolbox: <https://obtic-gpu1.mesu.sorbonne-universite.fr/pandore/>
+- Recogito Studio: <https://recogitostudio.org/>
+- RelicarIA: <https://relicaria.streamlit.app/>
+- Scholarly XML: an extension for Visual Studio Code: <https://marketplace.visualstudio.com/items?itemName=raffazizzi.sxml>
+- teiphy: A Python package to convert TEI XML collations to NEXUS, BEAST 2.7 XML, and other formats: <https://github.com/jjmccollum/teiphy>
+- TEI Publisher: <https://teipublisher.com/index.html>
+- TwoHillsLab platform for big-data textual analysis: <https://TwoHillsLab.com>
+- VULCA: <https://vulcaart.art/>
+- Xanthan: <https://xanthan-web.github.io/>
+
+## DH TRAINING MATERIALS (e.g. talks, slides, exercises, videos, or how-to guides in any form)
+
+- A series exploring how data visualization can clarify complexity—and how it can also deceive: <https://www.sysblok.ru/infographics/ne-ver-glazam-svoim-kak-masshtab-iskazhaet-dannye/>, <https://www.sysblok.ru/infographics/iskazhenie-vosprijatija-riski-ispolzovanija-3d-diagramm/> and <https://www.sysblok.ru/infographics/ostorozhno-os-obrezana-kak-nas-obmanyvajut-grafiki/>
+- Born-Digital Research in the Humanities Course (to view the course, use guest access or create a free account): <https://reshaped.sas.ac.uk/course/view.php?id=32>
+- Digital Sreda: <http://dhri.ru/projects/sreda/>
+- Illuminating the Past -- Training for low cost multispectral imaging: <https://grants.uccs.edu/illuminating-the-past/>
+- LLM-for-Ancient-Text-Coursebook: <https://github.com/chowshelly101-jpg/LLM-for-Ancient-Text-Coursebook/tree/main>
+- Nosotres Contamos: <https://nosotrescontamos.unr.edu.ar/>
+- Responsible Datasets in Context: Collaboratively Designing for Ethical Humanities Data Education: <https://www.responsible-datasets-in-context.com>
+- Как скачать весь Telegram: автоматизация выгрузки каналов с помощью Python (How to Download Entire Telegram: Automating Channel Downloads with Python): <https://sysblok.ru/courses/kak-skachat-ves-telegram-avtomatizacija-vygruzki-kanalov-s-pomoshhju-python/>
+
+## USE OF DH FOR FUN (e.g. something that uses DH for purposes of enjoyment)
+
+- At the Guggenheim: <https://webyarns.com/at/at.html>
+- A Wretched Generator: <https://electricarchaeology.ca/2025/10/22/a-wretched-generator/>
+- Carousels of NYC: <https://www.carouselsofnyc.com/>
+- DHmakes Bluesky hashtag: <https://bsky.app/profile/literaturegeek.bsky.social/feed/aaadokeexl2vo>
+- DH Vibe Coding Advent Calendar: <https://advent-calendar.humanities.tools/>
+- E-Learning Platform of Chinese Art History and 3D Paintings: <https://digital.lib.hkbu.edu.hk/history/3d-paintings/index.html>
+- Gamaikus: <https://yohannawaliya.itch.io/gamaikus>
+- HistoryScapes app: <https://historyscapes.uk/>
+- Machina Emblematica: <https://machina.rainersimon.io>
+- Pin the Tale: <https://pinthetale.co.uk/>
+- Tales from a 1493 World Map: Playing with Augmented Reality (AR): <https://library.hkust.edu.hk/ds/project/p004/map/>
+- The Mad Chef’s Bizarre Tales: A Fun Digital Humanities Project on Bear Grylls: <https://nkwuyanzu.github.io/Beye/>
+- Vanitas Lives. Immersive Experience: <https://sites.google.com/tec.mx/vanitasvive/>
+- Walking with Hall: <https://uploads.knightlab.com/storymapjs/9ce75a46676e87d25a174e399afb31e8/test-nino/index.html>
+- 《故宫三部曲》人工智能艺术大展 (The Palace Museum Trilogy: Artificial Intelligence Art Exhibition): <https://mp.weixin.qq.com/s/EGfFUAdpcz4XzWxgeYSWug>
+
+## EXPLORATION OF DH FAILURE/LIMITATIONS (e.g. an article/post on why a project failed, or problems with DH)
+
+- Not enough distinct nominations were received to run this category, however we would like to give an honorable mention to:   
+      
+    *Reframing Failure in Digital Scholarship,* ed. by Anna-Maria Sichani and Michael Donnay, University of London Press, 2025. <https://doi.org/10.63674/yrab7358>
+
+# ***[Vote Here: ](https://forms.gle/FvWp3NYs8hv1Yy9W9)*** <https://forms.gle/FvWp3NYs8hv1Yy9W9>
