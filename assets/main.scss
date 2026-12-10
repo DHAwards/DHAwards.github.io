@@ -9,7 +9,7 @@
    variables to restyle the whole site.
    ========================================================================== */
 
-$dh-width:  990px;   // overall page width. Coraline: 990px (one column / no sidebar); 770px (two column)
+$dh-width:  990px;   // overall page width
 $dh-link:   #0060ff;
 $dh-hover:  #df0000;
 $dh-text:   #333;
@@ -99,7 +99,7 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 .dh-nav ul { list-style: none; margin: 0; padding: 0; }
 .dh-nav-trigger, .dh-nav-toggle { display: none; }
 
-.dh-menu { display: flex; flex-wrap: wrap; font: bold 13px $dh-sans; text-transform: uppercase; }
+.dh-menu { display: flex; flex-wrap: wrap; font: bold 17px $dh-sans; text-transform: uppercase; }
 .dh-menu li { position: relative; margin: 0; }
 .dh-menu a, .dh-menu a:visited, .dh-menu .menu-label {
   color: #000; display: block; line-height: 2em; margin: 0 1px 0 0;
