@@ -140,3 +140,11 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 }
 
 @media print { .dh-nav { display: none !important; } }
+
+
+
+/* ---- Footer ---- */
+.site-footer { border-top: 1px solid $dh-rule; padding: 1.6em 0 1.7em; text-align: center; }
+.dh-colophon { color: $dh-grey; font-size: 12px; font-style: italic; line-height: 16px; margin: 0; }
+.dh-colophon a, .dh-colophon a:visited { color: $dh-grey; text-decoration: none; }
+.dh-colophon a:hover, .dh-colophon a:focus { color: $dh-hover; }
