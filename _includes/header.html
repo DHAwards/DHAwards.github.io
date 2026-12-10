@@ -1,6 +1,9 @@
 <header class="site-header" role="banner">
   <div class="wrapper">
     <a class="site-title" rel="author" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    {%- if site.description %}
+    <p class="site-description">{{ site.description | escape }}</p>
+    {%- endif %}
 
     <nav class="dh-nav" aria-label="Main menu">
       <input type="checkbox" id="dh-nav-trigger" class="dh-nav-trigger" />
