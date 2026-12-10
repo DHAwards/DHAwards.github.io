@@ -3,43 +3,148 @@
 ---
 @import "minima";
 
-/* ---- Dropdown menu (driven by _data/menu.yml) ---- */
-.dh-nav { float: right; line-height: 54px; }
+/* ==========================================================================
+   Styling taken from the old WordPress "Coraline" theme (dhawards.org).
+   Every value below is copied from that theme's style.css; change the
+   variables to restyle the whole site.
+   ========================================================================== */
+
+$dh-width:  990px;   // overall page width. Coraline: 990px (one column / no sidebar); 770px (two column)
+$dh-link:   #0060ff;
+$dh-hover:  #df0000;
+$dh-text:   #333;
+$dh-grey:   #888;
+$dh-rule:   #ccc;
+$dh-green:  #009900;  // heading-link hover
+$dh-sans:   "Helvetica Neue", Arial, Helvetica, "Nimbus Sans L", sans-serif;
+$dh-serif:  Georgia, "Bitstream Charter", serif;
+
+/* ---- Page, width, base text ---- */
+body {
+  background: #fff;
+  color: $dh-text;
+  font: 14px/1.7 $dh-serif;
+  padding: 0 3.8%;
+}
+.wrapper { max-width: $dh-width; margin-left: auto; margin-right: auto; padding-left: 0; padding-right: 0; }
+.page-content { padding: 0 0 30px; }
+p { margin: 0 0 1.7em; }
+strong { font-weight: bold; }
+em, i, cite { font-style: italic; }
+ul, ol { margin: 0 0 1.7em 2.5em; }
+ul { list-style: square; }
+ol { list-style-type: decimal; }
+ol ol { list-style: upper-alpha; }
+ol ol ol { list-style: lower-roman; }
+ul ul, ol ol, ul ol, ol ul { margin-bottom: 0; }
+hr { background-color: $dh-rule; border: 0; height: 1px; margin: 0 0 1.7em; }
+blockquote {
+  border: 0; color: inherit; font-size: inherit; letter-spacing: normal;
+  font-style: italic; margin: 0 30px 1.7em; padding: 0;
+}
+pre {
+  background: #f4f4f4; border: 0; border-radius: 0;
+  font: 13px "Courier 10 Pitch", Courier, monospace; line-height: 1.7;
+  margin: 0 0 1.7em; padding: 0.85em 1.7em;
+}
+code { background: none; border: 0; border-radius: 0; font: 12px Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace; padding: 0; }
+pre > code { font: inherit; }
+abbr, acronym { border-bottom: 1px dotted #666; cursor: help; }
+ins { background: #fff9c0; text-decoration: none; }
+img { max-width: 100%; height: auto; }
+
+/* ---- Links: blue, visited dark grey, red on hover ---- */
+a { color: $dh-link; text-decoration: underline; }
+a:visited { color: $dh-text; }
+a:active, a:focus, a:hover { color: $dh-hover; text-decoration: underline; }
+
+/* ---- Headings: bold sans-serif, black ---- */
+h1, h2, h3, h4, h5, h6 { font-family: $dh-sans; font-weight: bold; margin: 0 0 0.425em; text-rendering: optimizelegibility; }
+h1, h2, h3 { color: #000; }
+h1 { letter-spacing: -0.03em; }
+h1 a, h2 a, h3 a,
+h1 a:visited, h2 a:visited, h3 a:visited { color: #000; text-decoration: none; }
+h1 a:focus, h2 a:focus, h3 a:focus,
+h1 a:hover, h2 a:hover, h3 a:hover { color: $dh-green; }
+
+.post-title { font-size: 20px; letter-spacing: 0; line-height: 24px; padding: 0 0 8px; margin-bottom: 0; }
+.post-header { margin-bottom: 0; }
+.post-content { margin-top: 0.85em; }
+.post-content h1, .post-content h2 { font-size: 28px; line-height: 34px; }
+.post-content h1 { border-bottom: 1px solid $dh-rule; padding-bottom: 0.425em; }
+.post-content h3 { font-size: 1.17em; letter-spacing: 0.025em; text-transform: uppercase; }
+.post-content h4 { color: $dh-grey; font-size: 17px; font-style: italic; }
+.post-content h5 { font-size: 12px; }
+.post-content h6 { font-size: 10px; }
+
+/* ---- Tables ---- */
+table { border: 1px solid $dh-rule; border-collapse: separate; border-spacing: 0; color: inherit; margin: 0 -1px 24px 0; text-align: left; width: auto; }
+table th { background: none; border: 0; font: bold 12px/18px $dh-sans; padding: 9px 12px; text-align: left; }
+table td { border: 0; border-top: 1px solid $dh-rule; padding: 6px 12px; }
+table tr, table tr:nth-child(even) { background: none; }
+table tbody tr:nth-child(odd) td { background: #f2f7fc; }
+
+/* ---- Header: centred title and tagline, menu bar underneath ---- */
+.site-header { border: 0; min-height: 0; padding: 28px 0 28px; }
+.site-header .site-title,
+.site-header .site-title:visited,
+.site-header .site-title:hover {
+  color: #000; display: block; float: none; font: bold 36px/42px $dh-sans; letter-spacing: -0.03em;
+  margin: 0; text-align: center; text-decoration: none;
+}
+.site-description { color: #000; font: 18px $dh-sans; margin: 0 0 9px; text-align: center; }
+
+/* ---- Menu (driven by _data/menu.yml; markup in _includes/header.html) ---- */
+.dh-nav { border-top: 1px solid $dh-rule; clear: both; float: none; padding-top: 1px; width: 100%; }
 .dh-nav ul { list-style: none; margin: 0; padding: 0; }
-.dh-nav a, .dh-nav .menu-label { color: $text-color; text-decoration: none; cursor: pointer; }
-.dh-nav a:hover { text-decoration: underline; }
 .dh-nav-trigger, .dh-nav-toggle { display: none; }
 
-.dh-menu > li { display: inline-block; position: relative; margin-left: 18px; }
-.dh-menu > li.has-children > a::after,
-.dh-menu > li.has-children > .menu-label::after { content: " \25BE"; font-size: 0.8em; }
-
-/* every nested level */
-.dh-menu li ul {
-  display: none; position: absolute; top: 100%; left: 0; min-width: 220px;
-  background: $background-color; border: 1px solid $grey-color-light;
-  box-shadow: 0 3px 8px rgba(0,0,0,.12); z-index: 100; line-height: 1.4; padding: 4px 0;
+.dh-menu { display: flex; flex-wrap: wrap; font: bold 13px $dh-sans; text-transform: uppercase; }
+.dh-menu li { position: relative; margin: 0; }
+.dh-menu a, .dh-menu a:visited, .dh-menu .menu-label {
+  color: #000; display: block; line-height: 2em; margin: 0 1px 0 0;
+  padding: 0.25em 1em 0; text-decoration: none; cursor: pointer;
 }
-.dh-menu li ul li { display: block; position: relative; margin: 0; }
-.dh-menu li ul li > a, .dh-menu li ul li > .menu-label { display: block; padding: 6px 14px; white-space: nowrap; }
-.dh-menu li ul li.has-children > a::after,
-.dh-menu li ul li.has-children > .menu-label::after { content: " \25B8"; float: right; margin-left: 12px; }
-/* sub-menus open to the right of their parent */
-.dh-menu li ul li > ul { top: -5px; left: 100%; }
 
-.dh-menu li:hover > ul,
-.dh-menu li:focus-within > ul { display: block; }
+/* drop-downs: black panels, any depth; each deeper level opens to the right */
+.dh-menu ul {
+  background: #000; box-shadow: 0 3px 3px rgba(0, 0, 0, 0.2); display: none;
+  font-weight: normal; left: 0; min-width: 180px; position: absolute; text-transform: none;
+  top: 100%; width: max-content; z-index: 99999;
+}
+.dh-menu ul ul { left: 100%; top: 0; }
+.dh-menu ul a, .dh-menu ul a:visited, .dh-menu ul .menu-label {
+  background: #000; color: #eee; line-height: 1em; margin: 0; padding: 0.66em 0.5em 0.5em 1em; white-space: nowrap;
+}
+.dh-menu li:hover > ul, .dh-menu li:focus-within > ul { display: block; }
 
-/* narrow screens: hamburger, everything shown as an indented list */
+/* hover / focus / current page */
+.dh-menu li:hover > a, .dh-menu li:focus-within > a, .dh-menu li:hover > .menu-label,
+.dh-menu li.current > a, .dh-menu li.ancestor > a,
+.dh-menu li:hover > a:visited, .dh-menu li.current > a:visited, .dh-menu li.ancestor > a:visited {
+  background: #000; color: #fff;
+}
+.dh-menu ul a:hover, .dh-menu ul a:focus { background: #222; color: #fff; }
+
+/* ---- Narrow screens: "Menu" button, whole tree shown as an indented list ---- */
 @media screen and (max-width: 760px) {
-  .dh-nav { float: none; line-height: 1.5; padding-bottom: 8px; }
-  .dh-nav-toggle { display: block; cursor: pointer; padding: 10px 0; }
+  .dh-nav-toggle { color: #000; cursor: pointer; display: block; font: bold 13px $dh-sans; padding: 8px 0; text-transform: uppercase; }
   .dh-menu { display: none; }
   .dh-nav-trigger:checked ~ .dh-menu { display: block; }
-  .dh-menu > li { display: block; margin: 0; }
-  .dh-menu li ul, .dh-menu li ul li > ul {
-    display: block; position: static; border: 0; box-shadow: none; padding: 0 0 0 16px; min-width: 0;
+  .dh-menu ul, .dh-menu ul ul {
+    background: none; box-shadow: none; display: block; left: auto; min-width: 0;
+    padding-left: 1em; position: static; top: auto; width: auto;
   }
-  .dh-menu li ul li > a, .dh-menu li ul li > .menu-label { white-space: normal; padding: 3px 0; }
-  .dh-menu li.has-children > a::after, .dh-menu li.has-children > .menu-label::after { content: ""; }
+  .dh-menu ul a, .dh-menu ul a:visited, .dh-menu ul .menu-label { background: none; color: #000; padding: 0.3em 1em 0; white-space: normal; }
+  .dh-menu li:hover > a, .dh-menu li.current > a, .dh-menu li.ancestor > a { background: none; color: $dh-hover; }
 }
+
+@media print { .dh-nav { display: none !important; } }
+
+
+
+/* ---- Footer ---- */
+.site-footer { border-top: 1px solid $dh-rule; padding: 1.6em 0 1.7em; text-align: center; }
+.dh-colophon { color: $dh-grey; font-size: 12px; font-style: italic; line-height: 16px; margin: 0; }
+.dh-colophon a, .dh-colophon a:visited { color: $dh-grey; text-decoration: none; }
+.dh-colophon a:hover, .dh-colophon a:focus { color: $dh-hover; }

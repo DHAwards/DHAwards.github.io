@@ -1,8 +1,22 @@
-{%- comment -%} Recursive: renders one <li> per menu entry, and a nested <ul> for children (any depth). {%- endcomment -%}
+{%- comment -%} Recursive: renders one <li> per menu entry, and a nested <ul> for children (any depth).
+  Adds class "current" to the entry for the page being viewed and "ancestor" to entries whose URL is a parent of it. {%- endcomment -%}
 {%- for item in include.items -%}
   {%- assign u = item.url -%}
   {%- if u and u contains '://' -%}{%- else -%}{%- assign u = u | relative_url -%}{%- endif -%}
-  <li{% if item.children %} class="has-children"{% endif %}>
+  {%- assign cls = "" -%}
+  {%- if item.children -%}{%- assign cls = "has-children" -%}{%- endif -%}
+  {%- if item.url and item.url != "/" -%}
+    {%- if page.url == item.url -%}
+      {%- assign cls = cls | append: " current" -%}
+    {%- else -%}
+      {%- assign n = item.url | size -%}
+      {%- assign head = page.url | slice: 0, n -%}
+      {%- if head == item.url -%}{%- assign cls = cls | append: " ancestor" -%}{%- endif -%}
+    {%- endif -%}
+  {%- elsif item.url == "/" and page.url == "/" -%}
+    {%- assign cls = cls | append: " current" -%}
+  {%- endif -%}
+  <li class="{{ cls | strip }}">
     {%- if item.url -%}
     <a href="{{ u }}">{{ item.title }}</a>
     {%- else -%}
