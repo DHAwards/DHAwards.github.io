@@ -8,7 +8,7 @@ layout: page
 guid: 'http://dhawards.org/?page_id=1477'
 ---
 
-Please vote for the following resources from 2022 in the DH Awards 2022. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [http://dhawards.org/dhawards2022/faqs/](/dhawards2022/faqs/) for more information. We *are* sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
+Please vote for the following resources from 2022 in the DH Awards 2022. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2022/faqs/](/dhawards2022/faqs/) for more information. We *are* sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
 
 **Note:** Nominations are not filtered for quality and resources may self-nominate. If you own the resource and there are errors in your title or URL please email james at dhawards.org and we will correct these.
 

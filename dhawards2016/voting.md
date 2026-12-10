@@ -8,7 +8,7 @@ layout: page
 guid: 'http://dhawards.org/?page_id=607'
 ---
 
-Please vote for the following resources from 2016 in the DH Awards 2016. Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [http://dhawards.org/dhawards2016/faqs2016/](/dhawards2016/faqs2016/) for more information. We are sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. If there are errors in your link or title please email james at dhawards.org and we will correct these.
+Please vote for the following resources from 2016 in the DH Awards 2016. Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2016/faqs2016/](/dhawards2016/faqs2016/) for more information. We are sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. If there are errors in your link or title please email james at dhawards.org and we will correct these.
 
 ### Best Use of DH for Fun
 

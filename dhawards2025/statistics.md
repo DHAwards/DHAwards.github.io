@@ -14,29 +14,23 @@ As part of **DH Awards 2025** we collected a variety of statistics. These includ
 
 Nominations are removed if they are duplicates of something already nominated (most common), are not in any way loosely 'DH', the nominations committee can't find any sign of update/release/modification that year, or if the resource owner requests to be removed. Also they may be removed if it is behind a paywall or members of the public can not get access to it.  Mostly, however, it is duplicates, and indeed, people confusing nominating with voting.
 
-<figure class="wp-block-table">
-
 | Nominations Submitted | 150 |
 |---|---|
 | Nominations Accepted | 120 |
 
-</figure>## Ballot Statistics
+## Ballot Statistics
 
 Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted 3 or more times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already.
-
-<figure class="wp-block-table">
 
 | Ballots Submitted |  1919 |
 |---|---|
 | Ballots Accepted | 1883 |
 
-</figure>## Optional Statistics on Nomination / Voting Form
+## Optional Statistics on Nomination / Voting Form
 
 ### Gender
 
 The nomination and voting form asked "(Optional) What is your current gender identity?" and instead of limiting it to a small set of choices of Male/Female/Other we gave multiple standard gender identities and related categories and enabled people to select more than one. The question was optional and there was no requirement to answer it.
-
-<figure class="wp-block-table">
 
 | **Gender** | **Nominations** | **Voting** |
 |---|---|---|
@@ -72,13 +66,11 @@ The nomination and voting form asked "(Optional) What is your current gender ide
 | Transgender, Non-binary |  | 1 |
 | Genderfluid, Other, I do not wish to answer (you do not have to, this question is optional), Male, Non-binary | 1 |  |
 
-</figure><span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
 
 Those making nominations and voting were also asked "(Optional) Current country of residence?". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
 **Note:** For disputed areas I've tried to use use 3-letter code where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
-
-<figure class="wp-block-table">
 
 | Country Codes | Nominations | Voting |
 |---|---|---|
@@ -135,12 +127,16 @@ Those making nominations and voting were also asked "(Optional) Current country 
 | VEN |  | 2 |
 | ZAF |  | 3 |
 
-</figure>### Professions
+### Professions
 
 In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a truly normalised list isn't useful, but some basic orthographic tidying has been undertaken, so a word cloud shows some predictable professions leading significantly. The comparison is case insensitive and removing all punctuation.
 
 #### **Nominators:** 
 
-<figure class="wp-block-image size-large">[![Word Cloud of nominator's professions](/assets/uploads/2026/04/image-1024x431.png)](/assets/uploads/2026/04/image.png)</figure>#### **Voters:** 
+[![Word Cloud of nominator's professions](/assets/uploads/2026/04/image-1024x431.png)](/assets/uploads/2026/04/image.png)
 
-<figure class="wp-block-image size-large">[![Word cloud of voters professions](/assets/uploads/2026/04/image-1-1024x609.png)](/assets/uploads/2026/04/image-1.png)</figure>If you make use of any of these statistics we'd appreciate it if you got in touch.
+#### **Voters:** 
+
+[![Word cloud of voters professions](/assets/uploads/2026/04/image-1-1024x609.png)](/assets/uploads/2026/04/image-1.png)
+
+If you make use of any of these statistics we'd appreciate it if you got in touch.

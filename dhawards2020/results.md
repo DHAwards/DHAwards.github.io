@@ -14,7 +14,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Best DH Blog Post or Series of Posts
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-blog.png)](/assets/uploads/2021/03/DHAwards2020-blog.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-blog.png)](/assets/uploads/2021/03/DHAwards2020-blog.png)
 
 - **Winner:**  Ticha Project, 2020 Blog Series <http://ticha.haverford.edu/en/updates/>
 - **1st Runner Up:**  Reviews in Digital Humanities <https://reviewsindh.pubpub.org/>
@@ -34,7 +34,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Best DH Data Visualization
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-viz.png)](/assets/uploads/2021/03/DHAwards2020-viz.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-viz.png)](/assets/uploads/2021/03/DHAwards2020-viz.png)
 
 - **Winner:** COVID19 Cartography <https://rodighiero.github.io/COVID-19/>
 - **1st Runner Up:** Tudor Networks [http://tudornetworks.net](http://tudornetworks.net/)
@@ -54,7 +54,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Best DH Dataset
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-dataset.png)](/assets/uploads/2021/03/DHAwards2020-dataset.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-dataset.png)](/assets/uploads/2021/03/DHAwards2020-dataset.png)
 
 - **Winner:** Newspaper Navigator Dataset <https://news-navigator.labs.loc.gov/>
 - **1st Runner Up:** The Index of Digital Humanities Conferences <http://dh-abstracts.library.cmu.edu/>
@@ -74,7 +74,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Best DH tool or Suite of Tools
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-tool.png)](/assets/uploads/2021/03/DHAwards2020-tool.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-tool.png)](/assets/uploads/2021/03/DHAwards2020-tool.png)
 
 - **Winner:** Documentos y colecciones especiales - Red de bibliotecas del Banco de la República <https://www.banrepcultural.org/visor-colecciones/>
 - **1st Runner Up:** Old English Online <https://oldenglish.info/>
@@ -95,7 +95,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Best Exploration of DH Failure/Limitations
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-fail.png)](/assets/uploads/2021/03/DHAwards2020-fail.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-fail.png)](/assets/uploads/2021/03/DHAwards2020-fail.png)
 
 - **Winner:** History, Digitized <https://hist-digitized.netlify.app/>
 - **1st Runner Up:** Fading Away… The challenge of sustainability in digital studies <http://www.digitalhumanities.org/dhq/vol/14/3/000484/000484.html>
@@ -108,7 +108,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Best Use of DH for Fun
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-fun.png)](/assets/uploads/2021/03/DHAwards2020-fun.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-fun.png)](/assets/uploads/2021/03/DHAwards2020-fun.png)
 
 - **Winner:** Climatophosis by Yohanna Joseph Waliya <https://projects.cah.ucf.edu/mediaartsexhibits/ClimatesOfChange/Waliya/waliya.html>
 - **1st Runner Up:** Animal Crossing: New Digital Humanities <https://digitalhumanities.stanford.edu/acndh>
@@ -125,7 +125,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Best Use of DH for Public Engagement
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-public.png)](/assets/uploads/2021/03/DHAwards2020-public.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-public.png)](/assets/uploads/2021/03/DHAwards2020-public.png)
 
 - **Winner:** The Resemblage Project <https://resemblageproject.ca/>
 - **1st Runner Up:** Wabash Medievalists <https://sites.google.com/view/wabashmedievalists/>
@@ -161,7 +161,7 @@ The winners of the DH Awards 2020 are as follows. Once duplicates were removed, 
 
 ### Special Category: Best DH Response to COVID-19
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-COVID19.png)](/assets/uploads/2021/03/DHAwards2020-COVID19.png)</figure>
+[![](/assets/uploads/2021/03/DHAwards2020-COVID19.png)](/assets/uploads/2021/03/DHAwards2020-COVID19.png)
 
 - **Winner:** Digital Pedagogy in the Humanities <https://digitalpedagogy.hcommons.org/>
 - **1st Runner Up:** Twitter Conference “DH in the Time of Virus” <https://www.dariah.eu/2020/05/07/reflections-on-the-twitter-conference-dh-in-the-time-of-virus/>

@@ -8,4 +8,4 @@ layout: page
 guid: 'http://dhawards.org/?page_id=417'
 ---
 
-You want to go to: [http://dhawards.org/dhawards2014/voting/](/dhawards2014/voting/) Sorry.
+You want to go to: [/dhawards2014/voting/](/dhawards2014/voting/) Sorry.

@@ -14,29 +14,23 @@ As part of **DH Awards 2024** we collected a variety of statistics. These includ
 
 Nominations are removed if they are duplicates of something already nominated (most common), are not in any way loosely 'DH', the nominations committee can't find any sign of update/release/modification that year, or if the resource owner requests to be removed. Also they may be removed if it is behind a paywall or members of the public can not get access to it.  Mostly, however, it is duplicates, and indeed, people confusing nominating with voting.
 
-<figure class="wp-block-table">
-
 | Nominations Submitted | 94 |
 |---|---|
 | Nominations Accepted |  88 |
 
-</figure>## Ballot Statistics
+## Ballot Statistics
 
 Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 or 3 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted over 3 times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already.
-
-<figure class="wp-block-table">
 
 | Ballots Submitted |  1573 |
 |---|---|
 | Ballots Accepted | 1522 |
 
-</figure>## Optional Statistics on Nomination / Voting Form
+## Optional Statistics on Nomination / Voting Form
 
 ### Gender
 
 The nomination and voting form asked "What is your gender? (Optional)" and instead of limiting it to a small set of choices of Male/Female/Other we gave multiple standard gender identities and related categories and enabled people to select more than one. The question was optional and there was no requirement to answer it.
-
-<figure class="wp-block-table">
 
 | **Gender** | **Nominations** | **Voting** |
 |---|---|---|
@@ -59,13 +53,11 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 | Male, Female |  | 1 |
 | Female, Non-binary | 1 |  |
 
-</figure><span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
 **Note:** For disputed areas I've tried to use use 3-letter code where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
-
-<figure class="wp-block-table">
 
 | Country Code | Nominations | Voting |
 |---|---|---|
@@ -118,12 +110,16 @@ Those making nominations and voting were also asked "What is your current countr
 | YEM |  | 2 |
 | ZAF |  | 1 |
 
-</figure>### Professions
+### Professions
 
 In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a normalised list isn't useful, but a word cloud shows some predictable professions leading significantly. The comparison is case insensitive, and removing all punctuation and spaces.
 
 #### **Nominators:** 
 
-<figure class="wp-block-image size-large is-style-default">[![Word cloud of nominators](/assets/uploads/2025/04/Screenshot-from-2025-04-10-14-49-48-1024x689.png)](/assets/uploads/2025/04/Screenshot-from-2025-04-10-14-49-48.png)</figure>#### **Voters:** 
+[![Word cloud of nominators](/assets/uploads/2025/04/Screenshot-from-2025-04-10-14-49-48-1024x689.png)](/assets/uploads/2025/04/Screenshot-from-2025-04-10-14-49-48.png)
 
-<figure class="wp-block-image size-large">[![Word cloud of vots](/assets/uploads/2025/04/Screenshot-from-2025-04-10-15-09-22-1024x449.png)](/assets/uploads/2025/04/Screenshot-from-2025-04-10-15-09-22.png)</figure>If you make use of any of these statistics we'd appreciate it if you got in touch.
+#### **Voters:** 
+
+[![Word cloud of vots](/assets/uploads/2025/04/Screenshot-from-2025-04-10-15-09-22-1024x449.png)](/assets/uploads/2025/04/Screenshot-from-2025-04-10-15-09-22.png)
+
+If you make use of any of these statistics we'd appreciate it if you got in touch.

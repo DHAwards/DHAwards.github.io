@@ -14,7 +14,7 @@ The winners of the DH Awards 2022 are as follows. Once duplicates were removed, 
 
 ## BEST DH DATA VISUALIZATION (e.g. a visualization of DH data)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2023/04/DHAwards2022-viz.png)](/assets/uploads/2023/04/DHAwards2022-viz.png)</figure>
+[![](/assets/uploads/2023/04/DHAwards2022-viz.png)](/assets/uploads/2023/04/DHAwards2022-viz.png)
 
 - **Winner:** TravellersMap – <https://travellersmap.gr/>
 - **1st Runner Up:** Virtual St Paul’s Cathedral Project – <https://vpcathedral.chass.ncsu.edu/>
@@ -40,7 +40,7 @@ The winners of the DH Awards 2022 are as follows. Once duplicates were removed, 
 
 ## BEST DH DATASET (e.g. a corpus of texts, table of data, or similar used for DH research)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2023/04/DHAwards2022-dataset.png)](/assets/uploads/2023/04/DHAwards2022-dataset.png)</figure>
+[![](/assets/uploads/2023/04/DHAwards2022-dataset.png)](/assets/uploads/2023/04/DHAwards2022-dataset.png)
 
 - **Winner:** TravelTrails – [https://traveltrails.gr](https://traveltrails.gr/)
 - **1st Runner Up:** About Libraries – <https://www.aboutlibraries.gr/libraries/>
@@ -72,7 +72,7 @@ The winners of the DH Awards 2022 are as follows. Once duplicates were removed, 
 
 ## BEST DH SHORT PUBLICATION (e.g. blog, article, video, on DH)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2023/04/DHAwards2022-shortPub.png)](/assets/uploads/2023/04/DHAwards2022-shortPub.png)</figure>
+[![](/assets/uploads/2023/04/DHAwards2022-shortPub.png)](/assets/uploads/2023/04/DHAwards2022-shortPub.png)
 
 - **Winner:** Afromexart – <https://afromexart.com/>
 - **1st Runner Up:** SARS in Asia – <https://dsprojects.lib.cuhk.edu.hk/en/projects/hist4702-2223-project/>
@@ -100,7 +100,7 @@ The winners of the DH Awards 2022 are as follows. Once duplicates were removed, 
 
 ## BEST DH TOOL OR SUITE OF TOOLS (e.g. something used to build a DH resource)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2023/04/DHAwards2022-tool.png)](/assets/uploads/2023/04/DHAwards2022-tool.png)</figure>
+[![](/assets/uploads/2023/04/DHAwards2022-tool.png)](/assets/uploads/2023/04/DHAwards2022-tool.png)
 
 - **Winner:** Story Map Building and Visualising Tool (SMBVT) – <https://dlnarratives.eu/tool.html>
 - **1st Runner Up:** GoTriple – [https://GoTriple.eu](https://gotriple.eu/)
@@ -128,7 +128,7 @@ The winners of the DH Awards 2022 are as follows. Once duplicates were removed, 
 
 ## BEST DH TRAINING MATERIALS (e.g. talks, slides, exercises, videos, or how-to guides in any form)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2023/04/DHAwards2022-trainingmaterials.png)](/assets/uploads/2023/04/DHAwards2022-trainingmaterials.png)</figure>
+[![](/assets/uploads/2023/04/DHAwards2022-trainingmaterials.png)](/assets/uploads/2023/04/DHAwards2022-trainingmaterials.png)
 
 - **Winner:** The Programming Historian – <http://programminghistorian.org/>
 - **1st Runner Up:** Mmmonk Workshop ‘Reuse of IIIF images in education and research’ – <https://www.mmmonk.be/en/about-iiif/workshops>
@@ -148,7 +148,7 @@ The winners of the DH Awards 2022 are as follows. Once duplicates were removed, 
 
 ## BEST USE OF DH FOR FUN (e.g. something that uses DH for purposes of enjoyment)
 
-<figure class="wp-block-image">![](blob:http://dhawards.org/88083e28-2429-45a1-bc28-eb5f97903084)</figure>
+[![](/assets/uploads/2023/04/DHAwards2022-fun.png)](/assets/uploads/2023/04/DHAwards2022-fun.png)
 
 - **Winner:** Hidden Cities Apps – [https://hiddencities.eu](https://hiddencities.eu/)
 - **1st Runner Up:** Ötzit! – <https://eurac.itch.io/oetzit>

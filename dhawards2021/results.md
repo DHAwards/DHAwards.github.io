@@ -14,7 +14,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### BEST EXPLORATION OF DH FAILURE/LIMITATIONS (e.g. an article/post on why a project failed, or problems with DH)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-fail.png)](/assets/uploads/2022/03/DHAwards2021-fail.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-fail.png)](/assets/uploads/2022/03/DHAwards2021-fail.png)
 
 - **Winner: "DH and the Climate Crisis" Manifesto <https://dhc-barnard.github.io/dhclimate/>**
 - **1st Runner Up:** "Are We There Yet? Diversity and Mobility in the Digital Humanities." by Nabeel Siddiqui <https://nabeelsiddiqui.net/digital-projects/are-we-there-yet-diversity-and-mobility-in-the-digital-humanities/>
@@ -26,7 +26,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### BEST DH DATA VISUALIZATION (e.g. a visualization of DH data)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-viz.png)](/assets/uploads/2022/03/DHAwards2021-viz.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-viz.png)](/assets/uploads/2022/03/DHAwards2021-viz.png)
 
 - **Winner: The Battle of Hong Kong 1941: A Spatial History Project <https://digital.lib.hkbu.edu.hk/1941hkbattle/en/>**
 - **1st Runner Up:** Kitchener’s Survey of Cyprus 1878-1883. A web-based interactive historical map [https://kitchener.hua.gr](https://kitchener.hua.gr/)
@@ -48,7 +48,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### BEST USE OF DH FOR FUN (e.g. something that uses DH for purposes of enjoyment)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-fun.png)](/assets/uploads/2022/03/DHAwards2021-fun.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-fun.png)](/assets/uploads/2022/03/DHAwards2021-fun.png)
 
 - **Winner: Colorscape : Worldbuilding Thru Color, Senses and the World Around Us <https://colorscape.illestpreacha.com/>**
 - **1st Runner Up:** Rigas' Charta AR application <https://play.google.com/store/apps/details?id=com.kosmad.rigasmap>
@@ -60,7 +60,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### BEST DH DATASET (e.g. a corpus of texts, table of data, or similar used for DH research)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-dataset.png)](/assets/uploads/2022/03/DHAwards2021-dataset.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-dataset.png)](/assets/uploads/2022/03/DHAwards2021-dataset.png)
 
 - **Winner: Catalogo del Cuento Mexicano <https://www.catalogodelcuentomexicano.com/>**
 - **1st Runner Up:** Trismegistos People website <https://www.trismegistos.org/ref/>
@@ -82,7 +82,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### BEST DH SHORT PUBLICATION (e.g. blog, article, video, on DH)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-shortpub.png)](/assets/uploads/2022/03/DHAwards2021-shortpub.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-shortpub.png)](/assets/uploads/2022/03/DHAwards2021-shortpub.png)
 
 - **Winner: Ancient World Online <http://ancientworldonline.blogspot.com/2021/>**
 - **1st Runner Up:** ECHO: a journal of music, thought, and technology <https://echo.orpheusinstituut.be/article/musicians-networks-in-early-modern-venice>
@@ -101,7 +101,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### BEST DH TOOL OR SUITE OF TOOLS (e.g. something used to build a DH resource)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-tool.png)](/assets/uploads/2022/03/DHAwards2021-tool.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-tool.png)](/assets/uploads/2022/03/DHAwards2021-tool.png)
 
 - **Winner: World Historical Gazetteer [https://whgazetteer.org](https://whgazetteer.org/)**
 - **1st Runner Up:** MapReader <https://living-with-machines.github.io/MapReader/>
@@ -113,7 +113,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### BEST DH TRAINING MATERIALS (e.g. talks, slides, exercises, or how-to guides in any form)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-trainingmaterials.png)](/assets/uploads/2022/03/DHAwards2021-trainingmaterials.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-trainingmaterials.png)](/assets/uploads/2022/03/DHAwards2021-trainingmaterials.png)
 
 - **Winner: Introduction to Cultural Analytics &amp; Python <https://melaniewalsh.github.io/Intro-Cultural-Analytics/>**
 - **1st Runner Up:** Collaborative Poetry Encyclopedia <https://sites.google.com/view/wabash-poetry-encyclopedia/>
@@ -133,7 +133,7 @@ The winners of the DH Awards 2021 are as follows. Once duplicates were removed, 
 
 ### SPECIAL CATEGORY: BEST DH RESPONSE TO COVID-19 (e.g. something using DH methodologies to deal with challenges of the pandemic)
 
-<figure class="wp-block-image size-full">[![](/assets/uploads/2022/03/DHAwards2021-COVID19.png)](/assets/uploads/2022/03/DHAwards2021-COVID19.png)</figure>
+[![](/assets/uploads/2022/03/DHAwards2021-COVID19.png)](/assets/uploads/2022/03/DHAwards2021-COVID19.png)
 
 - **Winner: Crafting Communities: A Digital Humanities Resource <https://www.craftingcommunities.net/about>**
 - **1st Runner Up:** Animal Crossing: New Digital Humanities <https://digitalhumanities.stanford.edu/acndh>

@@ -14,7 +14,7 @@ The winners of the **DH Awards 2024** are as follows. Once duplicates were remov
 
 ## DH DATA VISUALIZATION (e.g. a visualization of DH data)
 
-<figure class="wp-block-image size-full">[![DH Awards Data Viz Winner](/assets/uploads/2025/04/DHAwards2024-viz.png)](/assets/uploads/2025/04/DHAwards2024-viz.png)</figure>
+[![DH Awards Data Viz Winner](/assets/uploads/2025/04/DHAwards2024-viz.png)](/assets/uploads/2025/04/DHAwards2024-viz.png)
 
 - **Winner:** From Incarceration to Repatriation: German Prisoners of War in the Soviet Union: <https://hdl.handle.net/1813/113398>
 - **1st Runner Up:** Tree and Forest Data Visualizations: <https://arvore.ilcml.com/en/main/>
@@ -32,7 +32,7 @@ The winners of the **DH Awards 2024** are as follows. Once duplicates were remov
 
 ## DH DATASET OR MODEL (e.g. a corpus of texts, table of data, model, or similar used for DH research)
 
-<figure class="wp-block-image size-full">[![DH Awards - dataset logo](/assets/uploads/2025/04/DHAwards2024-dataset.png)](/assets/uploads/2025/04/DHAwards2024-dataset.png)</figure>
+[![DH Awards - dataset logo](/assets/uploads/2025/04/DHAwards2024-dataset.png)](/assets/uploads/2025/04/DHAwards2024-dataset.png)
 
 - **Winner:** Petitioning for Freedom: <https://petitioningforfreedom.unl.edu/>
 - **1st Runner Up:** Film Programming in the USSR: A Case Study of Moscow Cinemas (1946–1955): <https://brill.com/view/journals/rdj/9/1/article-p1_007.xml>
@@ -53,7 +53,7 @@ The winners of the **DH Awards 2024** are as follows. Once duplicates were remov
 
 ## DH SHORT PUBLICATION (e.g. blog, article, video, on DH)
 
-<figure class="wp-block-image size-full">[![DH Awards Short Pub Icon](/assets/uploads/2025/04/DHAwards2024-shortPub.png)](/assets/uploads/2025/04/DHAwards2024-shortPub.png)</figure>
+[![DH Awards Short Pub Icon](/assets/uploads/2025/04/DHAwards2024-shortPub.png)](/assets/uploads/2025/04/DHAwards2024-shortPub.png)
 
 - **Winner:** Mukherjee, P. and Menon, N. “Digital Migration Infrastructure in return-writing: visualizing the migration landscape of India”, Front. Sociol. 9:1450773: <https://doi.org/10.3389/fsoc.2024.1450773>
 - **1st Runner Up:** Orekhov B. “You shall know a piece by the company it keeps. Chess plays as a data for word2vec models”, arXiv:2407.19600 \[cs.CL\]: <https://doi.org/10.48550/arXiv.2407.19600>
@@ -67,7 +67,7 @@ The winners of the **DH Awards 2024** are as follows. Once duplicates were remov
 
 ## DH TOOL OR SUITE OF TOOLS (e.g. something used to build a DH resource)
 
-<figure class="wp-block-image size-full">[![DH Awards Tools logo](/assets/uploads/2025/04/DHAwards2024-tool.png)](/assets/uploads/2025/04/DHAwards2024-tool.png)</figure>
+[![DH Awards Tools logo](/assets/uploads/2025/04/DHAwards2024-tool.png)](/assets/uploads/2025/04/DHAwards2024-tool.png)
 
 - **Winner:** Corpora: A Dataset Studio for the Digital Humanities: <https://bptarpley.github.io/corpora/>
 - **1st Runner Up:** Dédalo: <http://dedalo.dev>
@@ -84,7 +84,7 @@ The winners of the **DH Awards 2024** are as follows. Once duplicates were remov
 
 ## DH TRAINING MATERIALS (e.g. talks, slides, exercises, videos, or how-to guides in any form)
 
-<figure class="wp-block-image size-full">[![DH Awards Training Materials logo](/assets/uploads/2025/04/DHAwards2024-trainingMaterials.png)](/assets/uploads/2025/04/DHAwards2024-trainingMaterials.png)</figure>
+[![DH Awards Training Materials logo](/assets/uploads/2025/04/DHAwards2024-trainingMaterials.png)](/assets/uploads/2025/04/DHAwards2024-trainingMaterials.png)
 
 - **Winner:** Play With Your Data: <https://works.hcommons.org/records/6t6ag-2ag20>
 - **1st Runner Up:** Archaeological Data Query and Map Visualisation training material in R: <https://zenodo.org/records/11257952>
@@ -99,7 +99,7 @@ The winners of the **DH Awards 2024** are as follows. Once duplicates were remov
 
 ## DH RESOURCE (e.g. digital scholarly edition, archive, or repository for DH)
 
-<figure class="wp-block-image size-full">[![DH Awards Resource Logo](/assets/uploads/2025/04/DHAwards2024-resource.png)](/assets/uploads/2025/04/DHAwards2024-resource.png)</figure>
+[![DH Awards Resource Logo](/assets/uploads/2025/04/DHAwards2024-resource.png)](/assets/uploads/2025/04/DHAwards2024-resource.png)
 
 - **Winner:** Soils Museum of the Caribbean: <https://suelosdelcaribe.org/en/inicio>
 - **1st Runner Up:** Yellow Nineties 2.0: <https://cdh.rula.info/y90s-launch>
@@ -130,7 +130,7 @@ The winners of the **DH Awards 2024** are as follows. Once duplicates were remov
 
 ## USE OF DH FOR FUN (e.g. something that uses DH for purposes of enjoyment)
 
-<figure class="wp-block-image size-full">[![DH Awards Logo - fun](/assets/uploads/2025/04/DHAwards2024-fun.png)](/assets/uploads/2025/04/DHAwards2024-fun.png)</figure>
+[![DH Awards Logo - fun](/assets/uploads/2025/04/DHAwards2024-fun.png)](/assets/uploads/2025/04/DHAwards2024-fun.png)
 
 - **Winner:** Cantonese Master Challenge 廣東話達人挑戰: <https://docs.google.com/forms/d/e/1FAIpQLSftNvAKn8IwvlxxQcL8PgGEQM9qg91dghH5fjC7-Wri7dIVSA/viewform>
 - **1st Runner Up:** Slava Ukraini: <https://www.decameroncollective.com/slava-ukraini>

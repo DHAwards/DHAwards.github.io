@@ -134,4 +134,6 @@ In the optional demographic questions we ask what type of job people have. This 
 
 #### **Voters:** 
 
-<figure class="wp-block-image size-large">[![](/assets/uploads/2021/03/DHAwards2020-professions-voters-1024x665.png)](/assets/uploads/2021/03/DHAwards2020-professions-voters.png)</figure>If you make use of any of these statistics we'd appreciate it if you got in touch.
+[![](/assets/uploads/2021/03/DHAwards2020-professions-voters-1024x665.png)](/assets/uploads/2021/03/DHAwards2020-professions-voters.png)
+
+If you make use of any of these statistics we'd appreciate it if you got in touch.

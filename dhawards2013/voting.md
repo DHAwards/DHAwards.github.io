@@ -8,7 +8,7 @@ layout: page
 guid: 'http://dhawards.org/?page_id=262'
 ---
 
-Please for the the following resources of 2013 for the DH Awards 2013. Have a look over the resources in each category and then fill out the form linked to at the bottom of the the page in order to vote.  For frequently asked questions please see [http://dhawards.org/dhawards2013/faqs2013/](/dhawards2013/faqs2013/ "Frequently Asked Questions 2013").<a id="nonEng"></a>
+Please for the the following resources of 2013 for the DH Awards 2013. Have a look over the resources in each category and then fill out the form linked to at the bottom of the the page in order to vote.  For frequently asked questions please see [/dhawards2013/faqs2013/](/dhawards2013/faqs2013/ "Frequently Asked Questions 2013").<a id="nonEng"></a>
 
 # VOTING NOW CLOSED
 
