@@ -50,7 +50,7 @@
   children:
     - title: "Call For Nominations"
       url: "/dhawards2025/nominations/"
-    children:
+      children:
       - title: "Chinese – Simplified"
         url: "/dhawards2025/nominations/nominations-chinese-simplified/"
       - title: "Chinese – Traditional"
