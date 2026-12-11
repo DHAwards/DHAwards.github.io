@@ -15,6 +15,7 @@ $dh-text:      #333;
 $dh-grey:      #888;
 $dh-rule:      #ccc;
 $dh-green:     #009900; // heading-link hover
+$dh-menu-hover: $dh-link; // bright highlight for the menu item under the pointer / keyboard focus
 $dh-sans:      "Helvetica Neue", Arial, Helvetica, "Nimbus Sans L", sans-serif;
 $dh-serif:     Georgia, "Bitstream Charter", serif;
 
@@ -118,17 +119,38 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 }
 .dh-menu ul ul { left: 100%; top: 0; }
 .dh-menu ul a, .dh-menu ul a:visited, .dh-menu ul .menu-label {
-  background: #000; color: #eee; line-height: 1.2em; margin: 0; padding: 0.66em 0.75em 0.55em 1em; white-space: nowrap;
+  background: #000; color: #ccc; line-height: 1.2em; margin: 0; padding: 0.66em 0.75em 0.55em 1em; white-space: nowrap;
 }
 .dh-menu li:hover > ul, .dh-menu li:focus-within > ul { display: block; }
 
-/* hover / focus / current page */
+/* open / current page: the parent of an open drop-down and the current page stay dark ... */
 .dh-menu li:hover > a, .dh-menu li:focus-within > a, .dh-menu li:hover > .menu-label,
 .dh-menu li.current > a, .dh-menu li.ancestor > a,
 .dh-menu li:hover > a:visited, .dh-menu li.current > a:visited, .dh-menu li.ancestor > a:visited {
   background: #000; color: #fff;
 }
-.dh-menu ul a:hover, .dh-menu ul a:focus { background: #222; color: #fff; }
+/* ... but the item actually under the pointer (or with keyboard focus) is bright, so it stands out
+   from everything else in the menu. Change $dh-menu-hover at the top of this file to alter the colour. */
+.dh-menu li > a:hover, .dh-menu li > a:hover:visited, .dh-menu li > a:focus, .dh-menu li > a:focus:visited,
+.dh-menu li > .menu-label:hover, .dh-menu li > .menu-label:focus {
+  background: $dh-menu-hover; color: #fff;
+}
+
+/* arrows showing that an item has a sub-menu: ▾ on the top bar, ▸ inside drop-downs.
+   Drawn with borders so they look the same in every browser; no menu.yml change needed
+   (menu-items.html already adds class "has-children" to every parent). */
+.dh-menu li.has-children > a::after, .dh-menu li.has-children > .menu-label::after {
+  border-bottom: 0; border-left: 0.3em solid transparent; border-right: 0.3em solid transparent;
+  border-top: 0.38em solid currentColor; content: ""; display: inline-block;
+  margin-left: 0.55em; vertical-align: 0.12em;
+}
+.dh-menu ul li.has-children > a, .dh-menu ul li.has-children > .menu-label {
+  align-items: center; display: flex; justify-content: space-between;
+}
+.dh-menu ul li.has-children > a::after, .dh-menu ul li.has-children > .menu-label::after {
+  border-bottom: 0.32em solid transparent; border-left: 0.38em solid currentColor;
+  border-right: 0; border-top: 0.32em solid transparent; margin-left: 1.5em; vertical-align: baseline;
+}
 
 /* ---- Narrow screens: "Menu" button, whole tree shown as an indented list ---- */
 @media screen and (max-width: 760px) {
@@ -149,6 +171,8 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
   }
   .dh-menu ul a, .dh-menu ul a:visited, .dh-menu ul .menu-label { background: none; color: #000; padding: 0.5em 0.75em; white-space: normal; }
   .dh-menu li:hover > a, .dh-menu li.current > a, .dh-menu li.ancestor > a { background: none; color: $dh-hover; }
+  .dh-menu li.has-children > a::after, .dh-menu li.has-children > .menu-label::after { display: none; }
+  .dh-menu ul li.has-children > a, .dh-menu ul li.has-children > .menu-label { display: block; }
 }
 
 @media print { .dh-nav { display: none !important; } }
