@@ -5,49 +5,53 @@
 
 /* ==========================================================================
    Styling taken from the old WordPress "Coraline" theme (dhawards.org).
-   Every value below is copied from that theme's style.css; change the
-   variables to restyle the whole site.
    ========================================================================== */
 
-$dh-width:  990px;   // overall page width
-$dh-link:   #0060ff;
-$dh-hover:  #df0000;
-$dh-text:   #333;
-$dh-grey:   #888;
-$dh-rule:   #ccc;
-$dh-green:  #009900;  // heading-link hover
-$dh-sans:   "Helvetica Neue", Arial, Helvetica, "Nimbus Sans L", sans-serif;
-$dh-serif:  Georgia, "Bitstream Charter", serif;
+$dh-width:     990px;   // overall page width
+$dh-base-size: 18px;    // comfortable modern reading size (up from 14px)
+$dh-link:      #0060ff;
+$dh-hover:     #df0000;
+$dh-text:      #333;
+$dh-grey:      #888;
+$dh-rule:      #ccc;
+$dh-green:     #009900; // heading-link hover
+$dh-sans:      "Helvetica Neue", Arial, Helvetica, "Nimbus Sans L", sans-serif;
+$dh-serif:     Georgia, "Bitstream Charter", serif;
+
+/* ---- Box-sizing & mobile text inflation guard ---- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
 
 /* ---- Page, width, base text ---- */
 body {
   background: #fff;
   color: $dh-text;
-  font: 14px/1.7 $dh-serif;
+  font: #{$dh-base-size}/1.65 $dh-serif;
+  margin: 0;
   padding: 0 3.8%;
 }
 .wrapper { max-width: $dh-width; margin-left: auto; margin-right: auto; padding-left: 0; padding-right: 0; }
 .page-content { padding: 0 0 30px; }
-p { margin: 0 0 1.7em; }
+p { margin: 0 0 1.5em; }
 strong { font-weight: bold; }
 em, i, cite { font-style: italic; }
-ul, ol { margin: 0 0 1.7em 2.5em; }
+ul, ol { margin: 0 0 1.5em 2.2em; }
 ul { list-style: square; }
 ol { list-style-type: decimal; }
 ol ol { list-style: upper-alpha; }
 ol ol ol { list-style: lower-roman; }
 ul ul, ol ol, ul ol, ol ul { margin-bottom: 0; }
-hr { background-color: $dh-rule; border: 0; height: 1px; margin: 0 0 1.7em; }
+hr { background-color: $dh-rule; border: 0; height: 1px; margin: 0 0 1.5em; }
 blockquote {
   border: 0; color: inherit; font-size: inherit; letter-spacing: normal;
-  font-style: italic; margin: 0 30px 1.7em; padding: 0;
+  font-style: italic; margin: 0 30px 1.5em; padding: 0;
 }
 pre {
   background: #f4f4f4; border: 0; border-radius: 0;
-  font: 13px "Courier 10 Pitch", Courier, monospace; line-height: 1.7;
-  margin: 0 0 1.7em; padding: 0.85em 1.7em;
+  font: 15px "Courier 10 Pitch", Courier, monospace; line-height: 1.6;
+  margin: 0 0 1.5em; max-width: 100%; overflow-x: auto; padding: 0.85em 1.2em;
 }
-code { background: none; border: 0; border-radius: 0; font: 12px Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace; padding: 0; }
+code { background: none; border: 0; border-radius: 0; font: 0.88em Monaco, Consolas, "Andale Mono", "DejaVu Sans Mono", monospace; padding: 0; }
 pre > code { font: inherit; }
 abbr, acronym { border-bottom: 1px dotted #666; cursor: help; }
 ins { background: #fff9c0; text-decoration: none; }
@@ -67,20 +71,20 @@ h1 a:visited, h2 a:visited, h3 a:visited { color: #000; text-decoration: none; }
 h1 a:focus, h2 a:focus, h3 a:focus,
 h1 a:hover, h2 a:hover, h3 a:hover { color: $dh-green; }
 
-.post-title { font-size: 30px; letter-spacing: 0; line-height: 24px; padding: 0 0 8px; margin-bottom: 0; }
+.post-title { font-size: 34px; letter-spacing: 0; line-height: 1.2; padding: 0 0 8px; margin-bottom: 0; }
 .post-header { margin-bottom: 0; }
-.post-content { margin-top: 0.85em; }
-.post-content h1, .post-content h2 { font-size: 28px; line-height: 34px; }
+.post-content { margin-top: 0.85em; overflow-wrap: break-word; }
+.post-content h1, .post-content h2 { font-size: 30px; line-height: 1.25; }
 .post-content h1 { border-bottom: 1px solid $dh-rule; padding-bottom: 0.425em; }
-.post-content h3 { font-size: 1.17em; letter-spacing: 0.025em; text-transform: uppercase; }
-.post-content h4 { color: $dh-grey; font-size: 17px; font-style: italic; }
-.post-content h5 { font-size: 12px; }
-.post-content h6 { font-size: 10px; }
+.post-content h3 { font-size: 1.15em; letter-spacing: 0.025em; text-transform: uppercase; }
+.post-content h4 { color: $dh-grey; font-size: 20px; font-style: italic; }
+.post-content h5 { font-size: 16px; }
+.post-content h6 { font-size: 14px; }
 
 /* ---- Tables ---- */
-table { border: 1px solid $dh-rule; border-collapse: separate; border-spacing: 0; color: inherit; margin: 0 -1px 24px 0; text-align: left; width: auto; }
-table th { background: none; border: 0; font: bold 12px/18px $dh-sans; padding: 9px 12px; text-align: left; }
-table td { border: 0; border-top: 1px solid $dh-rule; padding: 6px 12px; }
+table { border: 1px solid $dh-rule; border-collapse: separate; border-spacing: 0; color: inherit; display: block; margin: 0 0 24px; max-width: 100%; overflow-x: auto; text-align: left; width: fit-content; }
+table th { background: none; border: 0; font: bold 15px/20px $dh-sans; padding: 10px 14px; text-align: left; }
+table td { border: 0; border-top: 1px solid $dh-rule; padding: 8px 14px; }
 table tr, table tr:nth-child(even) { background: none; }
 table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 
@@ -89,10 +93,10 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 .site-header .site-title,
 .site-header .site-title:visited,
 .site-header .site-title:hover {
-  color: #000; display: block; float: none; font: bold 36px/42px $dh-sans; letter-spacing: -0.03em;
+  color: #000; display: block; float: none; font: bold 40px/46px $dh-sans; letter-spacing: -0.03em;
   margin: 0; text-align: center; text-decoration: none;
 }
-.site-description { color: #000; font: 18px $dh-sans; margin: 0 0 9px; text-align: center; }
+.site-description { color: #000; font: 20px $dh-sans; margin: 0 0 9px; text-align: center; }
 
 /* ---- Menu (driven by _data/menu.yml; markup in _includes/header.html) ---- */
 .dh-nav { border-top: 1px solid $dh-rule; clear: both; float: none; padding-top: 1px; width: 100%; }
@@ -114,7 +118,7 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 }
 .dh-menu ul ul { left: 100%; top: 0; }
 .dh-menu ul a, .dh-menu ul a:visited, .dh-menu ul .menu-label {
-  background: #000; color: #eee; line-height: 1em; margin: 0; padding: 0.66em 0.5em 0.5em 1em; white-space: nowrap;
+  background: #000; color: #eee; line-height: 1.2em; margin: 0; padding: 0.66em 0.75em 0.55em 1em; white-space: nowrap;
 }
 .dh-menu li:hover > ul, .dh-menu li:focus-within > ul { display: block; }
 
@@ -128,23 +132,29 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 
 /* ---- Narrow screens: "Menu" button, whole tree shown as an indented list ---- */
 @media screen and (max-width: 760px) {
-  .dh-nav-toggle { color: #000; cursor: pointer; display: block; font: bold 13px $dh-sans; padding: 8px 0; text-transform: uppercase; }
+  .site-header .site-title,
+  .site-header .site-title:visited,
+  .site-header .site-title:hover { font-size: 30px; line-height: 1.2; }
+  .post-title { font-size: 28px; }
+  blockquote { margin-left: 16px; margin-right: 16px; }
+  ul, ol { margin-left: 1.4em; }
+
+  .dh-nav-toggle { color: #000; cursor: pointer; display: block; font: bold 15px $dh-sans; padding: 12px 0; text-transform: uppercase; }
   .dh-menu { display: none; }
   .dh-nav-trigger:checked ~ .dh-menu { display: block; }
+  .dh-menu a, .dh-menu a:visited, .dh-menu .menu-label { line-height: 1.4; padding: 0.55em 0.5em; }
   .dh-menu ul, .dh-menu ul ul {
     background: none; box-shadow: none; display: block; left: auto; min-width: 0;
     padding-left: 1em; position: static; top: auto; width: auto;
   }
-  .dh-menu ul a, .dh-menu ul a:visited, .dh-menu ul .menu-label { background: none; color: #000; padding: 0.3em 1em 0; white-space: normal; }
+  .dh-menu ul a, .dh-menu ul a:visited, .dh-menu ul .menu-label { background: none; color: #000; padding: 0.5em 0.75em; white-space: normal; }
   .dh-menu li:hover > a, .dh-menu li.current > a, .dh-menu li.ancestor > a { background: none; color: $dh-hover; }
 }
 
 @media print { .dh-nav { display: none !important; } }
 
-
-
 /* ---- Footer ---- */
 .site-footer { border-top: 1px solid $dh-rule; padding: 1.6em 0 1.7em; text-align: center; }
-.dh-colophon { color: $dh-grey; font-size: 12px; font-style: italic; line-height: 16px; margin: 0; }
+.dh-colophon { color: $dh-grey; font-size: 14px; font-style: italic; line-height: 1.4; margin: 0; }
 .dh-colophon a, .dh-colophon a:visited { color: $dh-grey; text-decoration: none; }
 .dh-colophon a:hover, .dh-colophon a:focus { color: $dh-hover; }
