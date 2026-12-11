@@ -66,7 +66,7 @@ The nomination and voting form asked "(Optional) What is your current gender ide
 | Transgender, Non-binary |  | 1 |
 | Genderfluid, Other, I do not wish to answer (you do not have to, this question is optional), Male, Non-binary | 1 |  |
 
-<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+### Countries
 
 Those making nominations and voting were also asked "(Optional) Current country of residence?". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
