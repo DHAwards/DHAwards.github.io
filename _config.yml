@@ -2,3 +2,11 @@ title: Digital Humanities Awards
 description: Highlighting Resources in Digital Humanities
 theme: minima
 permalink: pretty
+url: "https://dhawards.github.io"
+baseurl: ""
+lang: en
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md

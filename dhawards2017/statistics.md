@@ -1,11 +1,8 @@
 ---
-id: 681
 title: 'DH Awards 2017 – Statistics'
 date: '2018-03-02T19:54:32+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=681'
 ---
 
 As part of DH Awards 2017 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. In addition we collected a variety of statistics through standard use of Google Analytics.
@@ -147,4 +144,4 @@ As part of DH Awards 2017 we collected a variety of statistics. These included o
 | ZW | 16 |  |
 | **Totals:** | **2967** | **48** |
 
- <span style="color: #444444;"> If you make use of any of these statistics we'd appreciate it if you got in touch.</span>
+  If you make use of any of these statistics we'd appreciate it if you got in touch.

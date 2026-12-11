@@ -1,11 +1,8 @@
 ---
-id: 1319
 title: 'DH Awards 2021 – Frequently Asked Questions'
 date: '2021-12-20T12:37:45+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1319'
 ---
 
 ### NOMINATIONS
@@ -86,7 +83,7 @@ guid: 'http://dhawards.org/?page_id=1319'
 
 - **How does this relate to the official award given by this or that DH organisation?**
 
-> **It doesn't.** <span style="text-decoration: underline;">The DH Awards are **not** affiliated in **any** way with **any** specific DH organisation or institution</span>. We respect the work they do in assessing the quality of DH work and awarding its excellence. The DH Awards are not in competition with these more official awards -- just an open DH awareness activity. Something can be nominated in multiple contests.
+> **It doesn't.** The DH Awards are **not** affiliated in **any** way with **any** specific DH organisation or institution. We respect the work they do in assessing the quality of DH work and awarding its excellence. The DH Awards are not in competition with these more official awards -- just an open DH awareness activity. Something can be nominated in multiple contests.
 
 - **Can I vote for my own resource/project/work?**
 

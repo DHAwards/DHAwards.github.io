@@ -1,11 +1,8 @@
 ---
-id: 686
 title: 'DH Awards 2017 Voting'
 date: '2017-12-13T17:38:07+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=686'
 ---
 
 Please vote for the following resources from 2017 in the DH Awards 2017. Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2017/faqs/](/dhawards2017/faqs/) for more information. We are sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category. If there are errors in your link or title please email james at dhawards.org and we will correct these.
@@ -82,6 +79,6 @@ Please vote for the following resources from 2017 in the DH Awards 2017. Have a 
 
 - Not enough nominations received
  
- <span style="color: #3366ff; font-size: 200%;">**VOTE AT:**</span>
+ **VOTE AT:**
 
-# <span style="color: #ff0000;">**VOTING IS NOW CLOSED**</span>
+# **VOTING IS NOW CLOSED**

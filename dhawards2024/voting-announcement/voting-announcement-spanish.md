@@ -1,11 +1,9 @@
 ---
-id: 1773
 title: 'DH Awards 2024 – Voting Announcement Spanish'
 date: '2025-03-08T16:53:31+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1773'
+lang: es
 ---
 
 Los premios **DH Awards 2024** están abiertos para votaciones en: [/dhawards2024/voting/](/dhawards2024/voting/) hasta el **2025-04-04.**

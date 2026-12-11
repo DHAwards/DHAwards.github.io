@@ -1,11 +1,9 @@
 ---
-id: 895
 title: 'DH Awards 2018 – Voting Announcement Spanish'
 date: '2019-02-14T19:08:22+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=895'
+lang: es
 ---
 
 Los premios DH Awards 2018 están abiertos a las votaciones en: [/dhawards2018/voting/](/dhawards2018/voting/) hasta el **2019-03-03.**

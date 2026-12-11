@@ -1,11 +1,8 @@
 ---
-id: 93
 title: 'Frequently Asked Questions 2012'
 date: '2013-01-09T10:59:54+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=93'
 ---
 
 ### Nominations
@@ -79,7 +76,7 @@ guid: 'http://dhawards.org/?page_id=93'
 
 ### AWARDS
 
-- **<span data-mce-mark="1" style="line-height: 14px;">Is there a cash prize given with the award?</span>**
+- **Is there a cash prize given with the award?**
  
 
 > **No, absolutely not**. **We have no sponsors, no money, and provide no cash prizes.**  What you get is the honor of having won and a little icon to put on your website.
@@ -92,9 +89,9 @@ guid: 'http://dhawards.org/?page_id=93'
 -  **Do you list exactly how many votes each resource got?**
  
 
-> <span data-mce-mark="1" style="font-size: 14px; line-height: 23px;">No. We list which resources were candidates for voting on the nominations page, we list the winners in each category (and 1st and 2nd runners up),  we list the total number of ballots, and we list the number of votes cast per category. We do not list the total number of votes for any particular resource. We may make overall aggregate statistics available if requested by the DH community. </span>
+> No. We list which resources were candidates for voting on the nominations page, we list the winners in each category (and 1st and 2nd runners up),  we list the total number of ballots, and we list the number of votes cast per category. We do not list the total number of votes for any particular resource. We may make overall aggregate statistics available if requested by the DH community.
 
-- **<span style="line-height: 14px;">Where are voters from? What languages do they speak? What browsers do they use? What data do you collect from those visiting the website?</span>**
+- **Where are voters from? What languages do they speak? What browsers do they use? What data do you collect from those visiting the website?**
  
 
 > This website uses Google Analytics and so tracks a variety of usage data of the website. This data is stored anonymously and we make no use of it other than for aggregate statistics. We have released information on visits during the 2012 voting period of Countries (<http://tinyurl.com/dhawards2012-country>), Browser Language (<http://tinyurl.com/dhawards2012-language>) and Browser (<http://tinyurl.com/dhawards2012-browsers>).

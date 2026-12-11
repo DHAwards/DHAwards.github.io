@@ -1,11 +1,9 @@
 ---
-id: 827
 title: 'DH Awards 2018 – Call For Nominations (French)'
 date: '2019-01-06T21:26:32+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=827'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2018**

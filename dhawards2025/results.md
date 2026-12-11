@@ -1,11 +1,8 @@
 ---
-id: 1955
 title: 'DH Awards 2025 Results'
 date: '2026-04-19T17:28:34+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1955'
 ---
 
 The winners of the **DH Awards 2025** are as follows. Once duplicates were removed, the ballots as cast by members of the public for more than three weeks voting for one or more of the categories chose the winners. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned much more successfully than the others.
@@ -14,7 +11,7 @@ The winners of the **DH Awards 2025** are as follows. Once duplicates were remov
 
 ## DH DATA VISUALIZATION (e.g. a visualization of DH data)
 
-[![](/assets/uploads/2026/04/DHAwards2025-viz.png)](/assets/uploads/2026/04/DHAwards2025-viz.png)
+[![DH Awards 2025 winner icon for DH data visualization](/assets/uploads/2026/04/DHAwards2025-viz.png)](/assets/uploads/2026/04/DHAwards2025-viz.png)
 
 - **Winner:** Hong Kong Pop Culture Map (香港流行文化地圖): <https://digital.lib.hkbu.edu.hk/culture-map/>
 - **1st Runner Up:** Thiep 3D: <https://thiep3d.univ-littoral.fr/>
@@ -33,7 +30,7 @@ The winners of the **DH Awards 2025** are as follows. Once duplicates were remov
 
 ## DH DATASET OR MODEL (e.g. a corpus of texts, table of data, model, or similar used for DH research)
 
-[![](/assets/uploads/2026/04/DHAwards2025-dataset.png)](/assets/uploads/2026/04/DHAwards2025-dataset.png)
+[![DH Awards 2025 winner icon for DH dataset or model](/assets/uploads/2026/04/DHAwards2025-dataset.png)](/assets/uploads/2026/04/DHAwards2025-dataset.png)
 
 - **Winner:** Historia del internet y la Web en Colombia. Una historia a muchas voces 1988-1996 (History of the Internet and the Web in Colombia. A story told in many voices 1988-1996): <https://historiasinternet.uniandes.edu.co/>
 - **1st Runner Up:** Sappho Digital: <https://sappho-digital.com/index.html>
@@ -55,7 +52,7 @@ The winners of the **DH Awards 2025** are as follows. Once duplicates were remov
 
 ## DH SHORT PUBLICATION (e.g. blog, article, video, on DH)
 
-[![](/assets/uploads/2026/04/DHAwards2025-shortPub.png)](/assets/uploads/2026/04/DHAwards2025-shortPub.png)
+[![DH Awards 2025 winner icon for DH short publication](/assets/uploads/2026/04/DHAwards2025-shortPub.png)](/assets/uploads/2026/04/DHAwards2025-shortPub.png)
 
 - **Winner:** Walsh, Melanie (et al.). ‘Bears Will Be Boys’, The Pudding: <https://pudding.cool/2025/07/kids-books/>
 - **1st Runner Up:** Dombrowski, Quinn. ‘Stop lying to yourself: Collective delusion and Digital Humanities grant funding’, in Reframing Failure in Digital Scholarship: <https://read.uolpress.co.uk/read/reframing-failure-in-digital-scholarship-a56118ab-e4eb-4eb4-9dca-e8c343c6441b/section/9bbd0f75-6d96-48e2-bcc1-e8e5a6d07ce9#ch1>
@@ -73,7 +70,7 @@ The winners of the **DH Awards 2025** are as follows. Once duplicates were remov
 
 ## DH TOOL OR SUITE OF TOOLS (e.g. something used to build a DH resource)
 
-[![](/assets/uploads/2026/04/DHAwards2025-tool.png)](/assets/uploads/2026/04/DHAwards2025-tool.png)
+[![DH Awards 2025 winner icon for DH tool or suite of tools](/assets/uploads/2026/04/DHAwards2025-tool.png)](/assets/uploads/2026/04/DHAwards2025-tool.png)
 
 - **Winner:** ArtVis – Art History visualized: <https://artvis.cvast.tuwien.ac.at/>
 - **1st Runner Up:** Multilingual Intelligent Data Processing and Knowledge Service System/多民族语言智能数据处理与知识服务系统: <http://106.12.154.220:15001/>
@@ -95,7 +92,7 @@ The winners of the **DH Awards 2025** are as follows. Once duplicates were remov
 
 ## DH TRAINING MATERIALS (e.g. talks, slides, exercises, videos, or how-to guides in any form)
 
-[![](/assets/uploads/2026/04/DHAwards2025-trainingMaterials.png)](/assets/uploads/2026/04/DHAwards2025-trainingMaterials.png)
+[![DH Awards 2025 winner icon for DH training materials](/assets/uploads/2026/04/DHAwards2025-trainingMaterials.png)](/assets/uploads/2026/04/DHAwards2025-trainingMaterials.png)
 
 - **Winner:** Responsible Datasets in Context: Collaboratively Designing for Ethical Humanities Data Education: [https://www.responsible-datasets-in-context.com](https://www.responsible-datasets-in-context.com/)
 - **1st Runner Up:** Illuminating the Past — Training for low cost multispectral imaging: <https://grants.uccs.edu/illuminating-the-past/>
@@ -109,7 +106,7 @@ The winners of the **DH Awards 2025** are as follows. Once duplicates were remov
 
 ## DH RESOURCE (e.g. digital scholarly edition, archive, or repository for DH)
 
-[![](/assets/uploads/2026/04/DHAwards2025-resource.png)](/assets/uploads/2026/04/DHAwards2025-resource.png)
+[![DH Awards 2025 winner icon for DH resource](/assets/uploads/2026/04/DHAwards2025-resource.png)](/assets/uploads/2026/04/DHAwards2025-resource.png)
 
 - **Winner:** Invisible East Digital Corpus: <https://www.invisible-east.org/>
 - **1st Runner Up:** Viajeros del Orinoco Siglo XIX: <https://biblioteca.uniandes.edu.co/proyectos/viajeros-orinoco/index.html>
@@ -155,7 +152,7 @@ The winners of the **DH Awards 2025** are as follows. Once duplicates were remov
 
 ## USE OF DH FOR FUN (e.g. something that uses DH for purposes of enjoyment)
 
-[![](/assets/uploads/2026/04/DHAwards2025-fun.png)](/assets/uploads/2026/04/DHAwards2025-fun.png)
+[![DH Awards 2025 winner icon for use of DH for fun](/assets/uploads/2026/04/DHAwards2025-fun.png)](/assets/uploads/2026/04/DHAwards2025-fun.png)
 
 - **Winner:** Pin the Tale: <https://pinthetale.co.uk/>
 - **1st Runner Up:** Gamaikus: <https://yohannawaliya.itch.io/gamaikus>

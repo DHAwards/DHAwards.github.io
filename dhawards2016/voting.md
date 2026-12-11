@@ -1,11 +1,8 @@
 ---
-id: 607
 title: 'DH Awards 2016 Voting'
 date: '2017-02-09T10:58:10+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=607'
 ---
 
 Please vote for the following resources from 2016 in the DH Awards 2016. Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2016/faqs2016/](/dhawards2016/faqs2016/) for more information. We are sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. If there are errors in your link or title please email james at dhawards.org and we will correct these.
@@ -41,9 +38,8 @@ Please vote for the following resources from 2016 in the DH Awards 2016. Have a 
 - Variation selector selector for CJK character and emoji <https://747.github.io/vsselector/>
 - William Blake Archive <http://blakearchive.org>
  
-<div>### Best DH Blog Post or Series of Posts
+### Best DH Blog Post or Series of Posts
 
- </div>
 
 - A Macro-Etymological Analysis of Milton's Paradise Lost: [http://jonreeve.com/2016/07/paradise-lost-macroetymology/ ](http://jonreeve.com/2016/07/paradise-lost-macroetymology/)
 - Billets sur les réseaux / blog tag on networks: <http://www.culturelibre.ca/tag/reseaux/>
@@ -82,4 +78,4 @@ Please vote for the following resources from 2016 in the DH Awards 2016. Have a 
 
 - Not enough nominations received
  
-   <span style="color: #3366ff; font-size: 200%;">**VOTE AT:** </span> <span style="color: #3366ff; font-size: 200%;">**<span style="color: #800000;">VOTING NOW CLOSED</span> VOTING WILL BE OPEN UNTIL 2017-02-25**</span>
+   **VOTE AT:**  **VOTING NOW CLOSED VOTING WILL BE OPEN UNTIL 2017-02-25**

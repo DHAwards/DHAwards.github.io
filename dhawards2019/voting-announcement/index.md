@@ -1,11 +1,8 @@
 ---
-id: 1055
 title: 'DH Awards 2019 – Voting Announcement'
 date: '2020-02-09T17:07:14+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1055'
 ---
 
 Voting for DH Awards is open!

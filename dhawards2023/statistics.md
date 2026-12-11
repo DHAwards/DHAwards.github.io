@@ -1,11 +1,8 @@
 ---
-id: 1692
 title: 'DH Awards 2023 – Statistics'
 date: '2024-04-07T17:45:36+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1692'
 ---
 
 As part of DH Awards 2023 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
@@ -57,7 +54,7 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 | Transgender, Female | 0 | 1 |
 | Female, Other | 1 | 0 |
 
-<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+### Countries
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
@@ -134,10 +131,10 @@ In the optional demographic questions we ask what type of job people have. This 
 
 #### **Nominators:** 
 
-[![](/assets/uploads/2024/04/image-1024x452.png)](/assets/uploads/2024/04/image.png)
+[![Word cloud of nominators' professions](/assets/uploads/2024/04/image-1024x452.png)](/assets/uploads/2024/04/image.png)
 
 #### **Voters:** 
 
-[![](/assets/uploads/2024/04/image-1-1024x636.png)](/assets/uploads/2024/04/image-1.png)
+[![Word cloud of voters' professions](/assets/uploads/2024/04/image-1-1024x636.png)](/assets/uploads/2024/04/image-1.png)
 
 If you make use of any of these statistics we'd appreciate it if you got in touch.

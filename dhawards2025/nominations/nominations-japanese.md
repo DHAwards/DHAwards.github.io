@@ -1,11 +1,9 @@
 ---
-id: 1862
 title: 'DH Awards 2025 – Call For Nominations (Japanese)'
 date: '2025-12-30T18:44:57+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1862'
+lang: ja
 ---
 
 今年も開催されるデジタル人文学アウォーズ**（DH Awards）2025** では、現在推薦を受け付けております！今年のいずれかの部門で表彰されるにふさわしいと思ったデジタル人文学のリソースであれば、どの言語のものでも、ぜひご推薦してください。デジタル人文学に関心をもってもらう活動の一環として、昨年のアウォーズでは皆様からオープンに幅広く推薦していただき、一般の方々によってオープンに投票していただきました。このアウォーズは英語で運用されていますが、推薦対象は、どの言語のどんなリソースでも大丈夫です。このアウォーズは、地理、言語、会議、組織、人文学の分野のいずれにも特化しません。ただし、金銭的な表彰はありません。表彰されたという栄誉と、あなたのWebサイト用のアイコンが提供されるだけです。
@@ -35,4 +33,4 @@ guid: 'http://dhawards.org/?page_id=1862'
 
 デジタル人文学アウォーズ **2025**への推薦をするにあたっては、以下の推薦サイトにアクセスしてください。
 
-## <span style="text-decoration: underline;"><span style="color: #0000ff;">**[<mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)">NOMINATE SOMETHING HERE!</mark>](https://forms.gle/EAH5Btxp3RsLvSuB8)**</span></span>
+## **[NOMINATE SOMETHING HERE!](https://forms.gle/EAH5Btxp3RsLvSuB8)**

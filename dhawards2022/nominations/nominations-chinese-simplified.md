@@ -1,11 +1,9 @@
 ---
-id: 1459
 title: 'DH Awards 2022 – Call For Nominations (Chinese – Simplified)'
 date: '2022-12-11T17:55:28+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1459'
+lang: zh-Hans
 ---
 
 **2022**数字人文大奖(**DH Awards 2022**) 开始征求公开提名，恭请各界踊跃参与。本奖项鼓励各种形式、语言数字人文资源的提名，只要您觉得被提名的对象具有本年度任一奖项类别中获奖之潜力，即欢迎您来提名。本奖项除接受各界公开提名外，我们也将力邀对于数字人文领域有兴趣之专家学者与一般大众，以公开投票的方式，选出年度最佳的数字资源。
@@ -37,4 +35,4 @@ guid: 'http://dhawards.org/?page_id=1459'
 
 **2022**年度数字人文大奖开放提名！ 请用此窗体链接提交您的提名。
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/59Q4yPPF8xCmTSyZ9)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/59Q4yPPF8xCmTSyZ9)

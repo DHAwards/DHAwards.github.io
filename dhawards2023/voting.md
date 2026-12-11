@@ -1,11 +1,8 @@
 ---
-id: 1645
 title: 'DH Awards 2023 Voting'
 date: '2024-03-09T16:53:25+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1645'
 ---
 
 Please vote for the following resources from 2023 in the DH Awards 2023. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2023/faqs/](/dhawards2023/faqs/) for more information. We *are* sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
@@ -142,4 +139,4 @@ Please vote for the following resources from 2023 in the DH Awards 2023. Anyone 
 
 ### **VOTE AT:** 
 
-# <mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)">VOTING NOW CLOSED!!</mark>
+# VOTING NOW CLOSED!!

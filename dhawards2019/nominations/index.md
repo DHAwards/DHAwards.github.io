@@ -1,11 +1,8 @@
 ---
-id: 976
 title: 'DH Awards 2019 – Call For Nominations'
 date: '2019-12-20T16:59:13+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=976'
 ---
 
 There are translations of this page available in Chinese (Traditional and Simplified),  French, Japanese, Portuguese and Spanish (from the menu above).

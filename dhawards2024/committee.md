@@ -1,11 +1,8 @@
 ---
-id: 1724
 title: 'DH Awards 2024 – Nominations Committee'
 date: '2024-12-14T16:45:30+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1724'
 ---
 
 The **DH Awards 2024** are overseen by an international Nominations Committee of volunteers whose role it is to check that nominations are in the right category, available, are DH in some loose sense, and have had some update that year. For this year's DH Awards this consisted of:

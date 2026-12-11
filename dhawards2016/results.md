@@ -1,18 +1,15 @@
 ---
-id: 661
 title: 'DH Awards 2016 Results'
 date: '2017-02-26T18:51:09+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=661'
 ---
 
-  The winners of the DH Awards 2016 are as follows. Once ‘accidental’ (and not so accidental) duplicates of the 1726 ballots were removed there were 1652  ballots cast by members of the public over two weeks voting for one or more of the categories. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Since this is a DH awareness activity, if lots of people saw your favoured resource, <span style="text-decoration: underline;">then we all win</span>.
+  The winners of the DH Awards 2016 are as follows. Once ‘accidental’ (and not so accidental) duplicates of the 1726 ballots were removed there were 1652  ballots cast by members of the public over two weeks voting for one or more of the categories. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Since this is a DH awareness activity, if lots of people saw your favoured resource, then we all win.
 
 ## Best Use of DH For Fun
 
- [![](/assets/uploads/2017/02/DHAwards2016-fun.png)](/assets/uploads/2017/02/DHAwards2016-fun.png)
+ [![DH Awards 2016 winner icon for Best Use of DH For Fun](/assets/uploads/2017/02/DHAwards2016-fun.png)](/assets/uploads/2017/02/DHAwards2016-fun.png)
 
 - **Winner:** A Generator of Socratic Dialogues: <http://jonreeve.com/2016/10/socratic-dialogue-generator/>
 - **1st Runner Up:** Alan Bigelow's How to Rob a Bank: <http://webyarns.com/howto/howto.html>
@@ -21,7 +18,7 @@ guid: 'http://dhawards.org/?page_id=661'
 
 ## Best DH Data Visualization
 
- ![](/assets/uploads/2017/02/DHAwards2016-viz.png)
+ ![DH Awards 2016 winner icon for Best DH Data Visualization](/assets/uploads/2017/02/DHAwards2016-viz.png)
 
 - **Winner:** Peripleo - A search prototype by Pelagios Commons: <http://pelagios.org/peripleo/map>
 - **1st Runner Up:** Livingstone's 1870 Field Diary: A Multispectral Critical Edition: <http://livingstoneonline.org/spectral-imaging/livingstones-1870-field-diary>
@@ -34,7 +31,7 @@ guid: 'http://dhawards.org/?page_id=661'
 
 ## Best Use of DH For Public Engagement
 
- ![](/assets/uploads/2017/02/DHAwards2016-public.png)
+ ![DH Awards 2016 winner icon for Best Use of DH For Public Engagement](/assets/uploads/2017/02/DHAwards2016-public.png)
 
 - **Winner:** ToposText: <http://ToposText.org>
 - **1st Runner Up:** Vicente Cortés Sotelo, fotografía panorámica: <http://www.esteticas.unam.mx/vcs/>
@@ -56,7 +53,7 @@ guid: 'http://dhawards.org/?page_id=661'
 
 ## Best DH Tool or Suite of Tools
 
- ![](/assets/uploads/2017/02/DHAwards2016-tool.png)
+ ![DH Awards 2016 winner icon for Best DH Tool or Suite of Tools](/assets/uploads/2017/02/DHAwards2016-tool.png)
 
 - **Winner:** EAGLE MediaWiki: <http://www.eagle-network.eu/wiki/index.php/Main_Page>
 - **1st Runner Up:** Broken Books: <http://brokenbooks.omeka.net>
@@ -84,7 +81,7 @@ guid: 'http://dhawards.org/?page_id=661'
 
 ## Best DH Blog Post or Series of Posts
 
- ![](/assets/uploads/2017/02/DHAwards2016-blog.png)
+ ![DH Awards 2016 winner icon for Best DH Blog Post or Series of Posts](/assets/uploads/2017/02/DHAwards2016-blog.png)
 
 - **Winner:** The Programming Historian: <http://programminghistorian.org/posts/twenty-sixteen-review>
 - **1st Runner Up:** A Macro-Etymological Analysis of Milton's Paradise Lost: <http://jonreeve.com/2016/07/paradise-lost-macroetymology/>

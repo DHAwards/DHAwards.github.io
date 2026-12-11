@@ -1,11 +1,9 @@
 ---
-id: 1995
 title: 'DH Awards 2026 – Call For Nominations (Spanish)'
 date: '2026-07-20T11:52:19+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1995'
+lang: es
 ---
 
 Los premios anuales **DH Awards** lanzan su convocatoria para nominaciones del **2026**. Se pueden nominar recursos en diferentes lenguas, relacionados con las Humanidades Digitales (HD) en cualquiera de las categorías consideradas en esta convocatoria. Los **DH Awards 2026** son nominados abiertamente por la comunidad y los votos, a su vez, son abiertos al público con la intención de difundir las Humanidades Digitales fuera de la esfera académica. Aunque el idioma principal de los DH Awards es el inglés, las nominaciones se pueden hacer en cualquier otra lengua. Los premios no son específicos a regiones geográficas, lenguas, conferencias, organizaciones o áreas de las Humanidades Digitales. No existe un premio con valor monetario, se trata del honor de haber ganado y la obtención del icono para el sitio ganador.
@@ -35,4 +33,4 @@ Las categorías para los premios abiertos **DH Awards 2026** son las siguientes
 
 Las nominaciones para los **DH Awards 2026**, favor de visitar la página de nominaciones en:
 
-## <span style="text-decoration: underline;"><span style="color: #0000ff;">****<mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)"><span style="text-decoration: underline;">[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)</span></mark>****</span></span>
+## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**

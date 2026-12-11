@@ -1,11 +1,9 @@
 ---
-id: 1639
 title: 'DH Awards 2023 – Voting Announcement French'
 date: '2024-03-09T17:27:05+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1639'
+lang: fr
 ---
 
 Le vote pour les DH Awards 2023 est ouvert ici: [/dhawards2023/voting/](/dhawards2023/voting/) jusqu’au **2024-03-30**

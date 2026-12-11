@@ -1,11 +1,8 @@
 ---
-id: 596
 title: 'DH Awards 2016 – Nominations Committee'
 date: '2016-12-27T14:40:49+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=596'
 ---
 
 The **DH Awards 2016** are overseen by an international Nominations Committee consisting of:

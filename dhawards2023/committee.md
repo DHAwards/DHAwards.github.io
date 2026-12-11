@@ -1,11 +1,8 @@
 ---
-id: 1590
 title: 'DH Awards 2023 – Nominations Committee'
 date: '2023-12-16T13:12:24+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1590'
 ---
 
 The **DH Awards 2023** are overseen by an international Nominations Committee of volunteers whose role it is to check that nominations are in the right category, available, are DH in some loose sense, and have had some update that year. For this year's DH Awards this consisted of:

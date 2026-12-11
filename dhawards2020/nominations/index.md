@@ -1,11 +1,8 @@
 ---
-id: 1140
 title: 'DH Awards 2020 – Call For Nominations'
 date: '2020-12-05T17:05:04+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1140'
 ---
 
 **\[Nominations are now closed!\]**

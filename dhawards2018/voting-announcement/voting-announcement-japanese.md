@@ -1,11 +1,9 @@
 ---
-id: 893
 title: 'DH Awards 2018 – Voting Announcement Japanese'
 date: '2019-02-14T19:08:19+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=893'
+lang: ja
 ---
 
 デジタル人文学アウォーズ(DH Awards) 2018 投票

@@ -1,14 +1,11 @@
 ---
-id: 1103
 title: 'DH Awards 2019 Results'
 date: '2020-03-01T14:59:30+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1103'
 ---
 
-The winners of the DH Awards 2019 are as follows. Once duplicates were removed, the ballots as cast by members of the public over two weeks voting for one or more of the categories chose the winners. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Winners may use the icons (if they want). Since this is a DH awareness activity, if lots of people saw your favoured resource, <span style="text-decoration: underline;">then we all win! </span>
+The winners of the DH Awards 2019 are as follows. Once duplicates were removed, the ballots as cast by members of the public over two weeks voting for one or more of the categories chose the winners. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Winners may use the icons (if they want). Since this is a DH awareness activity, if lots of people saw your favoured resource, then we all win!
 
 **Note:** This year we have the unusual situation of multiple ties who received precisely the same number of votes:
 
@@ -20,14 +17,14 @@ We have listed all joint results alphabetically and they can claim to be 'Winner
 
 ## Best Exploration of DH Failure
 
-[![](/assets/uploads/2020/03/DHAwards2019-fail.png)](/assets/uploads/2020/03/DHAwards2019-fail.png)
+[![DH Awards 2019 winner icon for Best Exploration of DH Failure](/assets/uploads/2020/03/DHAwards2019-fail.png)](/assets/uploads/2020/03/DHAwards2019-fail.png)
 
 - **Winner:** Failing Gloriously and other essays (Shawn Graham) <https://thedigitalpress.org/failing-gloriously/>
 - **1st Runner Up:** Il Lavandino Johnny: or, how word2vec could have worked on the novels of Beppe Fenoglio but did not, or, why your corpus better be in English and large enough if you’re going to use word2vec! (Antonio Lenzo) <https://drive.google.com/file/d/1K9m3DPevKOFxPekh0nAJwPqiQQryPv1H/view>
 
 ## Best Use of DH For Fun
 
-[![](/assets/uploads/2020/03/DHAwards2019-fun.png)](/assets/uploads/2020/03/DHAwards2019-fun.png)
+[![DH Awards 2019 winner icon for Best Use of DH For Fun](/assets/uploads/2020/03/DHAwards2019-fun.png)](/assets/uploads/2020/03/DHAwards2019-fun.png)
 
 - **Joint Winners (alphabetically):** 
     - The Data-Sitters Club <https://datasittersclub.github.io/site/>
@@ -44,7 +41,7 @@ We have listed all joint results alphabetically and they can claim to be 'Winner
 
 ## Best DH Data Visualization
 
-[![](/assets/uploads/2020/03/DHAwards2019-viz.png)](/assets/uploads/2020/03/DHAwards2019-viz.png)
+[![DH Awards 2019 winner icon for Best DH Data Visualization](/assets/uploads/2020/03/DHAwards2019-viz.png)](/assets/uploads/2020/03/DHAwards2019-viz.png)
 
 - **Winner:** Witches – Mapping the Scottish Survey of Witchcraft Database <https://witches.is.ed.ac.uk>
 - **1st Runner Up:** Sur la piste des œuvres antiques <https://ventesdantiques.inha.fr/>
@@ -67,7 +64,7 @@ We have listed all joint results alphabetically and they can claim to be 'Winner
 
 ## Best DH Dataset
 
-[![](/assets/uploads/2020/03/DHAwards2019-dataset.png)](/assets/uploads/2020/03/DHAwards2019-dataset.png)
+[![DH Awards 2019 winner icon for Best DH Dataset](/assets/uploads/2020/03/DHAwards2019-dataset.png)](/assets/uploads/2020/03/DHAwards2019-dataset.png)
 
 - **Winner:** Romans 1by1 <http://romans1by1.com/>
 - **1st Runner Up:** Encyclopaedia Britannica <https://data.nls.uk/data/digitised-collections/encyclopaedia-britannica/>
@@ -82,7 +79,7 @@ We have listed all joint results alphabetically and they can claim to be 'Winner
 
 ## Best DH Tool or Suite of Tools
 
-[![](/assets/uploads/2020/03/DHAwards2019-tool.png)](/assets/uploads/2020/03/DHAwards2019-tool.png)
+[![DH Awards 2019 winner icon for Best DH Tool or Suite of Tools](/assets/uploads/2020/03/DHAwards2019-tool.png)](/assets/uploads/2020/03/DHAwards2019-tool.png)
 
 - **Winner:** Online Coptic Dictionary <http://coptic-dictionary.org/search.cgi>
 - **1st Runner Up:** EVT – Edition Visualisation Technology <http://evt.labcd.unipi.it/>
@@ -100,7 +97,7 @@ We have listed all joint results alphabetically and they can claim to be 'Winner
 
 ## Best DH Blog Post or Series of Posts
 
-[![](/assets/uploads/2020/03/DHAwards2019-blog.png)](/assets/uploads/2020/03/DHAwards2019-blog.png)
+[![DH Awards 2019 winner icon for Best DH Blog Post or Series of Posts](/assets/uploads/2020/03/DHAwards2019-blog.png)](/assets/uploads/2020/03/DHAwards2019-blog.png)
 
 - **Winner:** The Shiloh Project <https://shiloh-project.group.shef.ac.uk/2019/>
 - **1st Runner Up:** 01Lab (零壹Lab) <https://digitalhumanities.nju.edu.cn/publication/01lab/>
@@ -117,7 +114,7 @@ We have listed all joint results alphabetically and they can claim to be 'Winner
 
 ## Best DH Public Engagement
 
-[![](/assets/uploads/2020/03/DHAwards2019-public.png)](/assets/uploads/2020/03/DHAwards2019-public.png)
+[![DH Awards 2019 winner icon for Best DH Public Engagement](/assets/uploads/2020/03/DHAwards2019-public.png)](/assets/uploads/2020/03/DHAwards2019-public.png)
 
 - **Winner:** Representations of Cyprus <https://gaia.hua.gr/en/coastal_cyprus/>
 - **1st Runner Up:** American Religious Sounds Project <http://religioussounds.osu.edu/>

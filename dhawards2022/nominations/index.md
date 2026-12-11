@@ -1,11 +1,8 @@
 ---
-id: 1458
 title: 'DH Awards 2022 – Call For Nominations'
 date: '2022-12-11T15:52:11+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1458'
 ---
 
 There are translations of this page available in Chinese (Traditional and Simplified),  French, Japanese, Portuguese and Spanish (from the menu above).
@@ -37,4 +34,4 @@ The categories for the open **DH Awards 2022** are:
 
 To nominate something for the DH Awards 2022 use the form at:
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/59Q4yPPF8xCmTSyZ9)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/59Q4yPPF8xCmTSyZ9)

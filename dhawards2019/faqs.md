@@ -1,11 +1,8 @@
 ---
-id: 981
 title: 'DH Awards 2019 – Frequently Asked Questions'
 date: '2019-12-20T16:50:55+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=981'
 ---
 
 ### NOMINATIONS

@@ -1,11 +1,9 @@
 ---
-id: 1643
 title: 'DH Awards 2023 — Voting Announcement Chinese (Simplified)'
 date: '2024-03-09T17:36:31+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1643'
+lang: zh-Hans
 ---
 
 投票公告

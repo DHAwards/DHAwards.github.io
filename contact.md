@@ -1,11 +1,8 @@
 ---
-id: 1600
 title: Contact
 date: '2023-12-16T13:05:33+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1600'
 ---
 
 Remember that DH Awards is an entirely volunteer run activity. You can contact us through a number of platforms, but that is no guarantee of an answer.

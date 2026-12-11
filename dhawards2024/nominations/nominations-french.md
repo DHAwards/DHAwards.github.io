@@ -1,11 +1,9 @@
 ---
-id: 1730
 title: 'DH Awards 2024 – Call For Nominations (French)'
 date: '2024-12-14T17:49:58+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1730'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2024**
@@ -37,4 +35,4 @@ Les catégories des **DH Awards 2024** sont:
 
 Pour nommer une ressources pour les **DH Awards 2024**, visitez la page des nominations ici:
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/SkcTqSbGeX81CsPG8)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/SkcTqSbGeX81CsPG8)

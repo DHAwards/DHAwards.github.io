@@ -1,18 +1,15 @@
 ---
-id: 952
 title: 'DH Awards 2018 Results'
 date: '2019-03-03T22:02:42+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=952'
 ---
 
-The winners of the DH Awards 2018 are as follows. Once duplicates were removed, the ballots as cast by members of the public over two weeks voting for one or more of the categories chose the winners. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Winners may use the icons (if they want). Since this is a DH awareness activity, if lots of people saw your favoured resource, <span style="text-decoration: underline;">then we all win!</span>
+The winners of the DH Awards 2018 are as follows. Once duplicates were removed, the ballots as cast by members of the public over two weeks voting for one or more of the categories chose the winners. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Winners may use the icons (if they want). Since this is a DH awareness activity, if lots of people saw your favoured resource, then we all win!
 
 ## Best Exploration of DH Failure
 
-[![](/assets/uploads/2019/03/DHAwards2018-fail.png)](/assets/uploads/2019/03/DHAwards2018-fail.png)
+[![DH Awards 2018 winner icon for Best Exploration of DH Failure](/assets/uploads/2019/03/DHAwards2018-fail.png)](/assets/uploads/2019/03/DHAwards2018-fail.png)
 
 - **Winner:** Towards a Taxonomy of Failure   
     <http://quinndombrowski.com/blog/2019/01/30/towards-taxonomy-failure>
@@ -20,7 +17,7 @@ The winners of the DH Awards 2018 are as follows. Once duplicates were removed, 
 
 ## Best Use of DH For Fun
 
-[![](/assets/uploads/2019/03/DHAwards2018-fun.png)](/assets/uploads/2019/03/DHAwards2018-fun.png)
+[![DH Awards 2018 winner icon for Best Use of DH For Fun](/assets/uploads/2019/03/DHAwards2018-fun.png)](/assets/uploads/2019/03/DHAwards2018-fun.png)
 
 - **Winner:** PodcastRE: A searchable, researchable archive of podcasting culture  <http://podcastre.org/>
 - **1st Runner Up:** quoteSalute – Inspiring greetings for your correspondence  <https://correspsearch.net/quotesalute/>
@@ -34,7 +31,7 @@ The winners of the DH Awards 2018 are as follows. Once duplicates were removed, 
 
 ## Best DH Data Visualization
 
-[![](/assets/uploads/2019/03/DHAwards2018-viz.png)](/assets/uploads/2019/03/DHAwards2018-viz.png)
+[![DH Awards 2018 winner icon for Best DH Data Visualization](/assets/uploads/2019/03/DHAwards2018-viz.png)](/assets/uploads/2019/03/DHAwards2018-viz.png)
 
 - **Winner:** Coins  <https://uclab.fh-potsdam.de/coins/>
 
@@ -54,7 +51,7 @@ The winners of the DH Awards 2018 are as follows. Once duplicates were removed, 
 
 ## Best DH Tool or Suite of Tools
 
-[![](/assets/uploads/2019/03/DHAwards2018-tool.png)](/assets/uploads/2019/03/DHAwards2018-tool.png)
+[![DH Awards 2018 winner icon for Best DH Tool or Suite of Tools](/assets/uploads/2019/03/DHAwards2018-tool.png)](/assets/uploads/2019/03/DHAwards2018-tool.png)
 
 - **Winner:** Recogito  <https://recogito.pelagios.org/>
 - **1st Runner Up:** Gale Digital Scholar Lab  <https://blog.gale.com/gale-digital-scholar-lab-removing-barriers/>
@@ -81,7 +78,7 @@ The winners of the DH Awards 2018 are as follows. Once duplicates were removed, 
 
 ## Best DH Blog Post or Series of Posts
 
-[![](/assets/uploads/2019/03/DHAwards2018-blog.png)](/assets/uploads/2019/03/DHAwards2018-blog.png)
+[![DH Awards 2018 winner icon for Best DH Blog Post or Series of Posts](/assets/uploads/2019/03/DHAwards2018-blog.png)](/assets/uploads/2019/03/DHAwards2018-blog.png)
 
 - **Winner:** The British Library’s Digital Scholarship blog   <https://blogs.bl.uk/digital-scholarship/>
 - **1st Runner Up:** OpenMethods  <https://openmethods.dariah.eu/2018/>
@@ -105,7 +102,7 @@ The winners of the DH Awards 2018 are as follows. Once duplicates were removed, 
 
 ## Best Use of DH For Public Engagement
 
-[![](/assets/uploads/2019/03/DHAwards2018-public.png)](/assets/uploads/2019/03/DHAwards2018-public.png)
+[![DH Awards 2018 winner icon for Best Use of DH For Public Engagement](/assets/uploads/2019/03/DHAwards2018-public.png)](/assets/uploads/2019/03/DHAwards2018-public.png)
 
 - **Winner:** NumET  <https://www.nuovomedioevo.it/numet-2/>
 - **1st Runner Up:** A Street Near You  <https://astreetnearyou.org/>

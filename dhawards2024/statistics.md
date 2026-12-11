@@ -1,11 +1,8 @@
 ---
-id: 1822
 title: 'DH Awards 2024 – Statistics'
 date: '2025-04-10T14:11:11+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1822'
 ---
 
 As part of **DH Awards 2024** we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
@@ -53,7 +50,7 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 | Male, Female |  | 1 |
 | Female, Non-binary | 1 |  |
 
-<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+### Countries
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 

@@ -1,11 +1,9 @@
 ---
-id: 1057
 title: 'DH Awards 2019 – Voting Announcement French'
 date: '2020-02-09T17:08:13+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1057'
+lang: fr
 ---
 
 Le vote pour les DH Awards 2019 est ouvert ici: [/dhawards2019/voting/](/dhawards2019/voting/) jusqu’au **2020-03-01**

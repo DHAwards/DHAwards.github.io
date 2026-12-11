@@ -1,11 +1,8 @@
 ---
-id: 1851
 title: 'DH Awards 2025 – Call For Nominations'
 date: '2025-12-30T18:18:16+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1851'
 ---
 
 There are translations of this page available in Chinese (Traditional and Simplified),  French, Japanese, Portuguese and Spanish (from the menu above).
@@ -39,4 +36,4 @@ The categories for the open **DH Awards 2025** are:
 
 To nominate something for the DH Awards 2025 use the form at:
 
-## [**<mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)"><span style="text-decoration: underline;">NOMINATE SOMETHING HERE</span></mark>**](https://forms.gle/zRbPaw8hoBEojBgt6)
+## [**NOMINATE SOMETHING HERE**](https://forms.gle/zRbPaw8hoBEojBgt6)

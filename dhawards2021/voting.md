@@ -1,11 +1,8 @@
 ---
-id: 1375
 title: 'DH Awards 2021 Voting'
 date: '2022-02-26T15:18:31+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1375'
 ---
 
 Please vote for the following resources from 2021 in the DH Awards 2021. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2021/faqs/](/dhawards2021/faqs/) for more information. We *are* sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
@@ -18,7 +15,7 @@ Please vote for the following resources from 2021 in the DH Awards 2021. Anyone 
 - "DH and the Climate Crisis" Manifesto <https://dhc-barnard.github.io/dhclimate/>
 - "Katia and the Sentiment Snobs" by Katherine Bowers and Quinn Dombrowski <https://datasittersclub.github.io/site/dsc11.html%20>
 - "Digital Humanities auf dem Weg zu einer Wissenschaftsmethodik: Transparenz und Fehlerkultur" by Charlotte Schubert <https://doi.org/10.11588/dco.2021.7.82371>
-- <span style="color: initial;">"Seeing Things Through" by Dr Kim Martin (keynote at first annual conference honoring Stéfan Sinclair) </span><https://youtu.be/kE1iDAUmZQQ?t=782><span style="color: initial;"></span>
+- "Seeing Things Through" by Dr Kim Martin (keynote at first annual conference honoring Stéfan Sinclair) <https://youtu.be/kE1iDAUmZQQ?t=782>
 - "When to Kill Your Darlings" by Abby Mullen <https://abbymullen.org/when-to-kill-your-darlings/>
 
 ### BEST DH DATA VISUALIZATION (e.g. a visualization of DH data)
@@ -35,7 +32,7 @@ Please vote for the following resources from 2021 in the DH Awards 2021. Anyone 
 - Mosquito Monitor Hungary <https://szunyogmonitor.hu/index.php/szunyogmonitor-english/>
 - PoemMetaVis: poetry metadata visualization and exploration <https://pmvis.datavix.de>
 - "Relación de un viaje al Río de la Plata" Edición digital del Laboratorio de Humanidades Digitales del CAICYT (Argentina) <http://hdlab.space/Relacion-de-un-viaje/>
-- <span style="color: initial;">The Battle of Hong Kong 1941: A Spatial History Project </span><https://digital.lib.hkbu.edu.hk/1941hkbattle/en/>
+- The Battle of Hong Kong 1941: A Spatial History Project <https://digital.lib.hkbu.edu.hk/1941hkbattle/en/>
 - The Knowledge Database/ Graph of "China-studies" <https://ntnu2021.herokuapp.com/>
 - The Moseley Homestead Digital Heritage Preservation Project <https://dhhc.lib.usf.edu/moseley/>
 - 真·人类高质量男性苏东坡 <https://datamuse.guokr.com/sdp>
@@ -71,7 +68,7 @@ Please vote for the following resources from 2021 in the DH Awards 2021. Anyone 
 ### BEST DH SHORT PUBLICATION (e.g. blog, article, video, on DH)
 
 - Ancient World Online <http://ancientworldonline.blogspot.com/2021/>
-- <span style="color: initial;">Blog of the Correspondence of Zachary Taylor and Millard Fillmore </span><https://edspace.american.edu/taylorandfillmore/blog/>
+- Blog of the Correspondence of Zachary Taylor and Millard Fillmore <https://edspace.american.edu/taylorandfillmore/blog/>
 - Cinco preguntas a humanistas digitales. Un podcast de la Asociación Argentina de Humanidades Digitales <https://anchor.fm/asociacin-argentina-de-humanidades-digitales>
 - Cuenta de twitter de la Revista de Humanidades Digitales <https://twitter.com/revista_hd>
 - Digital Ottoman Projects <https://digitalottomanprojects.org/>
@@ -131,8 +128,8 @@ Please vote for the following resources from 2021 in the DH Awards 2021. Anyone 
 - The Transcription Challenge Framework <http://tcf.lauramorreale.com/>
 - TransHuman Saunter <https://research.qut.edu.au/morethanhuman/projects/thsp/>
 - Virtual Reality and 3D Tour of the Castillo de San Marcos National Monument <https://dhhc.lib.usf.edu/project/castillo-de-san-marcos-national-monument/>
-- <span style="color: initial;">Visionary Futures Collective: The Campus Caregivers Project </span><https://visionary-futures-collective.github.io/caregivers/>
+- Visionary Futures Collective: The Campus Caregivers Project <https://visionary-futures-collective.github.io/caregivers/>
 
 ## **VOTE AT:**
 
-#  <mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)">VOTING CLOSED!</mark>
+#  VOTING CLOSED!

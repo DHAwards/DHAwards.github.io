@@ -1,11 +1,9 @@
 ---
-id: 476
 title: 'DH Awards 2015 – Call For Nominations (French)'
 date: '2015-12-15T15:17:50+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=476'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2015**

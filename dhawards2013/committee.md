@@ -1,11 +1,8 @@
 ---
-id: 206
 title: 'DH Awards 2013 Nominations Committee'
 date: '2013-11-08T15:47:13+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=206'
 ---
 
 The **DH Awards 2013** are overseen by an international Nominations Committee consisting of:

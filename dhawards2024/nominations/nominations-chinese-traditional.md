@@ -1,11 +1,9 @@
 ---
-id: 1729
 title: 'DH Awards 2024 – Call For Nominations (Chinese – Traditional)'
 date: '2024-12-14T18:05:19+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1729'
+lang: zh-Hant
 ---
 
 **2024**數位人文大獎(**DH Awards 2024**) 開始徵求公開提名，恭請各界踴躍參與。本獎項鼓勵各種形式、語言數位人文資源的提名，只要您覺得被提名的對象具有本年度任一獎項類別中獲獎之潛力，即歡迎您來提名。本獎項除接受各界公開提名外，我們也將力邀對於數位人文領域有興趣之專家學者與一般大眾，以公開投票的方式，選出年度最佳的數位資源。
@@ -37,4 +35,4 @@ guid: 'http://dhawards.org/?page_id=1729'
 
 **2024**年度數位人文大獎開放提名！ 請用此表單連結提交您的提名。
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/SkcTqSbGeX81CsPG8)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/SkcTqSbGeX81CsPG8)

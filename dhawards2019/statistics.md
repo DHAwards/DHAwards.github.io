@@ -1,11 +1,8 @@
 ---
-id: 1122
 title: 'DH Awards 2019 – Statistics'
 date: '2020-06-10T16:30:08+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1122'
 ---
 
 As part of DH Awards 2019 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
@@ -116,4 +113,4 @@ Those making nominations and voting were also asked "What is your current count
 
 **Note:** 'Other' includes a variety of entries where people had likely put in USA State abbreviations but I could not reliably tell if it was that or a typo for a different ISO 3166 country code. For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Where someone specified a country which does not have a 3-letter ISO 3166 country code, like Scotland, I have tried to use official ISO variant codes from that country's implementation (e.g. ISO 3166-2:GB which uses GB-SCT for Scotland). Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-<span style="color: #444444;">If you make use of any of these statistics we'd appreciate it if you got in touch.</span>
+If you make use of any of these statistics we'd appreciate it if you got in touch.

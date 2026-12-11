@@ -1,11 +1,9 @@
 ---
-id: 1774
 title: 'DH Awards 2024 — Voting Announcement Chinese (Simplified)'
 date: '2025-03-08T16:59:25+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1774'
+lang: zh-Hans
 ---
 
 投票公告

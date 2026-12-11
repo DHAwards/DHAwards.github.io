@@ -1,11 +1,9 @@
 ---
-id: 1860
 title: 'DH Awards 2025 – Call For Nominations (French)'
 date: '2025-12-30T18:39:57+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1860'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2025**
@@ -37,4 +35,4 @@ Les catégories des **DH Awards 2025** sont:
 
 Pour nommer une ressources pour les **DH Awards 2025**, visitez la page des nominations ici:
 
-## [<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/EAH5Btxp3RsLvSuB8)
+## [**NOMINATE SOMETHING HERE!**](https://forms.gle/EAH5Btxp3RsLvSuB8)

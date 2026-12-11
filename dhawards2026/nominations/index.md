@@ -1,11 +1,8 @@
 ---
-id: 1977
 title: 'DH Awards 2026 – Call For Nominations'
 date: '2026-07-20T11:31:55+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1977'
 ---
 
 There are translations of this page available in Chinese (Traditional and Simplified),  French, Japanese, Portuguese and Spanish (from the menu above).
@@ -39,4 +36,4 @@ The categories for the open **DH Awards 2026** are:
 
 To nominate something for the **DH Awards 2026** use the form at:
 
-## **<mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)"><span style="text-decoration: underline;">[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)</span></mark>**
+## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**

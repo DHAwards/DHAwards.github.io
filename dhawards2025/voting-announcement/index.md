@@ -1,11 +1,8 @@
 ---
-id: 1910
 title: 'DH Awards 2025 – Voting Announcement'
 date: '2026-03-22T16:56:33+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1910'
 ---
 
 ### Voting for DH Awards 2025 is open!

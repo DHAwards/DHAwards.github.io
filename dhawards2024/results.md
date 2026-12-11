@@ -1,11 +1,8 @@
 ---
-id: 1827
 title: 'DH Awards 2024 Results'
 date: '2025-04-10T16:51:32+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1827'
 ---
 
 The winners of the **DH Awards 2024** are as follows. Once duplicates were removed, the ballots as cast by members of the public for more than two weeks voting for one or more of the categories chose the winners. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others.

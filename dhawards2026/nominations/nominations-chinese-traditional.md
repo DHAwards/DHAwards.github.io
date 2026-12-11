@@ -1,11 +1,9 @@
 ---
-id: 1991
 title: 'DH Awards 2026 – Call For Nominations (Chinese – Traditional)'
 date: '2026-07-20T11:45:34+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1991'
+lang: zh-Hant
 ---
 
 **2025**數位人文大獎(**DH Awards 2025**) 開始徵求公開提名，恭請各界踴躍參與。本獎項鼓勵各種形式、語言數位人文資源的提名，只要您覺得被提名的對象具有本年度任一獎項類別中獲獎之潛力，即歡迎您來提名。本獎項除接受各界公開提名外，我們也將力邀對於數位人文領域有興趣之專家學者與一般大眾，以公開投票的方式，選出年度最佳的數位資源。
@@ -37,4 +35,4 @@ guid: 'http://dhawards.org/?page_id=1991'
 
 **2026**年度數位人文大獎開放提名！ 請用此表單連結提交您的提名。
 
-## **<mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)"><span style="text-decoration: underline;">[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)</span></mark>**
+## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**

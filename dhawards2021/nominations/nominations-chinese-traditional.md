@@ -1,11 +1,9 @@
 ---
-id: 1314
 title: 'DH Awards 2021 – Call For Nominations (Chinese – Traditional)'
 date: '2021-12-20T12:08:31+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1314'
+lang: zh-Hant
 ---
 
 **2021**數位人文大獎(**DH Awards 2021**) 開始徵求公開提名，恭請各界踴躍參與。本獎項鼓勵各種形式、語言數位人文資源的提名，只要您覺得被提名的對象具有本年度任一獎項類別中獲獎之潛力，即歡迎您來提名。本獎項除接受各界公開提名外，我們也將力邀對於數位人文領域有興趣之專家學者與一般大眾，以公開投票的方式，選出年度最佳的數位資源。

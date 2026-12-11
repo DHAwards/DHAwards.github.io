@@ -1,11 +1,8 @@
 ---
-id: 26
 title: 'DH Awards 2012'
 date: '2012-12-15T17:28:02+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=26'
 ---
 
 **Digital Humanities Awards** are a new set of annual awards given in recognition of talent and expertise in the digital humanities community and are nominated and voted for entirely by the public. These awards are intended to help put interesting DH resources in the spotlight and engage DH users (and general public) in the work of the community. Awards are not specific to geography, language, conference, organization or field of humanities that they benefit. There is no financial prize associated with these community awards. The categories for DH Awards 2012 are: 
@@ -28,4 +25,11 @@ guid: 'http://dhawards.org/?page_id=26'
 - **Best use of DH for fun**
     
     > Nominations for this category should be for projects/resources/sites for DH which are designed to be fun or inherently playful
- 
+
+## Explore DH Awards 2012
+
+- [Call for nominations](/dhawards2012/nominations/)
+- [Voting](/dhawards2012/voting/)
+- [Results](/dhawards2012/results/)
+- [Nominations committee](/dhawards2012/committee/)
+- [Frequently asked questions](/dhawards2012/faqs/)

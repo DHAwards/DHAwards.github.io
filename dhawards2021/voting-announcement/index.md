@@ -1,11 +1,8 @@
 ---
-id: 1367
 title: 'DH Awards 2021 – Voting Announcement'
 date: '2022-02-26T15:17:17+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1367'
 ---
 
 ### Voting for DH Awards 2021 is open!

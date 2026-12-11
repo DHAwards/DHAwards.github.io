@@ -1,14 +1,12 @@
 ---
-id: 1617
 title: 'DH Awards 2023 – Call For Nominations (Portuguese)'
 date: '2023-12-16T13:34:00+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1617'
+lang: pt
 ---
 
-<span style="font-weight: 400;">Chamada para Nomeações:</span>
+Chamada para Nomeações:
 
 A premiação anual **DH Awards 2023** está aberta para aceitar nomeações! Indique qualquer recurso de Humanidades Digitais (HD), em qualquer língua, que em sua opinião mereça ganhar qualquer das categorias deste ano. Os prêmios **DH Awards 2023** são abertamente nomeados pela comunidade e abertamente votados pelo público enquanto ação de divulgação das Humanidades Digitais. Embora a língua de trabalho do DH Awards seja o Inglês, são aceitas nomeações para quaisquer recursos em qualquer língua. Os prêmios não estão circunscritos à geografia, língua, conferência, organização ou área das Humanidades.
 
@@ -17,7 +15,7 @@ Não há prêmios em dinheiro, apenas a honra da vitória e um ícone para o seu
 Nomeações estão abertas até **2024-01-28**. A votação decorrerá pouco depois.  
 Note, por favor, que as nomeações têm de ser para projetos/recursos/sites que tenham sido inaugurados/finalizados/atualizados/criados em **2023**.
 
-<span style="font-weight: 400;">As categorias para o **DH Awards** </span>**2023**<span style="font-weight: 400;"> são:</span>
+As categorias para o **DH Awards** **2023** são:
 
 - **Melhor uso de HD para diversão**
     - BEST USE OF DH FOR FUN (e.g. something that uses DH for purposes of enjoyment)
@@ -34,6 +32,6 @@ Note, por favor, que as nomeações têm de ser para projetos/recursos/sites que
 - **Melhor materiais de treinamento HD**
     - BEST DH TRAINING MATERIALS (e.g. talks, slides, exercises, or how-to guides in any form)
 
-<span style="font-weight: 400;">Para nomear qualquer projeto para o **DH Awards 2023**, preencha o formulário:</span>
+Para nomear qualquer projeto para o **DH Awards 2023**, preencha o formulário:
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/MPJSyte9erd2uCwLA)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/MPJSyte9erd2uCwLA)

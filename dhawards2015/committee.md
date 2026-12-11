@@ -1,11 +1,8 @@
 ---
-id: 455
 title: 'DH Awards 2015 – Nominations Committee'
 date: '2015-12-13T23:07:26+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=455'
 ---
 
 The **DH Awards 2015** are overseen by an international Nominations Committee consisting of:

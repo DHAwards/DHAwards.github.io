@@ -1,11 +1,9 @@
 ---
-id: 1369
 title: 'DH Awards 2021 – Voting Announcement French'
 date: '2022-02-26T15:18:11+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1369'
+lang: fr
 ---
 
 Le vote pour les DH Awards 2021 est ouvert ici: [/dhawards2021/voting/](/dhawards2021/voting/) jusqu’au **2022-03-17**

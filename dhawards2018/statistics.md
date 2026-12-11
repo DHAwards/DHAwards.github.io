@@ -1,11 +1,8 @@
 ---
-id: 958
 title: 'DH Awards 2018 – Statistics'
 date: '2019-03-04T12:49:48+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=958'
 ---
 
 As part of DH Awards 2018 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. In addition we collected a variety of statistics through standard use of Google Analytics.
@@ -42,7 +39,7 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 | Other | 2 | 3 |
 | Genderfluid |   | 3 |
 | Female, Agender |   | 1 |
-| <div><div>Non-binary, Questioning or Unsure, Agender</div></div> |   | 1 |
+| Non-binary, Questioning or Unsure, Agender |   | 1 |
 | Transgender |   | 1 |
 | Male, Female |   | 1 |
 
@@ -107,5 +104,4 @@ Those making nominations and voting were also asked "What is your current count
 | USA | 18 | 123 |
 | VNM |   | 1 |
 
-<span style="color: #444444;">  
-If you make use of any of these statistics we'd appreciate it if you got in touch.</span>
+If you make use of any of these statistics we'd appreciate it if you got in touch.

@@ -1,11 +1,9 @@
 ---
-id: 1007
 title: 'DH Awards 2019 — Voting Announcement Chinese (Simplified)'
 date: '2019-12-20T17:56:52+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1007'
+lang: zh-Hans
 ---
 
 投票公告

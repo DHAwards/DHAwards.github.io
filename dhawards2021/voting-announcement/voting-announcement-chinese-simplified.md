@@ -1,11 +1,9 @@
 ---
-id: 1373
 title: 'DH Awards 2021 — Voting Announcement Chinese (Simplified)'
 date: '2022-02-26T15:18:21+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1373'
+lang: zh-Hans
 ---
 
 投票公告

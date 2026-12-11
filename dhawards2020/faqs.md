@@ -1,11 +1,8 @@
 ---
-id: 1145
 title: 'DH Awards 2020 – Frequently Asked Questions'
 date: '2020-12-05T17:27:24+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1145'
 ---
 
 ### NOMINATIONS

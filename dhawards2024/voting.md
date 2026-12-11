@@ -1,11 +1,8 @@
 ---
-id: 1776
 title: 'DH Awards 2024 Voting'
 date: '2025-03-08T15:50:59+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1776'
 ---
 
 Please vote for the following resources from 2024 in the DH Awards 2024. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. **\[NOW CLOSED.\]** For frequently asked questions please see [/dhawards2024/faqs/](/dhawards2024/faqs/) for more information. We *are* sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
@@ -55,7 +52,7 @@ Please vote for the following resources from 2024 in the DH Awards 2024. Anyone 
 - Miller, A. "Inclusive Design: A Method and Craft of Transforming Digital Humanities with User Experience", in Digital Humanities in the Library, 2nd ed., ACRL: <https://jewlscholar.mtsu.edu/handle/mtsu/7396>
 - Mukherjee, P. and Menon, N. "Digital Migration Infrastructure in return-writing: visualizing the migration landscape of India", Front. Sociol. 9:1450773: <https://doi.org/10.3389/fsoc.2024.1450773>
 - Orekhov, B. "Does Burrows' Delta really confirm that Rowling and Galbraith are the same author?", arXiv:2407.10301 \[cs.CL\]: <https://doi.org/10.48550/arXiv.2407.10301>
-- Orekhov B. "You shall know a piece by the company it keeps. Chess plays as a data for word2vec models", arXiv:2407.19600 \[cs.CL\]:[ https://doi.org/10.48550/arXiv.2407.19600](%20https://doi.org/10.48550/arXiv.2407.19600)
+- Orekhov B. "You shall know a piece by the company it keeps. Chess plays as a data for word2vec models", arXiv:2407.19600 \[cs.CL\]:[ https://doi.org/10.48550/arXiv.2407.19600](https://doi.org/10.48550/arXiv.2407.19600)
 - Velasco Trujillo, R. "Cultural Ecologies of Memory": <https://culturalecologies.com/cases/fabrics-of-memory>
 
 ## DH TOOL OR SUITE OF TOOLS (e.g. something used to build a DH resource)

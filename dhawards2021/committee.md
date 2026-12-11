@@ -1,11 +1,8 @@
 ---
-id: 1320
 title: 'DH Awards 2021 – Nominations Committee'
 date: '2021-12-20T11:38:09+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1320'
 ---
 
 The **DH Awards 2021** are overseen by an international Nominations Committee of volunteers whose role it is to check that nominations are in the right category, available, are DH in some loose sense, and have had some update that year. For DH Awards 2021 this consisted of:

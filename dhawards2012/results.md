@@ -1,11 +1,8 @@
 ---
-id: 164
 title: 'DH Awards 2012 Results'
 date: '2013-02-17T22:23:01+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=164'
 ---
 
 The winners of the DH Awards 2012 are as follows. Once 'accidental' duplicates were removed there were **4101** ballots cast by members of the public over two weeks voting for one or more of the categories. The full [list of sites nominated](/dhawards2012/nominations/ "DH Awards 2012 Nominations") is still available. Sorry if your favoured resource did not win -- open public votes are popularity contests and some of the contestants certainly did seem to campaign more than the others. The website uses Google Analytics and so tracks a variety of usage data of the website. This data is stored anonymously and we make no use of it other than for aggregate statistics. We have released information on visits during the 2012 voting period of Countries (<http://tinyurl.com/dhawards2012-country>), Browser Language (<http://tinyurl.com/dhawards2012-language>) and Browser (<http://tinyurl.com/dhawards2012-browsers>).
@@ -22,7 +19,7 @@ The winners of the DH Awards 2012 are as follows. Once 'accidental' duplicates w
 
 ## Best DH blog, article, or short publication
 
- [![DHAwards2012-blog](/assets/uploads/2013/02/DHAwards2012-blog-300x60.png)](/assets/uploads/2013/02/DHAwards2012-blog.png)
+ [![DH Awards 2012 winner icon for Best DH blog, article, or short publication](/assets/uploads/2013/02/DHAwards2012-blog-300x60.png)](/assets/uploads/2013/02/DHAwards2012-blog.png)
 
 - **Winner:** Digital Humanities Now <http://digitalhumanitiesnow.org/>
 - **1st Runner Up:** Leonardo Flores: "I ♥ E-Poetry" <http://leonardoflores.net/>
@@ -32,7 +29,7 @@ The winners of the DH Awards 2012 are as follows. Once 'accidental' duplicates w
 
 ## Best DH visualization or infographic
 
- [![DHAwards2012-vis](/assets/uploads/2013/02/DHAwards2012-vis.png)](/assets/uploads/2013/02/DHAwards2012-vis.png)
+ [![DH Awards 2012 winner icon for Best DH visualization or infographic](/assets/uploads/2013/02/DHAwards2012-vis.png)](/assets/uploads/2013/02/DHAwards2012-vis.png)
 
 - **Winner:** A Thousand Words: Advanced Visualization for the Humanities <http://www.tacc.utexas.edu/tacc-projects/a-thousand-words>
 - **1st Runner Up:** e-Diasporas Atlas <http://maps.e-diasporas.fr/>
@@ -42,7 +39,7 @@ The winners of the DH Awards 2012 are as follows. Once 'accidental' duplicates w
 
 ## Best professional resources for learning about or doing DH work
 
- [![DHAwards2012-prof](/assets/uploads/2013/02/DHAwards2012-prof-300x60.png)](/assets/uploads/2013/02/DHAwards2012-prof.png)
+ [![DH Awards 2012 winner icon for Best professional resources for learning about or doing DH work](/assets/uploads/2013/02/DHAwards2012-prof-300x60.png)](/assets/uploads/2013/02/DHAwards2012-prof.png)
 
 - **Winner:** Digital Humanities Tool Box <http://www.scoop.it/t/digital-humanities-tool-box>
 - **1st Runner Up:** Livingstone's 1871 Field Diary: A Multispectral Critical Edition: Project History, pages starting from  <http://livingstone.library.ucla.edu/1871diary/initial_history.htm>
@@ -52,7 +49,7 @@ The winners of the DH Awards 2012 are as follows. Once 'accidental' duplicates w
 
 ## Best DH project for public audiences
 
- [![DHAwards2012-public](/assets/uploads/2013/02/DHAwards2012-public.png)](/assets/uploads/2013/02/DHAwards2012-public.png)
+ [![DH Awards 2012 winner icon for Best DH project for public audiences](/assets/uploads/2013/02/DHAwards2012-public.png)](/assets/uploads/2013/02/DHAwards2012-public.png)
 
 - **Winner:** CEISMIC: Canterbury Earthquake Digital Archive <http://www.ceismic.org.nz/>
 - **1st Runner Up:** La Biblioteca Virtual de la Biblioteca Luis Ángel Arango <http://www.banrepcultural.org/blaavirtual/indice>
@@ -62,7 +59,7 @@ The winners of the DH Awards 2012 are as follows. Once 'accidental' duplicates w
 
 ## Best use of DH for fun
 
- [![DHAwards2012-fun](/assets/uploads/2013/02/DHAwards2012-fun.png)](/assets/uploads/2013/02/DHAwards2012-fun.png)
+ [![DH Awards 2012 winner icon for Best use of DH for fun](/assets/uploads/2013/02/DHAwards2012-fun.png)](/assets/uploads/2013/02/DHAwards2012-fun.png)
 
 - **Winner:** The Future of the Past <http://newspapers.wraggelabs.com/fotp/>
 - **1st Runner Up:** DigitalNZ magic squares <http://wraggelabs.com/shed/magicsquares/>

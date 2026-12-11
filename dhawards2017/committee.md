@@ -1,11 +1,8 @@
 ---
-id: 680
 title: 'DH Awards 2017 – Nominations Committee'
 date: '2017-12-13T17:53:24+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=680'
 ---
 
 The **DH Awards 2017** are overseen by an international Nominations Committee of volunteers consisting of:

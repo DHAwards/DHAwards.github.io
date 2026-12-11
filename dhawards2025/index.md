@@ -1,13 +1,18 @@
 ---
-id: 1842
 title: 'DH Awards 2025'
 date: '2025-12-30T17:37:58+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1842'
 ---
 
 Digital Humanities Awards are a set of entirely open annual awards run as a DH awareness raising activity. The awards are nominated and voted for entirely by the public. These awards are intended to help put interesting DH resources in the spotlight and engage DH users (and general public) in the work of the community. Awards are not specific to geography, language, conference, organization or field of humanities. There is no financial prize associated with these community awards.
 
-Please use the menu above to see the FAQs, nominate, vote, or see results.
+## Explore DH Awards 2025
+
+- [Call for nominations](/dhawards2025/nominations/) (translations: [Chinese (Simplified)](/dhawards2025/nominations/nominations-chinese-simplified/), [Chinese (Traditional)](/dhawards2025/nominations/nominations-chinese-traditional/), [French](/dhawards2025/nominations/nominations-french/), [Japanese](/dhawards2025/nominations/nominations-japanese/), [Portuguese](/dhawards2025/nominations/nominations-portuguese/), [Spanish](/dhawards2025/nominations/nominations-spanish/))
+- [Voting announcement](/dhawards2025/voting-announcement/) (translations: [Chinese (Simplified)](/dhawards2025/voting-announcement/voting-announcement-chinese-simplified/), [Chinese (Traditional)](/dhawards2025/voting-announcement/voting-announcement-chinese-traditional/), [French](/dhawards2025/voting-announcement/voting-announcement-french/), [Japanese](/dhawards2025/voting-announcement/voting-announcement-japanese/), [Portuguese](/dhawards2025/voting-announcement/voting-announcement-portuguese/), [Spanish](/dhawards2025/voting-announcement/voting-announcement-spanish/))
+- [Voting](/dhawards2025/voting/)
+- [Results](/dhawards2025/results/)
+- [Statistics](/dhawards2025/statistics/)
+- [Nominations committee](/dhawards2025/committee/)
+- [Frequently asked questions](/dhawards2025/faqs/)

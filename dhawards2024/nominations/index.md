@@ -1,11 +1,8 @@
 ---
-id: 1726
 title: 'DH Awards 2024 – Call For Nominations'
 date: '2024-12-14T17:23:31+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1726'
 ---
 
 There are translations of this page available in Chinese (Traditional and Simplified),  French, Japanese, Portuguese and Spanish (from the menu above).
@@ -39,4 +36,4 @@ The categories for the open **DH Awards 2024** are:
 
 To nominate something for the DH Awards 2024 use the form at:
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/SkcTqSbGeX81CsPG8)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/SkcTqSbGeX81CsPG8)

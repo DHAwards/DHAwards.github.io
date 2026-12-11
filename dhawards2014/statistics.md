@@ -1,11 +1,8 @@
 ---
-id: 430
 title: 'DH Awards 2014 Statistics'
 date: '2015-03-01T16:03:13+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=430'
 ---
 
 As part of DH Awards 2014 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. In addition we collected a variety of statistics through standard use of Google Analytics.

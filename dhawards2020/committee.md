@@ -1,11 +1,8 @@
 ---
-id: 1133
 title: 'DH Awards 2020 – Nominations Committee'
 date: '2020-12-05T16:57:24+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1133'
 ---
 
 The **DH Awards 2020** are overseen by an international Nominations Committee of volunteers whose role it is to check that nominations are in the right category, available, are DH in some loose sense, and have had some update that year. For DH Awards 2020 this consisted of:

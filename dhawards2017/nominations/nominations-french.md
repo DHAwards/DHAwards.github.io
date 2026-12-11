@@ -1,11 +1,9 @@
 ---
-id: 676
 title: 'DH Awards 2017 – Call For Nominations (French)'
 date: '2017-12-13T18:04:05+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=676'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2017**

@@ -1,11 +1,8 @@
 ---
-id: 1700
 title: 'DH Awards 2023 Results'
 date: '2024-04-08T12:45:25+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1700'
 ---
 
 The winners of the DH Awards 2023 are as follows. Once duplicates were removed, the ballots as cast by members of the public for more than two weeks voting for one or more of the categories chose the winners. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others.
@@ -14,7 +11,7 @@ The winners of the DH Awards 2023 are as follows. Once duplicates were removed, 
 
 ## BEST DH DATA VISUALIZATION (e.g. a visualization of DH data)
 
-[![](/assets/uploads/2024/04/DHAwards2023-viz.png)](/assets/uploads/2024/04/DHAwards2023-viz.png)
+[![DH Awards 2023 winner icon for best DH data visualization](/assets/uploads/2024/04/DHAwards2023-viz.png)](/assets/uploads/2024/04/DHAwards2023-viz.png)
 
 - **Winner:** map-inc: Mapping Incunabula in Greek libraries – <https://map-inc.gr/public/>
 - **1st Runner Up:** Visualizing Women in Science – <https://diglib.amphilsoc.org/womeninscience/>
@@ -30,7 +27,7 @@ The winners of the DH Awards 2023 are as follows. Once duplicates were removed, 
 
 ## BEST DH DATASET (e.g. a corpus of texts, table of data, or similar used for DH research)
 
-[![](/assets/uploads/2024/04/DHAwards2023-dataset.png)](/assets/uploads/2024/04/DHAwards2023-dataset.png)
+[![DH Awards 2023 winner icon for best DH dataset](/assets/uploads/2024/04/DHAwards2023-dataset.png)](/assets/uploads/2024/04/DHAwards2023-dataset.png)
 
 - **Winner:** LACLI – Latin American, Caribbean, Latinx, and Iberian Free Online Resources – <https://lacli.info>
 - **1st Runner Up:** Princeton Ethiopian, Eritrean, and Egyptian Miracles of Mary (PEMM) project – <https://pemm.princeton.edu/>
@@ -69,7 +66,7 @@ The winners of the DH Awards 2023 are as follows. Once duplicates were removed, 
 
 ## BEST DH SHORT PUBLICATION (e.g. blog, article, video, on DH)
 
-[![](/assets/uploads/2024/04/DHAwards2023-shortPub.png)](/assets/uploads/2024/04/DHAwards2023-shortPub.png)
+[![DH Awards 2023 winner icon for best DH short publication](/assets/uploads/2024/04/DHAwards2023-shortPub.png)](/assets/uploads/2024/04/DHAwards2023-shortPub.png)
 
 - **Winner:** Digital History Lab – <https://dighistlab.mydurable.com/>
 - **1st Runners Up (joint):** 
@@ -91,7 +88,7 @@ The winners of the DH Awards 2023 are as follows. Once duplicates were removed, 
 
 ## BEST DH TOOL OR SUITE OF TOOLS (e.g. something used to build a DH resource)
 
-[![](/assets/uploads/2024/04/DHAwards2023-tool.png)](/assets/uploads/2024/04/DHAwards2023-tool.png)
+[![DH Awards 2023 winner icon for best DH tool or suite of tools](/assets/uploads/2024/04/DHAwards2023-tool.png)](/assets/uploads/2024/04/DHAwards2023-tool.png)
 
 - **Winner:** NormaTEI – <https://github.com/pierpaolosichera/NormaTEI#normatei-1>
 - **1st Runner Up:** Digital Ecologies. The use of digital tool Juncture in Modern Greek Poetry of 19th-20th ce. – <http://digitalpeni.org>
@@ -119,7 +116,7 @@ The winners of the DH Awards 2023 are as follows. Once duplicates were removed, 
 
 ## BEST DH TRAINING MATERIALS (e.g. talks, slides, exercises, videos, or how-to guides in any form)
 
-[![](/assets/uploads/2024/04/DHAwards2023-trainingMaterials.png)](/assets/uploads/2024/04/DHAwards2023-trainingMaterials.png)
+[![DH Awards 2023 winner icon for best DH training materials](/assets/uploads/2024/04/DHAwards2023-trainingMaterials.png)](/assets/uploads/2024/04/DHAwards2023-trainingMaterials.png)
 
 - **Winner:** How Not To Teach Python – <https://zicoabhidey.github.io/How-Not-To-Teach-Python/>
 - **1st Runners Up (joint):** 
@@ -140,7 +137,7 @@ The winners of the DH Awards 2023 are as follows. Once duplicates were removed, 
 ## BEST EXPLORATION OF DH FAILURE/LIMITATIONS  
 (e.g. a report on why a project failed, or problems with DH)
 
-[![](/assets/uploads/2024/04/DHAwards2023-fail.png)](/assets/uploads/2024/04/DHAwards2023-fail.png)
+[![DH Awards 2023 winner icon for best exploration of DH failure/limitations](/assets/uploads/2024/04/DHAwards2023-fail.png)](/assets/uploads/2024/04/DHAwards2023-fail.png)
 
 - **Winner:** Bias in Big Data, Machine Learning and AI: What Lessons for the Digital Humanities? – <https://www.digitalhumanities.org/dhq/vol/17/2/000689/000689.html%20>
 - **1st Runners Up (joint):** 
@@ -149,7 +146,7 @@ The winners of the DH Awards 2023 are as follows. Once duplicates were removed, 
 
 ## BEST USE OF DH FOR FUN (e.g. something that uses DH for purposes of enjoyment)
 
-[![](/assets/uploads/2024/04/DHAwards2023-fun.png)](/assets/uploads/2024/04/DHAwards2023-fun.png)
+[![DH Awards 2023 winner icon for best use of DH for fun](/assets/uploads/2024/04/DHAwards2023-fun.png)](/assets/uploads/2024/04/DHAwards2023-fun.png)
 
 - **Winner:** Memory Eternal – <https://decameroncollectiv.wixsite.com/my-site-1>
 - **1st Runner Up:** Gender Every Day – <https://gendereveryday.wordpress.com/>

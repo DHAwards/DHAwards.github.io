@@ -1,11 +1,9 @@
 ---
-id: 1370
 title: 'DH Awards 2021 – Voting Announcement Japanese'
 date: '2022-02-26T15:18:13+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1370'
+lang: ja
 ---
 
 デジタル人文学アウォーズ(DH Awards) 2021 投票

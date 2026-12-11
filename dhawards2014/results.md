@@ -1,18 +1,15 @@
 ---
-id: 337
 title: 'DH Awards 2014 Results'
 date: '2015-03-01T17:42:32+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=337'
 ---
 
 The winners of the DH Awards 2014 are as follows. Once ‘accidental’ (and not so accidental) duplicates were removed there were 2117 ballots cast by members of the public over two weeks voting for one or more of the categories. Sorry if your favoured resource did not win — open public votes are popularity contests and some of the contestants campaigned more than the others. If lots of people saw your favoured resource, then we all win. We collected a variety of statistics available at [/dhawards2014/statistics](/dhawards2014/statistics) and are accepting feedback at **<http://goo.gl/forms/6B2EomDO3z>** to make DH Awards 2015 even better.
 
 ## Best Use of DH For Fun
 
- [![DHAwards2014-fun](/assets/uploads/2015/03/DHAwards2014-fun.png)](/assets/uploads/2015/03/DHAwards2014-fun.png)
+ [![DH Awards 2014 winner icon for Best Use of DH For Fun](/assets/uploads/2015/03/DHAwards2014-fun.png)](/assets/uploads/2015/03/DHAwards2014-fun.png)
 
 - **Winner:** [Academia Obscura](http://www.academiaobscura.com/2014/)
 - **Runner Up:** [Romans go home! Apps](http://romansgohome.com/)
@@ -24,7 +21,7 @@ The winners of the DH Awards 2014 are as follows. Once ‘accidental’ (and not
 
 ## Best Exploration of DH Failure
 
- [![DHAwards2014-fail](/assets/uploads/2015/03/DHAwards2014-fail.png)](/assets/uploads/2015/03/DHAwards2014-fail.png)
+ [![DH Awards 2014 winner icon for Best Exploration of DH Failure](/assets/uploads/2015/03/DHAwards2014-fail.png)](/assets/uploads/2015/03/DHAwards2014-fail.png)
 
 - **Winner:** [Melissa Terras: Reuse of Digitised Content](http://melissaterras.blogspot.co.uk/2014/10/reuse-of-digitised-content-4-chasing.html)
 - **Runner Up:** [Quinn Dombrowski, “What Ever Happened to Project Bamboo?”](http://llc.oxfordjournals.org/content/29/3/326)
@@ -36,7 +33,7 @@ The winners of the DH Awards 2014 are as follows. Once ‘accidental’ (and not
 
 ## Best DH Data Visualization
 
- [![DHAwards2014-viz](/assets/uploads/2015/03/DHAwards2014-viz.png)](/assets/uploads/2015/03/DHAwards2014-viz.png)
+ [![DH Awards 2014 winner icon for Best DH Data Visualization](/assets/uploads/2015/03/DHAwards2014-viz.png)](/assets/uploads/2015/03/DHAwards2014-viz.png)
 
 - **Winner:** [The Virtual Paul’s Cross Project](http://vpcp.chass.ncsu.edu/)
 - **Runner Up:** [Touch History / Toucher l’histoire](https://www.youtube.com/watch?v=_l8Vjb-87uE)
@@ -53,7 +50,7 @@ The winners of the DH Awards 2014 are as follows. Once ‘accidental’ (and not
 
 ## Best Use of DH For Public Engagement
 
- [![DHAwards2014-public](/assets/uploads/2015/03/DHAwards2014-public.png)](/assets/uploads/2015/03/DHAwards2014-public.png)
+ [![DH Awards 2014 winner icon for Best Use of DH For Public Engagement](/assets/uploads/2015/03/DHAwards2014-public.png)](/assets/uploads/2015/03/DHAwards2014-public.png)
 
 - **Winner:** [The American Yawp](http://www.americanyawp.com/)
 - **Runner Up:** [City Witness: Place and Perspective in Medieval Swansea](http://www.medievalswansea.ac.uk/)
@@ -82,7 +79,7 @@ The winners of the DH Awards 2014 are as follows. Once ‘accidental’ (and not
 
 ## Best DH Tool or Suite of Tools
 
- [![DHAwards2014-tool](/assets/uploads/2015/03/DHAwards2014-tool.png)](/assets/uploads/2015/03/DHAwards2014-tool.png)
+ [![DH Awards 2014 winner icon for Best DH Tool or Suite of Tools](/assets/uploads/2015/03/DHAwards2014-tool.png)](/assets/uploads/2015/03/DHAwards2014-tool.png)
 
 - **Winner:** [SHEBANQ (System for HEBrew Text: ANnotations for Queries and Markup)](http://shebanq.ancient-data.org/)
 - **Runner Up:** [The Buddhist Canons Research Database](http://www.aibs.columbia.edu/databases/New/index.php?sub=about)
@@ -115,7 +112,7 @@ The winners of the DH Awards 2014 are as follows. Once ‘accidental’ (and not
 
 ## Best DH Blog Post or Series of Posts
 
- [![DHAwards2014-blog](/assets/uploads/2015/03/DHAwards2014-blog.png)](/assets/uploads/2015/03/DHAwards2014-blog.png)
+ [![DH Awards 2014 winner icon for Best DH Blog Post or Series of Posts](/assets/uploads/2015/03/DHAwards2014-blog.png)](/assets/uploads/2015/03/DHAwards2014-blog.png)
 
 - **Winner:** [Six Degrees of Spaghetti Monsters](http://spaghetti-os.blogspot.be/)
 - **Runner Up:** [Cork LGBT History](http://corklgbthistory.com/%20)

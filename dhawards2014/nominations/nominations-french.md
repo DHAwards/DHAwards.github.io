@@ -1,11 +1,9 @@
 ---
-id: 350
 title: 'Nominations – French'
 date: '2015-01-03T13:55:40+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=350'
+lang: fr
 ---
 
 ### **Appel à nominations pour les DH Awards 2014**

@@ -1,11 +1,8 @@
 ---
-id: 1638
 title: 'DH Awards 2023 – Voting Announcement'
 date: '2024-03-09T16:59:55+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1638'
 ---
 
 ### Voting for DH Awards 2023 is open!

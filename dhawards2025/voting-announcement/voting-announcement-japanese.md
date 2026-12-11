@@ -1,11 +1,9 @@
 ---
-id: 1938
 title: 'DH Awards 2025 – Voting Announcement Japanese'
 date: '2026-03-23T17:45:15+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1938'
+lang: ja
 ---
 
 デジタル人文学アウォーズ(DH Awards) **2025** 投票

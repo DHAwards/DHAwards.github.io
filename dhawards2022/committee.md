@@ -1,11 +1,8 @@
 ---
-id: 1466
 title: 'DH Awards 2022 – Nominations Committee'
 date: '2022-12-11T15:30:05+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1466'
 ---
 
 The **DH Awards 2022** are overseen by an international Nominations Committee of volunteers whose role it is to check that nominations are in the right category, available, are DH in some loose sense, and have had some update that year. For DH Awards 2021 this consisted of:

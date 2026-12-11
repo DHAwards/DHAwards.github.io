@@ -1,11 +1,9 @@
 ---
-id: 1640
 title: 'DH Awards 2023 – Voting Announcement Japanese'
 date: '2024-03-09T17:30:45+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1640'
+lang: ja
 ---
 
 デジタル人文学アウォーズ(DH Awards) **2023** 投票

@@ -1,11 +1,8 @@
 ---
-id: 336
 title: 'DH Awards 2014 Voting'
 date: '2014-12-24T17:44:35+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=336'
 ---
 
 Please vote for the following resources from 2014 in the DH Awards 2014. Have a look over the resources in each category and then fill out the form linked to at the bottom of the the page in order to vote. For frequently asked questions please see [/dhawards2014/faqs2014/](/dhawards2014/faqs2014/). Or [/dhawards2014/voting-announcement/](/dhawards2014/voting-announcement/) for more information. We are sorry if your nominated resource wasn't passed by the committee, all decisions are final once voting opens. If there are errors in your link or title please email james@dhawards.org.

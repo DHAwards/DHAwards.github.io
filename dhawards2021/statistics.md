@@ -1,11 +1,8 @@
 ---
-id: 1435
 title: 'DH Awards 2021 – Statistics'
 date: '2022-03-19T09:27:58+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1435'
 ---
 
 As part of DH Awards 2021 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
@@ -42,26 +39,26 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 | Other |   | 5 |
 | Questioning or Unsure | 2 | 4 |
 | Agender |   | 3 |
-| <div><div style="text-align: center;">Male, I do not wish to answer (you do not have to, this question is optional)</div></div> |   | 2 |
+| Male, I do not wish to answer (you do not have to, this question is optional) |   | 2 |
 | Transgender |   | 2 |
 | Agender, Non-binary, Transgender | 2 | 1 |
-| <div><div style="text-align: center;">Questioning or Unsure, Female</div></div> |   | 1 |
-| <div><div style="text-align: center;">Non-binary, Genderfluid</div></div> |   | 1 |
-| <div><div style="text-align: center;">Genderfluid, Non-binary, Transgender</div></div> |   | 1 |
-| <div><div style="text-align: center;">Female, Questioning or Unsure</div></div> |   | 1 |
+| Questioning or Unsure, Female |   | 1 |
+| Non-binary, Genderfluid |   | 1 |
+| Genderfluid, Non-binary, Transgender |   | 1 |
+| Female, Questioning or Unsure |   | 1 |
 | Male, Female |   | 1 |
-| <div><div style="text-align: center;">Questioning or Unsure, Transgender</div></div> |   | 1 |
-| <div><div style="text-align: center;">I do not wish to answer (you do not have to, this question is optional), Questioning or Unsure</div></div> |   | 1 |
-| <div><div style="text-align: center;">Non-binary, Transgender</div></div> |   | 1 |
-| <div><div style="text-align: center;">Questioning or Unsure, Genderfluid, Female</div></div> |   | 1 |
-| <div><div>Questioning or Unsure, Male</div></div> |   | 1 |
+| Questioning or Unsure, Transgender |   | 1 |
+| I do not wish to answer (you do not have to, this question is optional), Questioning or Unsure |   | 1 |
+| Non-binary, Transgender |   | 1 |
+| Questioning or Unsure, Genderfluid, Female |   | 1 |
+| Questioning or Unsure, Male |   | 1 |
 | Agender, Other |   | 1 |
-| <div><div>Non-binary, Questioning or Unsure, Other, Male, Female, I do not wish to answer (you do not have to, this question is optional), Transgender, Agender, Genderfluid</div></div> |   | 1 |
+| Non-binary, Questioning or Unsure, Other, Male, Female, I do not wish to answer (you do not have to, this question is optional), Transgender, Agender, Genderfluid |   | 1 |
 | Agender, Male |   | 1 |
 | Transgender, Male |   | 1 |
 | Female, Genderfluid |   | 1 |
 
-<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+### Countries
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
@@ -150,10 +147,10 @@ In the optional demographic questions we ask what type of job people have. This 
 
 #### **Nominators:** 
 
-[![](/assets/uploads/2022/03/Nominators2021.png)](/assets/uploads/2022/03/Nominators2021.png)
+[![Word cloud of nominators' professions](/assets/uploads/2022/03/Nominators2021.png)](/assets/uploads/2022/03/Nominators2021.png)
 
 #### **Voters:** 
 
-[![](/assets/uploads/2022/03/voters2021.png)](/assets/uploads/2022/03/voters2021.png)
+[![Word cloud of voters' professions](/assets/uploads/2022/03/voters2021.png)](/assets/uploads/2022/03/voters2021.png)
 
 If you make use of any of these statistics we'd appreciate it if you got in touch.

@@ -1,11 +1,8 @@
 ---
-id: 679
 title: 'DH Awards 2017 – Frequently Asked Questions'
 date: '2017-12-13T17:55:14+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=679'
 ---
 
 ### NOMINATIONS

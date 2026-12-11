@@ -1,11 +1,8 @@
 ---
-id: 1207
 title: 'DH Awards 2020 Voting'
 date: '2021-02-15T12:35:32+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1207'
 ---
 
 Please vote for the following resources from 2020 in the DH Awards 2020. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2020/faqs/](/dhawards2019/faqs/) for more information. We are sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
@@ -163,4 +160,4 @@ Please vote for the following resources from 2020 in the DH Awards 2020. Anyone 
 ## **VOTE AT:**  
 
 
-## **<span class="has-inline-color has-vivid-red-color">VOTING IS NOW CLOSED!</span>**
+## **VOTING IS NOW CLOSED!**

@@ -1,20 +1,17 @@
 ---
-id: 262
 title: 'DH Awards 2013 Voting'
 date: '2014-01-31T04:43:44+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=262'
 ---
 
-Please for the the following resources of 2013 for the DH Awards 2013. Have a look over the resources in each category and then fill out the form linked to at the bottom of the the page in order to vote.  For frequently asked questions please see [/dhawards2013/faqs2013/](/dhawards2013/faqs2013/ "Frequently Asked Questions 2013").<a id="nonEng"></a>
+Please for the the following resources of 2013 for the DH Awards 2013. Have a look over the resources in each category and then fill out the form linked to at the bottom of the the page in order to vote.  For frequently asked questions please see [/dhawards2013/faqs2013/](/dhawards2013/faqs2013/ "Frequently Asked Questions 2013").
 
 # VOTING NOW CLOSED
 
 Voting is now closed for DH Awards 2013. Results will be announced (and aggregate data released) in a few days once duplicate voters have been removed.
 
-## Best DH contribution not in the English language
+## Best DH contribution not in the English language {#nonEng}
 
  *Nominations for this category should be for DH resources or publications that are not in the English language.*
 
@@ -30,9 +27,8 @@ Voting is now closed for DH Awards 2013. Results will be announced (and aggregat
 - [PoliMedia - Improving the Analyses of Radio &amp; Newspaper coverage of Political Debates](http://www.polimedia.nl/)
 - [Woordenboek Grieks/Nederlands](http://www.woordenboekgrieks.nl/)
  
-<a id="fun"></a>
 
-## Best use of DH for fun
+## Best use of DH for fun {#fun}
 
  *Nominations for this category should be for projects/resources/sites for DH which are designed to be fun or inherently playful.*
 
@@ -42,9 +38,8 @@ Voting is now closed for DH Awards 2013. Results will be announced (and aggregat
 - [Textal](http://www.textal.org/)
 - [Trove News Bot](http://twitter.com/TroveNewsBot)
  
-<a id="viz"></a>
 
-## Best DH visualization or infographic
+## Best DH visualization or infographic {#viz}
 
  *Nominations for this category should be for a graphic, infographic, or visualization created for or by the DH community.*
 
@@ -58,9 +53,8 @@ Voting is now closed for DH Awards 2013. Results will be announced (and aggregat
 - [The Hiroshima Atomic Bomb Archive](http://hiroshima.mapping.jp/)
 - [What makes a helpful visualization?](http://blog.ruthreiche.de/?p=864)
 
-<a id="tool"></a>
 
-## Best DH tool or suite of tools
+## Best DH tool or suite of tools {#tool}
 
  *Nominations for this category should be for a tool or suite of tools created by members of the DH community, used for enabling, encouraging, and/or accomplishing DH work.*
 
@@ -73,9 +67,8 @@ Voting is now closed for DH Awards 2013. Results will be announced (and aggregat
 - [The Electronic Manipulus ](http://www.manipulusflorum.com/)[F](http://www.manipulusflorum.com/)[lorum Project](http://www.manipulusflorum.com/)
 - [UNC Digital Innovation Lab's DH Press](http://dhpress.org/)
  
-<a id="post"></a>
 
-## Best DH blog post, article, or short publication
+## Best DH blog post, article, or short publication {#post}
 
  *Nominations for this category should be for a specific short DH publication (peer-reviewed or not) whether article, blog post, or other publication.*
 
@@ -90,9 +83,8 @@ Voting is now closed for DH Awards 2013. Results will be announced (and aggregat
 - ["The Three Orders or Digital Humanities Imagined" by Marjorie Burghart](http://dhiha.hypotheses.org/817)
 - ["What if Google killed Scholar?" by Max Kemman](http://www.maxkemman.nl/2013/09/what-if-google-killed-scholar/)
  
-<a id="public"></a>
 
-## Best DH project for public audiences
+## Best DH project for public audiences {#public}
 
  *Nominations for this category should be for a DH project designed to be used by audiences primarily outside of higher education, including educators, students, enthusiasts, genealogists, engaged citizens, etc.*
 

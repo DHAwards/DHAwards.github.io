@@ -1,11 +1,8 @@
 ---
-id: 289
 title: 'DH Awards 2013 Results'
 date: '2014-02-18T18:45:45+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=289'
 ---
 
 The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not so accidental) duplicates were removed there were 1644 ballots cast by members of the public over two weeks voting for one or more of the categories. Sorry if your favoured resource did not win — open public votes are popularity contests and some of the contestants campaigned more than the others. We also collected a variety of optional statistical information: [DH Awards 2013 Statistics](/dhawards2013/statistics/). Please also provide us [Feedback on DH Awards 2013](https://docs.google.com/a/blushingbunny.net/forms/d/1QjqmsY3JsXllznZeYf3yh8y9dgjCprB2WzxTOPQiZUo/viewform).
@@ -44,7 +41,7 @@ The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not s
 
 ## Best DH visualization or infographic
 
- [![DHAwards2013-viz](/assets/uploads/2014/02/DHAwards2013-viz.png)](/assets/uploads/2014/02/DHAwards2013-viz.png)
+ [![DH Awards 2013 winner icon for Best DH visualization or infographic](/assets/uploads/2014/02/DHAwards2013-viz.png)](/assets/uploads/2014/02/DHAwards2013-viz.png)
 
 - **Winner:** [Infographic - the Humanities Matter](http://4humanities.org/wp-content/uploads/2013/07/humanitiesmatter300.pdf)
 - **First Runner Up:** [The Hiroshima Atomic Bomb Archive](http://hiroshima.mapping.jp/)

@@ -1,11 +1,9 @@
 ---
-id: 897
 title: 'DH Awards 2018 — Voting Announcement Chinese (Traditional)'
 date: '2019-02-14T19:08:26+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=897'
+lang: zh-Hant
 ---
 
 投票公告

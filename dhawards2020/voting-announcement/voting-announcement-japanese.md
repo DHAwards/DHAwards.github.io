@@ -1,11 +1,9 @@
 ---
-id: 1214
 title: 'DH Awards 2020 – Voting Announcement Japanese'
 date: '2021-02-15T14:07:50+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1214'
+lang: ja
 ---
 
 デジタル人文学アウォーズ(DH Awards) 2020 投票

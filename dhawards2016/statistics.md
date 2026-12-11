@@ -1,11 +1,8 @@
 ---
-id: 656
 title: 'DH Awards 2016 – Statistics'
 date: '2017-02-26T14:47:37+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=656'
 ---
 
 As part of DH Awards 2016 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. In addition we collected a variety of statistics through standard use of Google Analytics.
@@ -55,62 +52,62 @@ As part of DH Awards 2016 we collected a variety of statistics. These included o
 
 | **Countries** | **Voting** | **Nominating** |
 |:-:|:-:|:-:|
-| <span style="font-family: 'Liberation Serif';">al</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">ar</span> | <span style="font-family: 'Liberation Serif';">9</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">at</span> | <span style="font-family: 'Liberation Serif';">10</span> | 2 |
-| <span style="font-family: 'Liberation Serif';">au</span> | <span style="font-family: 'Liberation Serif';">6</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">be</span> | <span style="font-family: 'Liberation Serif';">13</span> |  |
-| <span style="font-family: 'Liberation Serif';">br</span> | <span style="font-family: 'Liberation Serif';">7</span> |  |
-| <span style="font-family: 'Liberation Serif';">ca</span> | <span style="font-family: 'Liberation Serif';">23</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">ch</span> | <span style="font-family: 'Liberation Serif';">4</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">cl</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">co</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">cy</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">de</span> | <span style="font-family: 'Liberation Serif';">30</span> | 3 |
-| <span style="font-family: 'Liberation Serif';">dk</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">eg</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">es</span> | <span style="font-family: 'Liberation Serif';">20</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">fi</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">fr</span> | <span style="font-family: 'Liberation Serif';">16</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">gd</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">gr</span> | <span style="font-family: 'Liberation Serif';">313</span> | 2 |
-| <span style="font-family: 'Liberation Serif';">gr </span> | <span style="font-family: 'Liberation Serif';">3</span> |  |
-| <span style="font-family: 'Liberation Serif';">hk</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">hu</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">ie</span> | <span style="font-family: 'Liberation Serif';">19</span> |  |
-| <span style="font-family: 'Liberation Serif';">ie </span> | <span style="font-family: 'Liberation Serif';">1</span> | 2 |
-| <span style="font-family: 'Liberation Serif';">il</span> | <span style="font-family: 'Liberation Serif';">4</span> |  |
-| <span style="font-family: 'Liberation Serif';">in</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">it</span> | <span style="font-family: 'Liberation Serif';">136</span> | 4 |
-| <span style="font-family: 'Liberation Serif';">ja</span> | <span style="font-family: 'Liberation Serif';">2</span> | 2 |
-| <span style="font-family: 'Liberation Serif';">jp</span> | <span style="font-family: 'Liberation Serif';">7</span> |  |
-| <span style="font-family: 'Liberation Serif';">kr</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">mx</span> | <span style="font-family: 'Liberation Serif';">46</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">ne</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">nl</span> | <span style="font-family: 'Liberation Serif';">24</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">no</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">nz</span> | <span style="font-family: 'Liberation Serif';">3</span> |  |
-| <span style="font-family: 'Liberation Serif';">pl</span> | <span style="font-family: 'Liberation Serif';">3</span> |  |
-| <span style="font-family: 'Liberation Serif';">pr</span> | <span style="font-family: 'Liberation Serif';">5</span> |  |
-| <span style="font-family: 'Liberation Serif';">pt</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">ro</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">ru</span> | <span style="font-family: 'Liberation Serif';">1</span> | 1 |
-| <span style="font-family: 'Liberation Serif';">sc</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">se</span> | <span style="font-family: 'Liberation Serif';">3</span> |  |
-| <span style="font-family: 'Liberation Serif';">sg</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">sl</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">tr</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">tw</span> | <span style="font-family: 'Liberation Serif';">4</span> |  |
-| <span style="font-family: 'Liberation Serif';">uk</span> | <span style="font-family: 'Liberation Serif';">112</span> | 5 |
-| <span style="font-family: 'Liberation Serif';">us</span> | <span style="font-family: 'Liberation Serif';">325</span> | 19 |
-| <span style="font-family: 'Liberation Serif';">us </span> | <span style="font-family: 'Liberation Serif';">11</span> |  |
-| <span style="font-family: 'Liberation Serif';">uy</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">vn</span> | <span style="font-family: 'Liberation Serif';">1</span> |  |
-| <span style="font-family: 'Liberation Serif';">za</span> | <span style="font-family: 'Liberation Serif';">4</span> |  |
-| <span style="font-family: 'Liberation Serif';">zm</span> | <span style="font-family: 'Liberation Serif';">2</span> |  |
-| <span style="font-family: 'Liberation Serif';">zw</span> | <span style="font-family: 'Liberation Serif';">4</span> |  |
-| <span style="font-family: 'Liberation Serif';">zw</span> | <span style="font-family: 'Liberation Serif';">4</span> |  |
-| <span style="font-family: 'Liberation Serif';">zw</span> | <span style="font-family: 'Liberation Serif';">4</span> |  |
+| al | 1 |  |
+| ar | 9 | 1 |
+| at | 10 | 2 |
+| au | 6 | 1 |
+| be | 13 |  |
+| br | 7 |  |
+| ca | 23 | 1 |
+| ch | 4 | 1 |
+| cl | 1 |  |
+| co | 1 |  |
+| cy | 2 |  |
+| de | 30 | 3 |
+| dk | 2 |  |
+| eg | 1 |  |
+| es | 20 | 1 |
+| fi | 2 |  |
+| fr | 16 | 1 |
+| gd | 1 |  |
+| gr | 313 | 2 |
+| gr  | 3 |  |
+| hk | 1 |  |
+| hu | 1 |  |
+| ie | 19 |  |
+| ie  | 1 | 2 |
+| il | 4 |  |
+| in | 1 |  |
+| it | 136 | 4 |
+| ja | 2 | 2 |
+| jp | 7 |  |
+| kr | 2 |  |
+| mx | 46 | 1 |
+| ne | 1 |  |
+| nl | 24 | 1 |
+| no | 1 |  |
+| nz | 3 |  |
+| pl | 3 |  |
+| pr | 5 |  |
+| pt | 2 |  |
+| ro | 1 |  |
+| ru | 1 | 1 |
+| sc | 1 |  |
+| se | 3 |  |
+| sg | 2 |  |
+| sl | 1 |  |
+| tr | 1 |  |
+| tw | 4 |  |
+| uk | 112 | 5 |
+| us | 325 | 19 |
+| us  | 11 |  |
+| uy | 2 |  |
+| vn | 1 |  |
+| za | 4 |  |
+| zm | 2 |  |
+| zw | 4 |  |
+| zw | 4 |  |
+| zw | 4 |  |
 | **Totals:** | 1207 | 48 |
 
  If you make use of any of these statistics we'd appreciate it if you got in touch.    

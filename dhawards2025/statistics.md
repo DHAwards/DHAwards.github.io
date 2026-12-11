@@ -1,11 +1,8 @@
 ---
-id: 1966
 title: 'DH Awards 2025 – Statistics'
 date: '2026-04-19T18:17:25+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1966'
 ---
 
 As part of **DH Awards 2025** we collected a variety of statistics. These included optional ones collected on the nominations and voting form where users chose to submit them.

@@ -1,11 +1,8 @@
 ---
-id: 1898
 title: 'DH Awards 2025 Voting'
 date: '2026-03-21T18:14:56+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1898'
 ---
 
 Please vote for the following resources in the DH Awards 2025. Anyone is allowed to vote (once). Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2025/faqs/](/dhawards2025/faqs/) for more information. We *are* sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category.
@@ -32,7 +29,7 @@ Please vote for the following resources in the DH Awards 2025. Anyone is allowed
 
 ## DH DATASET OR MODEL (e.g. a corpus of texts, table of data, model, or similar used for DH research)
 
-- Ancient-Chinese-Translation-Dataset:[ https://github.com/chowshelly101-jpg/Ancient-Chinese-Translation-Dataset/tree/main](%20https://github.com/chowshelly101-jpg/Ancient-Chinese-Translation-Dataset/tree/main)
+- Ancient-Chinese-Translation-Dataset:[ https://github.com/chowshelly101-jpg/Ancient-Chinese-Translation-Dataset/tree/main](https://github.com/chowshelly101-jpg/Ancient-Chinese-Translation-Dataset/tree/main)
 - Digital Reconstruction and Comparative Platform for the Yunjing: <https://yunjing-new.onrender.com>
 - FicSim: A Dataset for Multi-Faceted Semantic Similarity in Long-Form Fiction: <https://aclanthology.org/2025.findings-emnlp.1375/>
 - Heritage – Semantic Tools and Interoperability Survey: <https://h-setis.cnr.it/>

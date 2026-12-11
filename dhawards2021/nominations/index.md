@@ -1,11 +1,8 @@
 ---
-id: 1327
 title: 'DH Awards 2021 – Call For Nominations'
 date: '2021-12-20T11:45:20+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1327'
 ---
 
 There are translations of this page available in Chinese (Traditional and Simplified),  French, Japanese, Portuguese and Spanish (from the menu above).
@@ -42,4 +39,4 @@ The categories for the open **DH Awards 2021** are:
 
 To nominate something for the DH Awards 2021 use the form at:
 
-<span style="color: #ff0000;">**\[NOMINATIONS CLOSED ON 2022-01-30\]**</span>
+**\[NOMINATIONS CLOSED ON 2022-01-30\]**

@@ -1,11 +1,9 @@
 ---
-id: 1217
 title: 'DH Awards 2020 — Voting Announcement Chinese (Simplified)'
 date: '2021-02-15T14:08:32+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1217'
+lang: zh-Hans
 ---
 
 投票公告

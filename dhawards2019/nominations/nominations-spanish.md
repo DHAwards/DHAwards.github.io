@@ -1,11 +1,9 @@
 ---
-id: 982
 title: 'DH Awards 2019 – Call For Nominations (Spanish)'
 date: '2019-12-20T16:24:04+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=982'
+lang: es
 ---
 
 Los premios anuales DH Awards lanzan su convocatoria para nominaciones del 2019. Se pueden nominar recursos en diferentes lenguas, relacionados con las Humanidades Digitales (HD) en cualquiera de las categorías consideradas en esta convocatoria. Los DH Awards 2019 fueron nominados abiertamente por la comunidad y los votos, a su vez, fueron abiertos al público con la intención de difundir las Humanidades Digitales fuera de la esfera académica. Aunque el idioma principal de los DH Awards es el inglés, las nominaciones se pueden hacer en cualquier otra lengua. Los premios no son específicos a regiones geográficas, lenguas, conferencias, organizaciones o áreas de las Humanidades Digitales. No existe un premio con valor monetario, se trata del honor de haber ganado y la obtención del icono para el sitio ganador.

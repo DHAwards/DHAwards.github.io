@@ -1,11 +1,9 @@
 ---
-id: 1911
 title: 'DH Awards 2025 – Voting Announcement French'
 date: '2026-03-22T16:58:58+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1911'
+lang: fr
 ---
 
 Le vote pour les DH Awards 2025 est ouvert ici: [/dhawards2025/voting/](/dhawards2025/voting/) jusqu’au **2026-04-17**

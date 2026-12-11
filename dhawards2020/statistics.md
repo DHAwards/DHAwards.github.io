@@ -1,11 +1,8 @@
 ---
-id: 1291
 title: 'DH Awards 2020 – Statistics'
 date: '2021-03-07T12:45:38+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1291'
 ---
 
 As part of DH Awards 2020 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
@@ -59,7 +56,7 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 | Non-binary, Transgender | 1 | 1 |
 | Non-binary, Transgender, Agender | 0 | 1 |
 
-<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+### Countries
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
@@ -130,10 +127,10 @@ In the optional demographic questions we ask what type of job people have. This 
 
 #### Nominators: 
 
-[![](/assets/uploads/2021/03/DHAwards2020-professions-nominators-1024x661.png)](/assets/uploads/2021/03/DHAwards2020-professions-nominators.png)
+[![Word cloud of nominators' professions](/assets/uploads/2021/03/DHAwards2020-professions-nominators-1024x661.png)](/assets/uploads/2021/03/DHAwards2020-professions-nominators.png)
 
 #### **Voters:** 
 
-[![](/assets/uploads/2021/03/DHAwards2020-professions-voters-1024x665.png)](/assets/uploads/2021/03/DHAwards2020-professions-voters.png)
+[![Word cloud of voters' professions](/assets/uploads/2021/03/DHAwards2020-professions-voters-1024x665.png)](/assets/uploads/2021/03/DHAwards2020-professions-voters.png)
 
 If you make use of any of these statistics we'd appreciate it if you got in touch.

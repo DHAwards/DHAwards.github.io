@@ -1,18 +1,15 @@
 ---
-id: 546
 title: 'DH Awards 2015 Results'
 date: '2016-03-04T23:30:30+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=546'
 ---
 
 The winners of the DH Awards 2015 are as follows. Once ‘accidental’ (and not so accidental) duplicates of the 1922 ballots were removed there were 1862 ballots cast by members of the public over two weeks voting for one or more of the categories. Sorry if your favoured resource did not win — open public votes are popularity contests and some of the contestants campaigned more than the others. Since this is a DH awareness activity, if lots of people saw your favoured resource, then we all win. If you wish you may submit feedback at: <http://goo.gl/forms/RLAfuv5wDj>.
 
 ## Best Use of DH For Fun
 
- [![DHAwards2015-fun](/assets/uploads/2016/03/DHAwards2015-fun.png)](/assets/uploads/2016/03/DHAwards2015-fun.png)
+ [![DH Awards 2015 winner icon for Best Use of DH For Fun](/assets/uploads/2016/03/DHAwards2015-fun.png)](/assets/uploads/2016/03/DHAwards2015-fun.png)
 
 - **Winner:** [PAGANS (Playful Art: a GAme oN Similarity)](https://youtu.be/PgiZl6noPns?t=5m29s)
 - **1st Runner Up:** [AiRome](http://www.digitalheritage2015.org/portfolio/airome/)
@@ -28,11 +25,11 @@ The winners of the DH Awards 2015 are as follows. Once ‘accidental’ (and not
 
 ## Best DH Data Visualization
 
- [![DHAwards2015-viz](/assets/uploads/2016/03/DHAwards2015-viz.png)](/assets/uploads/2016/03/DHAwards2015-viz.png)
+ [![DH Awards 2015 winner icon for Best DH Data Visualization](/assets/uploads/2016/03/DHAwards2015-viz.png)](/assets/uploads/2016/03/DHAwards2015-viz.png)
 
 - **Winner:** [Mapping Metaphor with the Historical Thesaurus: Metaphor Map of English](http://mappingmetaphor.arts.gla.ac.uk/)
-- ****1st Runner Up:**** [Centre for Australian Art: Australian Prints + Printmaking](http://printsandprintmaking.gov.au/explore/)
-- ****2nd Runner Up:**** [Martin Grandjean: Network visualization: mapping Shakespeare’s tragedies](http://www.martingrandjean.ch/network-visualization-shakespeare/)
+- **1st Runner Up:** [Centre for Australian Art: Australian Prints + Printmaking](http://printsandprintmaking.gov.au/explore/)
+- **2nd Runner Up:** [Martin Grandjean: Network visualization: mapping Shakespeare’s tragedies](http://www.martingrandjean.ch/network-visualization-shakespeare/)
 - **Other nominees (alphabetically):**
     - [Belfast Group Poetry \| Networks](http://belfastgroup.digitalscholarship.emory.edu/)
     - [Burckhardt Source](http://burckhardtsource.org/)
@@ -45,11 +42,11 @@ The winners of the DH Awards 2015 are as follows. Once ‘accidental’ (and not
 
 ## Best Use of DH For Public Engagement
 
- [![DHAwards2015-public](/assets/uploads/2016/03/DHAwards2015-public.png)](/assets/uploads/2016/03/DHAwards2015-public.png)
+ [![DH Awards 2015 winner icon for Best Use of DH For Public Engagement](/assets/uploads/2016/03/DHAwards2015-public.png)](/assets/uploads/2016/03/DHAwards2015-public.png)
 
 - **Winner:**  [Alchimia di Jackson Pollock / Jackson Pollock: Alchemy in 3D](http://vcg.isti.cnr.it/alchemy/)
-- ****1st Runner Up:**** [Digital Codex Mendoza](http://codicemendoza.inah.gob.mx/inicio.php?lang=english)
-- ****2nd Runner Up:**** [ArtyHum Revista Digital de Artes y Humanidades](http://www.artyhum.com/)
+- **1st Runner Up:** [Digital Codex Mendoza](http://codicemendoza.inah.gob.mx/inicio.php?lang=english)
+- **2nd Runner Up:** [ArtyHum Revista Digital de Artes y Humanidades](http://www.artyhum.com/)
 - **Other nominees (alphabetically):**
     - [Aagaards Billeder / Aagaard’s Photos](http://aagaardsphotos.tumblr.com/#english)
     - [CEISMIC: Canterbury Earthquake Digital Archive](http://www.ceismic.org.nz/)
@@ -64,11 +61,11 @@ The winners of the DH Awards 2015 are as follows. Once ‘accidental’ (and not
 
 ## Best DH Tool or Suite of Tools
 
- [![DHAwards2015-tool](/assets/uploads/2016/03/DHAwards2015-tool.png)](/assets/uploads/2016/03/DHAwards2015-tool.png)
+ [![DH Awards 2015 winner icon for Best DH Tool or Suite of Tools](/assets/uploads/2016/03/DHAwards2015-tool.png)](/assets/uploads/2016/03/DHAwards2015-tool.png)
 
-- ****Winner:**** [DanteSources](http://perunaenciclopediadantescadigitale.eu/dantesources/index.html)
-- ****1st Runner Up:** [3DHOP: 3D Heritage Online Presenter](http://vcg.isti.cnr.it/3dhop/)
-- ****2nd Runner Up:**** [ALCIDE (Analysis of Language and Content In a Digital Environment)](http://celct.fbk.eu:8080/Alcide_Demo/)
+- **Winner:** [DanteSources](http://perunaenciclopediadantescadigitale.eu/dantesources/index.html)
+- **1st Runner Up:** [3DHOP: 3D Heritage Online Presenter](http://vcg.isti.cnr.it/3dhop/)
+- **2nd Runner Up:** [ALCIDE (Analysis of Language and Content In a Digital Environment)](http://celct.fbk.eu:8080/Alcide_Demo/)
 - **Other nominees (alphabetically):**
     - [digEds\_cat: Catalogue of Digital Editions](https://github.com/gfranzini/digEds_cat)
     - [GEPHI Open Graph Software](https://gephi.org/)
@@ -84,14 +81,14 @@ The winners of the DH Awards 2015 are as follows. Once ‘accidental’ (and not
 
 ## Best DH Blog Post or Series of Posts
 
- [![DHAwards2015-blog](/assets/uploads/2016/03/DHAwards2015-blog.png)](/assets/uploads/2016/03/DHAwards2015-blog.png)
+ [![DH Awards 2015 winner icon for Best DH Blog Post or Series of Posts](/assets/uploads/2016/03/DHAwards2015-blog.png)](/assets/uploads/2016/03/DHAwards2015-blog.png)
 
-- ****Winner:**** [AWOL: The Ancient World Online Blog](http://ancientworldonline.blogspot.co.uk/search?updated-min=2015-01-01T00:00:00-05:00&updated-max=2016-01-01T00:00:00-05:00&max-results=500)
-- ****1st Runner Up:**** [Sarah E. Bond: Late Antiquity, Digital Humanities, and Musings on the Classical World](https://sarahemilybond.wordpress.com/)
-- ****2nd Runner Up:****  [Martin Grandjean: \[Network analysis\] Digital Humanities on Twitter, a small-world?](http://www.martingrandjean.ch/digital-humanities-on-twitter/)
+- **Winner:** [AWOL: The Ancient World Online Blog](http://ancientworldonline.blogspot.co.uk/search?updated-min=2015-01-01T00:00:00-05:00&updated-max=2016-01-01T00:00:00-05:00&max-results=500)
+- **1st Runner Up:** [Sarah E. Bond: Late Antiquity, Digital Humanities, and Musings on the Classical World](https://sarahemilybond.wordpress.com/)
+- **2nd Runner Up:**  [Martin Grandjean: \[Network analysis\] Digital Humanities on Twitter, a small-world?](http://www.martingrandjean.ch/digital-humanities-on-twitter/)
 - **Other nominees (alphabetically):**
     - [Antonio Rojas Castro: Ser “joven investigador” en HD](http://www.antoniorojascastro.com/ser-joven-investigador-en-hd/)
-    - <span lang="zh-CN">[人文情報学月報 ](http://www.dhii.jp/DHM/)</span>[/ Digital Humanities Monthly](http://www.dhii.jp/DHM/)
+    - [人文情報学月報 ](http://www.dhii.jp/DHM/)[/ Digital Humanities Monthly](http://www.dhii.jp/DHM/)
     - [Dominic Forest: Les mots de la campagne / The words of the campaign](http://dominicforest.me/fed2015/)
     - [Fonte Gaia Blog](http://fontegaia.hypotheses.org/)
     - [Literature Geek: Digital Dissertation](http://literaturegeek.com/tag/dissertation/)

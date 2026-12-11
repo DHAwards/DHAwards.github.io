@@ -1,11 +1,8 @@
 ---
-id: 499
 title: 'DH Awards 2015 Voting'
 date: '2016-02-09T23:57:14+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=499'
 ---
 
 Please vote for the following resources from 2015 in the DH Awards 2015. Have a look over the resources in each category and then fill out the form linked to at the bottom of the the page in order to vote. For frequently asked questions please see [/dhawards2015/faqs2015/](/dhawards2015/faqs2015/) for more information. We are sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. If there are errors in your link or title please email james@dhawards.org and we will correct these.
@@ -37,11 +34,11 @@ Please vote for the following resources from 2015 in the DH Awards 2015. Have a 
 - [TEI Processing Model Toolbox](http://showcases.exist-db.org/exist/apps/tei-simple/index.html)
 - [The SAT Daizokyo Text Database](http://21dzk.l.u-tokyo.ac.jp/SAT/satdb2015.php?lang=en)
  
-<div>### Best DH Blog Post or Series of Posts
+### Best DH Blog Post or Series of Posts
 
 - [Antonio Rojas Castro: Ser “joven investigador” en HD](http://www.antoniorojascastro.com/ser-joven-investigador-en-hd/)
 - [AWOL: The Ancient World Online Blog](http://ancientworldonline.blogspot.co.uk/search?updated-min=2015-01-01T00:00:00-05:00&updated-max=2016-01-01T00:00:00-05:00&max-results=500)
-- <span style="font-family: 'Droid Sans Fallback';"><span style="font-size: small;"><span lang="zh-CN">[人文情報学月報 ](http://www.dhii.jp/DHM/)</span></span></span>[/ Digital Humanities Monthly](http://www.dhii.jp/DHM/)
+- [人文情報学月報 ](http://www.dhii.jp/DHM/)[/ Digital Humanities Monthly](http://www.dhii.jp/DHM/)
 - [Dominic Forest: Les mots de la campagne / The words of the campaign](http://dominicforest.me/fed2015/)
 - [Fonte Gaia Blog](http://fontegaia.hypotheses.org/)
 - [Literature Geek: Digital Dissertation](http://literaturegeek.com/tag/dissertation/)
@@ -54,7 +51,7 @@ Please vote for the following resources from 2015 in the DH Awards 2015. Have a 
 - [Scholarly Data Visualisations](http://scholarlyvision.tumblr.com/)
 - [Syuzhet Blog Posts (From Anglophile in Academia: Annie Swafford's Blog)](https://annieswafford.wordpress.com/syuzhet-blog-posts/)
  
- </div>### Best DH Data Visualization
+### Best DH Data Visualization
 
 - [Belfast Group Poetry \| Networks](http://belfastgroup.digitalscholarship.emory.edu/)
 - [Burckhardt Source](http://burckhardtsource.org/)
@@ -81,4 +78,4 @@ Please vote for the following resources from 2015 in the DH Awards 2015. Have a 
 - [Unpacking Manuel's Tavern](https://scholarblogs.emory.edu/unpackingmanuels/)
 - [Wearing Gay History](http://www.wearinggayhistory.com/)
  
-   <span style="color: #3366ff; font-size: 200%;">**Voting is now CLOSED! .** </span>
+   **Voting is now CLOSED! .**

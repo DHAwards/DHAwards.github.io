@@ -1,11 +1,8 @@
 ---
-id: 1722
 title: 'DH Awards 2024 – Frequently Asked Questions'
 date: '2024-12-14T16:54:05+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1722'
 ---
 
 ### NOMINATIONS
@@ -90,7 +87,7 @@ guid: 'http://dhawards.org/?page_id=1722'
 
 - **How does this relate to the official award given by this or that DH organisation?**
 
-> **It doesn’t. <span style="text-decoration: underline;">The DH Awards are not affiliated in any way with any specific DH organisation or institution</span>.** We respect the work they do in assessing the quality of DH work and awarding its excellence. The DH Awards are not in competition with these more official awards — just an open DH awareness activity. Something can be nominated in multiple contests.
+> **It doesn’t. The DH Awards are not affiliated in any way with any specific DH organisation or institution.** We respect the work they do in assessing the quality of DH work and awarding its excellence. The DH Awards are not in competition with these more official awards — just an open DH awareness activity. Something can be nominated in multiple contests.
 
 - **Can I vote for my own resource/project/work?**
 
@@ -98,7 +95,7 @@ guid: 'http://dhawards.org/?page_id=1722'
 
 - **Can I vote multiple times?**
 
-> <span style="text-decoration: underline;">**Please do not vote multiple times.**</span> The voting form asks for your email address specifically to track this. Yes, you likely  have multiple email addresses, but it really isn’t in the spirit of things. If we detect any attempted voter fraud we may remove all your votes. Instead, publicise your resource and its nomination on all the mailing lists, blogs, and tweets in your communities. Generally, if someone has voted up to 3 times we will take *only* the last chronological vote. If someone has voted more than 3 times we’ll delete all your votes entirely and look for other addresses. We also check for well-known disposable email providers etc.
+> **Please do not vote multiple times.** The voting form asks for your email address specifically to track this. Yes, you likely  have multiple email addresses, but it really isn’t in the spirit of things. If we detect any attempted voter fraud we may remove all your votes. Instead, publicise your resource and its nomination on all the mailing lists, blogs, and tweets in your communities. Generally, if someone has voted up to 3 times we will take *only* the last chronological vote. If someone has voted more than 3 times we’ll delete all your votes entirely and look for other addresses. We also check for well-known disposable email providers etc.
 
 - **Do I have to vote in all categories?**
 
@@ -112,7 +109,7 @@ guid: 'http://dhawards.org/?page_id=1722'
 
 - **Is there a cash prize given with the award?**
 
-> <span style="text-decoration: underline;">**No, absolutely not**. **We have no sponsors, no money, and provide no cash prizes.**</span>  What you get is the honor of having won and a little icon to put on your website. Just to say that again, **there are no tangible prizes of any sort.**
+> **No, absolutely not**. **We have no sponsors, no money, and provide no cash prizes.**  What you get is the honor of having won and a little icon to put on your website. Just to say that again, **there are no tangible prizes of any sort.**
 
 - **Where can I find out who won?**
 
@@ -120,11 +117,11 @@ guid: 'http://dhawards.org/?page_id=1722'
 
 - **Are the winners the ‘best’ resources nominated?**
 
-> <span style="text-decoration: underline;">**Probably not.**</span> The ‘winners’ are the ones who get the most votes, and they may get many votes for all sorts of reasons. For example, they may have publicised the voting very well amongst their friends and communities. We hope that people doing this encourage voters to look at **other** resources and other categories. If so, then the greater awareness of DH resources means that all nominated resources are winners in some slightly vague and undefined way.
+> **Probably not.** The ‘winners’ are the ones who get the most votes, and they may get many votes for all sorts of reasons. For example, they may have publicised the voting very well amongst their friends and communities. We hope that people doing this encourage voters to look at **other** resources and other categories. If so, then the greater awareness of DH resources means that all nominated resources are winners in some slightly vague and undefined way.
 
 -  **Do you list exactly how many votes each resource got?**
 
-> <span style="text-decoration: underline;">**No.** We’re not into embarrassing people.</span> We list which resources were candidates for voting on the nominations page, we list the winners in each category (and 1st and 2nd runners up),  and we list the total number of ballots on the statistics page. We do not list the total number of votes for any particular resource. We do tend to make overall aggregate [statistics](/dhawards2023/statistics) available as well.
+> **No.** We’re not into embarrassing people. We list which resources were candidates for voting on the nominations page, we list the winners in each category (and 1st and 2nd runners up),  and we list the total number of ballots on the statistics page. We do not list the total number of votes for any particular resource. We do tend to make overall aggregate [statistics](/dhawards2023/statistics) available as well.
 
 - **Where are voters from? What languages do they speak? What browsers do they use? What data do you collect from those visiting the website?**
 

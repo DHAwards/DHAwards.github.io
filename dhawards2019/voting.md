@@ -1,11 +1,8 @@
 ---
-id: 1045
 title: 'DH Awards 2019 Voting'
 date: '2020-02-09T16:07:24+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1045'
 ---
 
 Please vote for the following resources from 2019 in the DH Awards 2019. Have a look over the resources in each category and then fill out the form linked to **at the bottom of the page** in order to vote. For frequently asked questions please see [/dhawards2019/faqs/](/dhawards2019/faqs/) for more information. We are sorry if your nominated resource wasn’t passed by the committee, all decisions are final once voting opens. We may also have moved it to a different category. If you own the resource and there are errors in your title or URL please email james at dhawards.org and we will correct these.
@@ -183,6 +180,6 @@ Please vote for the following resources from 2019 in the DH Awards 2019. Have a 
 - TTHub. Recursos sobre tecnología del texto y edición digital   
     <https://tthub.io/>
 
-<span style="color: #3366ff; font-size: 200%;">**VOTE AT:**</span>
+**VOTE AT:**
 
-# <span style="color: #0000ff;"><https://forms.gle/vTRMyvYGCe1HXLqz6></span>
+# <https://forms.gle/vTRMyvYGCe1HXLqz6>

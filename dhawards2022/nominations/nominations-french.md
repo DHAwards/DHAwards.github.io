@@ -1,11 +1,9 @@
 ---
-id: 1461
 title: 'DH Awards 2022 – Call For Nominations (French)'
 date: '2022-12-11T17:55:20+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1461'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2022**
@@ -35,4 +33,4 @@ Les catégories des **DH Awards 2022** sont:
 
 Pour nommer une ressources pour les **DH Awards 2022**, visitez la page des nominations ici:
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/59Q4yPPF8xCmTSyZ9)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/59Q4yPPF8xCmTSyZ9)

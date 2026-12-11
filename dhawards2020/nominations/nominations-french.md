@@ -1,11 +1,9 @@
 ---
-id: 1154
 title: 'DH Awards 2020 – Call For Nominations (French)'
 date: '2020-12-05T17:35:20+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1154'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2020**

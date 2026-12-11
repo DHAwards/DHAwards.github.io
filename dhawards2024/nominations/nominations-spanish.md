@@ -1,11 +1,9 @@
 ---
-id: 1733
 title: 'DH Awards 2024 – Call For Nominations (Spanish)'
 date: '2024-12-14T17:32:28+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1733'
+lang: es
 ---
 
 Los premios anuales **DH Awards** lanzan su convocatoria para nominaciones del **2024**. Se pueden nominar recursos en diferentes lenguas, relacionados con las Humanidades Digitales (HD) en cualquiera de las categorías consideradas en esta convocatoria. Los **DH Awards 2024** son nominados abiertamente por la comunidad y los votos, a su vez, son abiertos al público con la intención de difundir las Humanidades Digitales fuera de la esfera académica. Aunque el idioma principal de los DH Awards es el inglés, las nominaciones se pueden hacer en cualquier otra lengua. Los premios no son específicos a regiones geográficas, lenguas, conferencias, organizaciones o áreas de las Humanidades Digitales. No existe un premio con valor monetario, se trata del honor de haber ganado y la obtención del icono para el sitio ganador.
@@ -35,4 +33,4 @@ Las categorías para los premios abiertos **DH Awards 2024** son las siguientes
 
 Las nominaciones para los **DH Awards 2024**, favor de visitar la página de nominaciones en:
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/SkcTqSbGeX81CsPG8)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/SkcTqSbGeX81CsPG8)

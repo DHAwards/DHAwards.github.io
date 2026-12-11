@@ -1,18 +1,15 @@
 ---
-id: 685
 title: 'DH Awards 2017 Results'
 date: '2017-12-13T17:43:32+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=685'
 ---
 
-The winners of the DH Awards 2017 are as follows. Once duplicates were removed, from the 4130 ballots cast there were 4069 ballots accepted as cast by members of the public over two weeks voting for one or more of the categories. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Since this is a DH awareness activity, if lots of people saw your favoured resource, <span style="text-decoration: underline;">then we all win!</span>
+The winners of the DH Awards 2017 are as follows. Once duplicates were removed, from the 4130 ballots cast there were 4069 ballots accepted as cast by members of the public over two weeks voting for one or more of the categories. Sorry if your favoured resource did not win — open public votes are popularity contests not necessarily a measure of worth and some of the resources campaigned more successfully than the others. Since this is a DH awareness activity, if lots of people saw your favoured resource, then we all win!
 
 ## Best Use of DH For Fun
 
- [![](/assets/uploads/2018/03/DHAwards2017-fun.png)](/assets/uploads/2018/03/DHAwards2017-fun.png)
+ [![DH Awards 2017 winner icon for Best Use of DH For Fun](/assets/uploads/2018/03/DHAwards2017-fun.png)](/assets/uploads/2018/03/DHAwards2017-fun.png)
 
 - **Winner:** Cancionero Escolar <http://www.banrepcultural.org/cancionero/>
 - **1st Runner Up:** Visual Haggard [http://www.visualhaggard.org](http://www.visualhaggard.org/)
@@ -26,7 +23,7 @@ The winners of the DH Awards 2017 are as follows. Once duplicates were removed, 
 
 ## Best DH Data Visualization
 
- [![](/assets/uploads/2018/03/DHAwards2017-viz.png)](/assets/uploads/2018/03/DHAwards2017-viz.png)
+ [![DH Awards 2017 winner icon for Best DH Data Visualization](/assets/uploads/2018/03/DHAwards2017-viz.png)](/assets/uploads/2018/03/DHAwards2017-viz.png)
 
 - **Winner:** Mapping Islamophobia: Visualizing Islamophobia and Its Effects <http://mappingislamophobia.org/>
 - **1st Runner Up:** The Shape of History [http://shapeofhistory.net](http://shapeofhistory.net/)
@@ -40,7 +37,7 @@ The winners of the DH Awards 2017 are as follows. Once duplicates were removed, 
 
 ## Best Use of DH For Public Engagement
 
- [![](/assets/uploads/2018/03/DHAwards2017-public.png)](/assets/uploads/2018/03/DHAwards2017-public.png)
+ [![DH Awards 2017 winner icon for Best Use of DH For Public Engagement](/assets/uploads/2018/03/DHAwards2017-public.png)](/assets/uploads/2018/03/DHAwards2017-public.png)
 
 - **Winner:** Imágenes y Relatos de un Viaje Por Colombia <http://www.banrep.gov.co/impresiones-de-un-viaje/>
 - **1st Runner Up:** Memoria Chilena [http://www.memoriachilena.cl](http://www.memoriachilena.cl/)
@@ -68,7 +65,7 @@ The winners of the DH Awards 2017 are as follows. Once duplicates were removed, 
 
 ## Best DH Tool or Suite of Tools
 
- [![](/assets/uploads/2018/03/DHAwards2017-tool.png)](/assets/uploads/2018/03/DHAwards2017-tool.png)
+ [![DH Awards 2017 winner icon for Best DH Tool or Suite of Tools](/assets/uploads/2018/03/DHAwards2017-tool.png)](/assets/uploads/2018/03/DHAwards2017-tool.png)
 
 - **Winner:** Checklist for Digital Humanities Projects <http://humanidadesdigitales.net/evaluacion/eng/>
 - **1st Runner Up:**
@@ -89,7 +86,7 @@ The winners of the DH Awards 2017 are as follows. Once duplicates were removed, 
 
 ## Best DH Blog Post or Series of Posts
 
- [![](/assets/uploads/2018/03/DHAwards2017-blog.png)](/assets/uploads/2018/03/DHAwards2017-blog.png)
+ [![DH Awards 2017 winner icon for Best DH Blog Post or Series of Posts](/assets/uploads/2018/03/DHAwards2017-blog.png)](/assets/uploads/2018/03/DHAwards2017-blog.png)
 
 - **Winner:**  The Programming Historian en español <https://programminghistorian.org/posts/noticias-PH-espanol>
 - **1st Runner Up:**  The Public Medievalist Special Series: Race, Racism and the Middle Ages <https://www.publicmedievalist.com/race-racism-middle-ages-toc/>

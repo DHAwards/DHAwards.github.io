@@ -1,11 +1,8 @@
 ---
-id: 1467
 title: 'DH Awards 2022 – Statistics'
 date: '2023-04-03T12:20:56+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1467'
 ---
 
 As part of DH Awards 2022 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
@@ -43,19 +40,19 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 | Agender |   | 3 |
 | Other |   | 3 |
 | Transgender |   | 2 |
-| <div><div>Female, I do not wish to answer (you do not have to, this question is optional)</div></div> |   | 1 |
-| <div><div>Female, Non-binary, I do not wish to answer (you do not have to, this question is optional)</div></div> |   | 1 |
+| Female, I do not wish to answer (you do not have to, this question is optional) |   | 1 |
+| Female, Non-binary, I do not wish to answer (you do not have to, this question is optional) |   | 1 |
 | Female, Questioning or Unsure |   | 1 |
 | Genderfluid, Non-binary |   | 1 |
-| <div><div>I do not wish to answer (you do not have to, this question is optional), Female</div></div> |   | 1 |
+| I do not wish to answer (you do not have to, this question is optional), Female |   | 1 |
 | Male, Female |   | 1 |
-| <div><div>Male, Questioning or Unsure, I do not wish to answer (you do not have to, this question is optional)</div></div> |   | 1 |
+| Male, Questioning or Unsure, I do not wish to answer (you do not have to, this question is optional) |   | 1 |
 | Non-binary, Female | 6 | 1 |
 | Questioning or Unsure, Genderfluid |   | 1 |
 | Questioning or Unsure, Non-binary |   | 1 |
 | Non-binary, Agender | 1 |   |
 
-<span style="color: inherit; font-size: 1.56em; font-weight: 600;">Countries</span>
+### Countries
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 

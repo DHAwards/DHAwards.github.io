@@ -1,11 +1,9 @@
 ---
-id: 1315
 title: 'DH Awards 2021 – Call For Nominations (French)'
 date: '2021-12-20T12:15:50+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1315'
+lang: fr
 ---
 
 ### **APPEL À NOMINATIONS POUR LES DH AWARDS 2021**

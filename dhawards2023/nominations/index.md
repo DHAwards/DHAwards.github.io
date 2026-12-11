@@ -1,11 +1,8 @@
 ---
-id: 1589
 title: 'DH Awards 2023 – Call For Nominations'
 date: '2023-12-16T13:21:43+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1589'
 ---
 
 There are translations of this page available in Chinese (Traditional and Simplified),  French, Japanese, Portuguese and Spanish (from the menu above).
@@ -37,4 +34,4 @@ The categories for the open **DH Awards 2023** are:
 
 To nominate something for the DH Awards 2023 use the form at:
 
-[<span style="text-decoration: underline;"><span style="color: #0000ff;">**NOMINATE SOMETHING HERE!**</span></span>](https://forms.gle/MPJSyte9erd2uCwLA)
+[**NOMINATE SOMETHING HERE!**](https://forms.gle/MPJSyte9erd2uCwLA)

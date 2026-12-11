@@ -1,11 +1,9 @@
 ---
-id: 1993
 title: 'DH Awards 2026 – Call For Nominations (Japanese)'
 date: '2026-07-20T11:49:01+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1993'
+lang: ja
 ---
 
 今年も開催されるデジタル人文学アウォーズ**（DH Awards）2026** では、現在推薦を受け付けております！今年のいずれかの部門で表彰されるにふさわしいと思ったデジタル人文学のリソースであれば、どの言語のものでも、ぜひご推薦してください。デジタル人文学に関心をもってもらう活動の一環として、昨年のアウォーズでは皆様からオープンに幅広く推薦していただき、一般の方々によってオープンに投票していただきました。このアウォーズは英語で運用されていますが、推薦対象は、どの言語のどんなリソースでも大丈夫です。このアウォーズは、地理、言語、会議、組織、人文学の分野のいずれにも特化しません。ただし、金銭的な表彰はありません。表彰されたという栄誉と、あなたのWebサイト用のアイコンが提供されるだけです。
@@ -35,4 +33,4 @@ guid: 'http://dhawards.org/?page_id=1993'
 
 デジタル人文学アウォーズ **2026**への推薦をするにあたっては、以下の推薦サイトにアクセスしてください。
 
-## **<mark class="has-inline-color has-vivid-cyan-blue-color" style="background-color:rgba(0, 0, 0, 0)"><span style="text-decoration: underline;">[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)</span></mark>**
+## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**

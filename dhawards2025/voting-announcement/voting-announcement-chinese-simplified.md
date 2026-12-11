@@ -1,11 +1,9 @@
 ---
-id: 1915
 title: 'DH Awards 2025 — Voting Announcement Chinese (Simplified)'
 date: '2026-03-22T17:20:23+00:00'
 author: James-C
-excerpt: ''
 layout: page
-guid: 'http://dhawards.org/?page_id=1915'
+lang: zh-Hans
 ---
 
 投票公告
