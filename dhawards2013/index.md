@@ -9,9 +9,9 @@ The annual open DH Awards 2013 has closed. The open DH Awards 2013 are openly no
 
 ## Explore DH Awards 2013
 
-- [Call for nominations](/dhawards2013/nominations/)
+- [Nominations](/dhawards2013/nominations/)
 - [Voting](/dhawards2013/voting/)
 - [Results](/dhawards2013/results/)
 - [Statistics](/dhawards2013/statistics/)
-- [Nominations committee](/dhawards2013/committee/)
-- [Frequently asked questions](/dhawards2013/faqs2013/)
+- [Nominations Committee](/dhawards2013/committee/)
+- [Frequently Asked Questions](/dhawards2013/faqs2013/)

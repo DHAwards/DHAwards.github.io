@@ -9,6 +9,6 @@ Digital Humanities Awards are a set of entirely open annual awards run as a DH a
 
 ## Explore DH Awards 2026
 
-- [Call for nominations](/dhawards2026/nominations/) (translations: [Chinese (Simplified)](/dhawards2026/nominations/nominations-chinese-simplified/), [Chinese (Traditional)](/dhawards2026/nominations/nominations-chinese-traditional/), [French](/dhawards2026/nominations/nominations-french/), [Japanese](/dhawards2026/nominations/nominations-japanese/), [Portuguese](/dhawards2026/nominations/nominations-portuguese/), [Spanish](/dhawards2026/nominations/nominations-spanish/))
-- [Nominations committee](/dhawards2026/committee/)
-- [Frequently asked questions](/dhawards2026/faqs/)
+- [Call For Nominations](/dhawards2026/nominations/) (translations: [Chinese – Simplified](/dhawards2026/nominations/nominations-chinese-simplified/), [Chinese – Traditional](/dhawards2026/nominations/nominations-chinese-traditional/), [French](/dhawards2026/nominations/nominations-french/), [Japanese](/dhawards2026/nominations/nominations-japanese/), [Portuguese](/dhawards2026/nominations/nominations-portuguese/), [Spanish](/dhawards2026/nominations/nominations-spanish/))
+- [Nominations Committee](/dhawards2026/committee/)
+- [Frequently Asked Questions](/dhawards2026/faqs/)

@@ -9,10 +9,13 @@ Digital Humanities Awards are a set of entirely open annual awards run as a DH a
 
 ## Explore DH Awards 2014
 
-- [Call for nominations](/dhawards2014/nominations/) (translations: [French](/dhawards2014/nominations/nominations-french/), [Japanese](/dhawards2014/nominations/nominations-japanese/), [Spanish](/dhawards2014/nominations/nominations-spanish/))
-- [Voting announcement](/dhawards2014/voting-announcement/) (translations: [French](/dhawards2014/voting-announcement-french/), [Japanese](/dhawards2014/voting-announcement-japanese/), [Spanish](/dhawards2014/voting-announcement-spanish/))
+- [Nominations](/dhawards2014/nominations/) (translations: [French](/dhawards2014/nominations/nominations-french/), [Japanese](/dhawards2014/nominations/nominations-japanese/), [Spanish](/dhawards2014/nominations/nominations-spanish/))
+- [Voting Announcement](/dhawards2014/voting-announcement/)
+- [Voting Announcement – French](/dhawards2014/voting-announcement-french/)
+- [Voting Announcement – Japanese](/dhawards2014/voting-announcement-japanese/)
+- [Voting Announcement – Spanish](/dhawards2014/voting-announcement-spanish/)
 - [Voting](/dhawards2014/voting/)
 - [Results](/dhawards2014/results/)
 - [Statistics](/dhawards2014/statistics/)
-- [Nominations committee](/dhawards2014/committee/)
-- [Frequently asked questions](/dhawards2014/faqs2014/)
+- [Nominations Committee](/dhawards2014/committee/)
+- [Frequently Asked Questions](/dhawards2014/faqs2014/)

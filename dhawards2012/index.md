@@ -28,8 +28,8 @@ layout: page
 
 ## Explore DH Awards 2012
 
-- [Call for nominations](/dhawards2012/nominations/)
+- [Nominations](/dhawards2012/nominations/)
 - [Voting](/dhawards2012/voting/)
 - [Results](/dhawards2012/results/)
-- [Nominations committee](/dhawards2012/committee/)
-- [Frequently asked questions](/dhawards2012/faqs/)
+- [Nominations Committee](/dhawards2012/committee/)
+- [Frequently Asked Questions](/dhawards2012/faqs/)

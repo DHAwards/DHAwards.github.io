@@ -9,10 +9,9 @@ Digital Humanities Awards are a set of entirely open annual awards run as a DH a
 
 ## Explore DH Awards 2025
 
-- [Call for nominations](/dhawards2025/nominations/) (translations: [Chinese (Simplified)](/dhawards2025/nominations/nominations-chinese-simplified/), [Chinese (Traditional)](/dhawards2025/nominations/nominations-chinese-traditional/), [French](/dhawards2025/nominations/nominations-french/), [Japanese](/dhawards2025/nominations/nominations-japanese/), [Portuguese](/dhawards2025/nominations/nominations-portuguese/), [Spanish](/dhawards2025/nominations/nominations-spanish/))
-- [Voting announcement](/dhawards2025/voting-announcement/) (translations: [Chinese (Simplified)](/dhawards2025/voting-announcement/voting-announcement-chinese-simplified/), [Chinese (Traditional)](/dhawards2025/voting-announcement/voting-announcement-chinese-traditional/), [French](/dhawards2025/voting-announcement/voting-announcement-french/), [Japanese](/dhawards2025/voting-announcement/voting-announcement-japanese/), [Portuguese](/dhawards2025/voting-announcement/voting-announcement-portuguese/), [Spanish](/dhawards2025/voting-announcement/voting-announcement-spanish/))
+- [Call For Nominations](/dhawards2025/nominations/) (translations: [Chinese – Simplified](/dhawards2025/nominations/nominations-chinese-simplified/), [Chinese – Traditional](/dhawards2025/nominations/nominations-chinese-traditional/), [French](/dhawards2025/nominations/nominations-french/), [Japanese](/dhawards2025/nominations/nominations-japanese/), [Portuguese](/dhawards2025/nominations/nominations-portuguese/), [Spanish](/dhawards2025/nominations/nominations-spanish/))
+- [Voting Announcement](/dhawards2025/voting-announcement/) (translations: [Chinese – Simplified](/dhawards2025/voting-announcement/voting-announcement-chinese-simplified/), [Chinese – Traditional](/dhawards2025/voting-announcement/voting-announcement-chinese-traditional/), [French](/dhawards2025/voting-announcement/voting-announcement-french/), [Japanese](/dhawards2025/voting-announcement/voting-announcement-japanese/), [Portuguese](/dhawards2025/voting-announcement/voting-announcement-portuguese/), [Spanish](/dhawards2025/voting-announcement/voting-announcement-spanish/))
 - [Voting](/dhawards2025/voting/)
 - [Results](/dhawards2025/results/)
 - [Statistics](/dhawards2025/statistics/)
-- [Nominations committee](/dhawards2025/committee/)
-- [Frequently asked questions](/dhawards2025/faqs/)
+- [Nominations Committee](/dhawards2025/committee/)

@@ -9,10 +9,10 @@ Digital Humanities Awards are a set of entirely open annual awards run as a DH a
 
 ## Explore DH Awards 2018
 
-- [Call for nominations](/dhawards2018/nominations/) (translations: [Chinese (Simplified)](/dhawards2018/nominations/nominations-chinese-simplified/), [Chinese (Traditional)](/dhawards2018/nominations/nominations-chinese-traditional/), [French](/dhawards2018/nominations/nominations-french/), [Japanese](/dhawards2018/nominations/nominations-japanese/), [Portuguese](/dhawards2018/nominations/nominations-portuguese/), [Spanish](/dhawards2018/nominations/nominations-spanish/))
-- [Voting announcement](/dhawards2018/voting-announcement/) (translations: [Chinese (Simplified)](/dhawards2018/voting-announcement/voting-announcement-chinese-simplified/), [Chinese (Traditional)](/dhawards2018/voting-announcement/voting-announcement-chinese-traditional/), [French](/dhawards2018/voting-announcement/voting-announcement-french/), [Japanese](/dhawards2018/voting-announcement/voting-announcement-japanese/), [Portuguese](/dhawards2018/voting-announcement/voting-announcement-portuguese/), [Spanish](/dhawards2018/voting-announcement/voting-announcement-spanish/))
+- [Call For Nominations](/dhawards2018/nominations/) (translations: [Chinese – Simplified](/dhawards2018/nominations/nominations-chinese-simplified/), [Chinese – Traditional](/dhawards2018/nominations/nominations-chinese-traditional/), [French](/dhawards2018/nominations/nominations-french/), [Japanese](/dhawards2018/nominations/nominations-japanese/), [Portuguese](/dhawards2018/nominations/nominations-portuguese/), [Spanish](/dhawards2018/nominations/nominations-spanish/))
+- [Voting Announcement](/dhawards2018/voting-announcement/) (translations: [Chinese – Simplified](/dhawards2018/voting-announcement/voting-announcement-chinese-simplified/), [Chinese – Traditional](/dhawards2018/voting-announcement/voting-announcement-chinese-traditional/), [French](/dhawards2018/voting-announcement/voting-announcement-french/), [Japanese](/dhawards2018/voting-announcement/voting-announcement-japanese/), [Portuguese](/dhawards2018/voting-announcement/voting-announcement-portuguese/), [Spanish](/dhawards2018/voting-announcement/voting-announcement-spanish/))
 - [Voting](/dhawards2018/voting/)
 - [Results](/dhawards2018/results/)
 - [Statistics](/dhawards2018/statistics/)
-- [Nominations committee](/dhawards2018/committee/)
-- [Frequently asked questions](/dhawards2018/faqs/)
+- [Nominations Committee](/dhawards2018/committee/)
+- [Frequently Asked Questions](/dhawards2018/faqs/)

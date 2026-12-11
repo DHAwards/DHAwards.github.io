@@ -9,10 +9,13 @@ Digital Humanities Awards are a set of entirely open annual awards run as a DH a
 
 ## Explore DH Awards 2016
 
-- [Call for nominations](/dhawards2016/nominations/) (translations: [French](/dhawards2016/nominations/nominations-french/), [Japanese](/dhawards2016/nominations/nominations-japanese/), [Spanish](/dhawards2016/nominations/nominations-spanish/))
-- [Voting announcement](/dhawards2016/voting-announcement/) (translations: [French](/dhawards2016/voting-announcement-french/), [Japanese](/dhawards2016/voting-announcement-japanese/), [Spanish](/dhawards2016/voting-announcement-spanish/))
+- [Call For Nominations](/dhawards2016/nominations/) (translations: [French](/dhawards2016/nominations/nominations-french/), [Japanese](/dhawards2016/nominations/nominations-japanese/), [Spanish](/dhawards2016/nominations/nominations-spanish/))
+- [Voting Announcement](/dhawards2016/voting-announcement/)
+- [Voting Announcement – French](/dhawards2016/voting-announcement-french/)
+- [Voting Announcement – Japanese](/dhawards2016/voting-announcement-japanese/)
+- [Voting Announcement – Spanish](/dhawards2016/voting-announcement-spanish/)
 - [Voting](/dhawards2016/voting/)
 - [Results](/dhawards2016/results/)
 - [Statistics](/dhawards2016/statistics/)
-- [Nominations committee](/dhawards2016/committee/)
-- [Frequently asked questions](/dhawards2016/faqs2016/)
+- [Nominations Committee](/dhawards2016/committee/)
+- [Frequently Asked Questions](/dhawards2016/faqs2016/)
