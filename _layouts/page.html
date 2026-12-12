@@ -1,0 +1,62 @@
+---
+layout: default
+---
+{%- comment -%}
+  Page layout: minima's page layout plus
+    * on pages inside a year (/dhawardsYYYY/...): a breadcrumb back to that year's page
+    * on a year's own page: links to the previous and next year, when they exist
+{%- endcomment -%}
+{%- assign dh_parts = page.url | split: '/' -%}
+{%- assign dh_section = dh_parts[1] | default: '' -%}
+{%- assign dh_year = '' -%}
+{%- if dh_section contains 'dhawards' -%}
+  {%- assign dh_candidate = dh_section | remove: 'dhawards' -%}
+  {%- if dh_candidate.size == 4 -%}{%- assign dh_year = dh_candidate -%}{%- endif -%}
+{%- endif -%}
+{%- if dh_year != '' -%}
+  {%- capture dh_year_url %}/dhawards{{ dh_year }}/{% endcapture -%}
+{%- endif -%}
+
+<article class="post">
+
+  {%- if dh_year != '' and page.url != dh_year_url %}
+  <nav class="dh-crumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="{{ '/' | relative_url }}">DH Awards</a></li>
+      <li><a href="{{ dh_year_url | relative_url }}">DH Awards {{ dh_year }}</a></li>
+    </ol>
+  </nav>
+  {%- endif %}
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+  </header>
+
+  <div class="post-content">
+    {{ content }}
+  </div>
+
+  {%- if dh_year != '' and page.url == dh_year_url %}
+  {%- assign dh_y = dh_year | plus: 0 -%}
+  {%- assign dh_prev = dh_y | minus: 1 -%}
+  {%- assign dh_next = dh_y | plus: 1 -%}
+  {%- capture dh_prev_url %}/dhawards{{ dh_prev }}/{% endcapture -%}
+  {%- capture dh_next_url %}/dhawards{{ dh_next }}/{% endcapture -%}
+  {%- assign dh_prev_page = site.pages | where: "url", dh_prev_url | first -%}
+  {%- assign dh_next_page = site.pages | where: "url", dh_next_url | first -%}
+  <nav class="dh-yearnav" aria-label="Other years">
+    {%- if dh_prev_page %}
+    <a class="dh-yearnav-prev" rel="prev" href="{{ dh_prev_url | relative_url }}">&larr; DH Awards {{ dh_prev }}</a>
+    {%- else %}
+    <span></span>
+    {%- endif %}
+    <a class="dh-yearnav-all" href="{{ '/archive/' | relative_url }}">All years</a>
+    {%- if dh_next_page %}
+    <a class="dh-yearnav-next" rel="next" href="{{ dh_next_url | relative_url }}">DH Awards {{ dh_next }} &rarr;</a>
+    {%- else %}
+    <span></span>
+    {%- endif %}
+  </nav>
+  {%- endif %}
+
+</article>
