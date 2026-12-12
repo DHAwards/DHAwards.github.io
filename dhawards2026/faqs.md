@@ -86,7 +86,7 @@ layout: page
 
 - **Your website starts with 'http' rather than 'https', does that mean that my data is at risk or it is a dodgy website?**
 
-> **No!** It is true that the installation uses\| 'http' rather than 'https' (http with SSL). The latter *is* better and more secure. However, this site is a mirrored sub-domain which does not allow 'https' without full proper hosting. This would cost us money rather than just using an existing site. However, and this is important, **the forms for nominations and voting are always done using secure Google Forms using an https URL**. If your browser warns you about getting to the DH Awards site, http://dhawards.org/ it is safe it ignore this warning in this instance. We do plan to migrate away from our current hosting setup at some point.
+> **No!** Previous to 2026 the website used 'http' rather than 'https' (http with SSL). The latter *is* better and more secure. However, this site is a mirrored sub-domain which does not allow 'https' without full proper hosting. This would cost us money rather than just using an existing site. However, and this is important, **the forms for nominations and voting are always done using secure Google Forms using an https URL**. If your browser warns you about getting to the DH Awards site, http://dhawards.org/ it is safe it ignore this warning in this instance. Since 2026 when this migrated to other hosting, this is no longer an issue.
 
 ### VOTING
 

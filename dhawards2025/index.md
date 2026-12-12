@@ -16,3 +16,4 @@ Digital Humanities Awards are a set of entirely open annual awards run as a DH a
 - [Results](/dhawards2025/results/)
 - [Statistics](/dhawards2025/statistics/)
 - [Nominations Committee](/dhawards2025/committee/)
+- [Frequently Asked Questions](/dhawards2025/faqs/)
