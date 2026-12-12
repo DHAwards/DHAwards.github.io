@@ -192,8 +192,9 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
   .dh-menu li.has-children { align-items: stretch; display: flex; flex-wrap: wrap; }
   .dh-menu li.has-children > a, .dh-menu li.has-children > .menu-label { flex: 1 1 auto; }
   .dh-menu li.has-children > a::after, .dh-menu li.has-children > .menu-label::after { display: none; }
-  .dh-menu li.has-children > ul { display: none; flex: 1 1 100%; }
-  .dh-menu li.has-children.open > ul { display: block; }
+  .dh-menu li.has-children > ul { flex: 1 1 100%; }
+  .dh-js .dh-menu li.has-children > ul { display: none; }
+  .dh-js .dh-menu li.has-children.open > ul { display: block; }
 
   .dh-sub-toggle {
     background: none; border: 0; color: inherit; cursor: pointer; display: block;
@@ -214,6 +215,14 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 }
 @media (max-width: 760px) {
   .dh-menu ul .dh-sub-toggle { background: none; color: #000; }
+  /* the current page and its parents: coloured text on white (the wide-screen rule makes them white,
+     which disappears here, especially for links already visited) */
+  .dh-menu li.current > a, .dh-menu li.ancestor > a, .dh-menu li:hover > a,
+  .dh-menu li.current > a:visited, .dh-menu li.ancestor > a:visited, .dh-menu li:hover > a:visited,
+  .dh-menu li:focus-within > a, .dh-menu li:focus-within > a:visited {
+    background: none; color: $dh-hover;
+  }
+  .dh-menu li > a:focus, .dh-menu li > a:focus:visited { background: $dh-menu-hover; color: #fff; }
 }
 
 /* breadcrumb above the page title */
