@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2012'
+description: 'The DH Awards 2012: open community awards for digital humanities resources. Find the call for nominations, voting, results and FAQs.'
 date: '2012-12-15T17:28:02+00:00'
 author: James-C
 layout: page

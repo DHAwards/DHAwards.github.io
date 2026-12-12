@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2021 – Frequently Asked Questions'
+description: 'Answers to frequently asked questions about nominating, voting and running the DH Awards 2021.'
 date: '2021-12-20T12:37:45+00:00'
 author: James-C
 layout: page

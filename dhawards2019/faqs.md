@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2019 – Frequently Asked Questions'
+description: 'Answers to frequently asked questions about nominating, voting and running the DH Awards 2019.'
 date: '2019-12-20T16:50:55+00:00'
 author: James-C
 layout: page

@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2024 Results'
+description: 'The winners, runners-up and other nominees of the DH Awards 2024, chosen by public vote in each category.'
 date: '2025-04-10T16:51:32+00:00'
 author: James-C
 layout: page

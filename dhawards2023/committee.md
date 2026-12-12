@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2023 – Nominations Committee'
+description: 'The international nominations committee that oversaw the DH Awards 2023.'
 date: '2023-12-16T13:12:24+00:00'
 author: James-C
 layout: page

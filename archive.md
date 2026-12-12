@@ -1,5 +1,6 @@
 ---
 title: 'Archive'
+description: 'Archive of every year of the Digital Humanities Awards, with links to each year''s nominations, voting and results.'
 date: '2022-12-11T18:14:37+00:00'
 author: James-C
 layout: page

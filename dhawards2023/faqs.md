@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2023 – Frequently Asked Questions'
+description: 'Answers to frequently asked questions about nominating, voting and running the DH Awards 2023.'
 date: '2023-12-16T13:18:41+00:00'
 author: James-C
 layout: page

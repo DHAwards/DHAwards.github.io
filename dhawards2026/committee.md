@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2026 – Nominations Committee'
+description: 'The international nominations committee that oversaw the DH Awards 2026.'
 date: '2026-07-20T11:40:26+00:00'
 author: James-C
 layout: page

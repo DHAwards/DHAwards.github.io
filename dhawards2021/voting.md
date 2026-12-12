@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2021 Voting'
+description: 'The nominated resources and voting form for the DH Awards 2021, listed by category.'
 date: '2022-02-26T15:18:31+00:00'
 author: James-C
 layout: page

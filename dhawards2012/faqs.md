@@ -1,5 +1,6 @@
 ---
 title: 'Frequently Asked Questions 2012'
+description: 'Answers to frequently asked questions about nominating, voting and running the DH Awards 2012.'
 date: '2013-01-09T10:59:54+00:00'
 author: James-C
 layout: page

@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2019'
+description: 'The DH Awards 2019: open community awards for digital humanities resources. Find the call for nominations, voting, results and FAQs.'
 date: '2019-12-20T16:25:38+00:00'
 author: James-C
 layout: page

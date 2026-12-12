@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2018 Voting'
+description: 'The nominated resources and voting form for the DH Awards 2018, listed by category.'
 date: '2019-02-14T19:08:35+00:00'
 author: James-C
 layout: page

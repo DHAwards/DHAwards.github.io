@@ -10,3 +10,9 @@ plugins:
   - jekyll-seo-tag
 exclude:
   - README.md
+logo: /assets/DHAwards.png
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/DHAwards.png

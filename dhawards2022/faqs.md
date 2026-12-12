@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2022 – Frequently Asked Questions'
+description: 'Answers to frequently asked questions about nominating, voting and running the DH Awards 2022.'
 date: '2022-12-11T15:44:50+00:00'
 author: James-C
 layout: page

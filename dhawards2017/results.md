@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2017 Results'
+description: 'The winners, runners-up and other nominees of the DH Awards 2017, chosen by public vote in each category.'
 date: '2017-12-13T17:43:32+00:00'
 author: James-C
 layout: page

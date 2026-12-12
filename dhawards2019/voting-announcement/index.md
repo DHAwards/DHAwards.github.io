@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2019 – Voting Announcement'
+description: 'Announcement that voting is open for the DH Awards 2019, the open community awards for digital humanities resources.'
 date: '2020-02-09T17:07:14+00:00'
 author: James-C
 layout: page

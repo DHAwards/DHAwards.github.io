@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2023'
+description: 'The DH Awards 2023: open community awards for digital humanities resources. Find the call for nominations, voting, results and FAQs.'
 date: '2023-12-16T12:43:50+00:00'
 author: James-C
 layout: page

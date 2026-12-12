@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2017 – Nominations Committee'
+description: 'The international nominations committee that oversaw the DH Awards 2017.'
 date: '2017-12-13T17:53:24+00:00'
 author: James-C
 layout: page

@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2015 – Call For Nominations'
+description: 'The call for nominations for the DH Awards 2015: how to nominate digital humanities resources in any language.'
 date: '2015-12-13T23:13:59+00:00'
 author: James-C
 layout: page

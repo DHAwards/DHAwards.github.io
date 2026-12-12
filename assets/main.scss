@@ -182,3 +182,20 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 .dh-colophon { color: $dh-grey; font-size: 14px; font-style: italic; line-height: 1.4; margin: 0; }
 .dh-colophon a, .dh-colophon a:visited { color: $dh-grey; text-decoration: none; }
 .dh-colophon a:hover, .dh-colophon a:focus { color: $dh-hover; }
+
+/* ---- Added by site-upgrade.sh: touch menu and year navigation ---- */
+/* a drop-down opened by tapping (see assets/menu.js) */
+.dh-menu li.open > ul { display: block; }
+
+/* breadcrumb above the page title */
+.dh-crumbs ol { color: $dh-grey; font: 14px $dh-sans; list-style: none; margin: 0 0 0.9em; padding: 0; }
+.dh-crumbs li { display: inline; margin: 0; }
+.dh-crumbs li + li::before { color: $dh-grey; content: "\203A"; margin: 0 0.5em; }
+.dh-crumbs a, .dh-crumbs a:visited { text-decoration: none; }
+.dh-crumbs a:hover { text-decoration: underline; }
+
+/* previous / next year */
+.dh-yearnav { align-items: center; border-top: 1px solid $dh-rule; display: flex; font: 15px $dh-sans;
+  justify-content: space-between; margin-top: 2.4em; padding-top: 0.9em; }
+.dh-yearnav a, .dh-yearnav a:visited { text-decoration: none; }
+.dh-yearnav a:hover { text-decoration: underline; }

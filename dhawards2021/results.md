@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2021 Results'
+description: 'The winners, runners-up and other nominees of the DH Awards 2021, chosen by public vote in each category.'
 date: '2022-03-19T09:28:36+00:00'
 author: James-C
 layout: page

@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2023 – Call For Nominations'
+description: 'The call for nominations for the DH Awards 2023: how to nominate digital humanities resources in any language.'
 date: '2023-12-16T13:21:43+00:00'
 author: James-C
 layout: page

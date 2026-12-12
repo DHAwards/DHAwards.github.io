@@ -1,5 +1,6 @@
 ---
 title: Contact
+description: 'How to contact the volunteers who run the Digital Humanities Awards.'
 date: '2023-12-16T13:05:33+00:00'
 author: James-C
 layout: page

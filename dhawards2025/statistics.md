@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2025 – Statistics'
+description: 'Statistics about nominations and voting in the DH Awards 2025, including who nominated and voted.'
 date: '2026-04-19T18:17:25+00:00'
 author: James-C
 layout: page

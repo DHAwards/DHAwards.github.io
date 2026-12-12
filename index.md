@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards'
+description: 'Digital Humanities Awards: open, community-nominated and publicly voted awards that highlight resources in the digital humanities.'
 date: '2026-12-11T13:41:38+00:00'
 author: James-C
 layout: page

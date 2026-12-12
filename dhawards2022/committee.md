@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2022 – Nominations Committee'
+description: 'The international nominations committee that oversaw the DH Awards 2022.'
 date: '2022-12-11T15:30:05+00:00'
 author: James-C
 layout: page

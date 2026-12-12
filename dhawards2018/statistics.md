@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2018 – Statistics'
+description: 'Statistics about nominations and voting in the DH Awards 2018, including who nominated and voted.'
 date: '2019-03-04T12:49:48+00:00'
 author: James-C
 layout: page

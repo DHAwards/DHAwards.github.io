@@ -1,5 +1,6 @@
 ---
 title: 'DH Awards 2021'
+description: 'The DH Awards 2021: open community awards for digital humanities resources. Find the call for nominations, voting, results and FAQs.'
 date: '2021-12-20T11:35:12+00:00'
 author: James-C
 layout: page
