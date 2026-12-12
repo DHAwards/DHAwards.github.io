@@ -184,8 +184,37 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 .dh-colophon a:hover, .dh-colophon a:focus { color: $dh-hover; }
 
 /* ---- Added by site-upgrade.sh: touch menu and year navigation ---- */
-/* a drop-down opened by tapping (see assets/menu.js) */
-.dh-menu li.open > ul { display: block; }
+/* Sub-menu arrow buttons (added by assets/menu.js). Hidden for mouse users on wide screens. */
+.dh-sub-toggle { display: none; }
+
+/* Touch screens and narrow screens: no hover, so sub-menus open only when the arrow is tapped */
+@media (hover: none), (max-width: 760px) {
+  .dh-menu li.has-children { align-items: stretch; display: flex; flex-wrap: wrap; }
+  .dh-menu li.has-children > a, .dh-menu li.has-children > .menu-label { flex: 1 1 auto; }
+  .dh-menu li.has-children > a::after, .dh-menu li.has-children > .menu-label::after { display: none; }
+  .dh-menu li.has-children > ul { display: none; flex: 1 1 100%; }
+  .dh-menu li.has-children.open > ul { display: block; }
+
+  .dh-sub-toggle {
+    background: none; border: 0; color: inherit; cursor: pointer; display: block;
+    flex: 0 0 auto; margin: 0; min-height: 44px; min-width: 44px; padding: 0; position: relative;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .dh-sub-toggle::before {
+    border-bottom: 0; border-left: 0.32em solid transparent; border-right: 0.32em solid transparent;
+    border-top: 0.4em solid currentColor; content: ""; left: 50%; margin: -0.2em 0 0 -0.32em;
+    position: absolute; top: 50%;
+  }
+  .dh-sub-toggle[aria-expanded="true"]::before { transform: rotate(180deg); }
+  .dh-menu > li > .dh-sub-toggle { color: #000; }
+  .dh-menu ul .dh-sub-toggle { background: #000; color: #ccc; }
+  .dh-menu li.open > .dh-sub-toggle { color: $dh-hover; }
+  /* nested drop-downs stack under their parent (no room to open sideways on a phone) */
+  .dh-menu ul ul { left: auto; position: static; top: auto; box-shadow: none; padding-left: 1em; }
+}
+@media (max-width: 760px) {
+  .dh-menu ul .dh-sub-toggle { background: none; color: #000; }
+}
 
 /* breadcrumb above the page title */
 .dh-crumbs ol { color: $dh-grey; font: 14px $dh-sans; list-style: none; margin: 0 0 0.9em; padding: 0; }
