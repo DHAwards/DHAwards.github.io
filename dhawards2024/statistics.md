@@ -14,13 +14,13 @@ Nominations are removed if they are duplicates of something already nominated (m
 
 | Nominations Submitted | 94 |
 |---|---|
-| Nominations Accepted |  88 |
+| Nominations Accepted | 88 |
 
 ## Ballot Statistics
 
 Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 or 3 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted over 3 times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already.
 
-| Ballots Submitted |  1573 |
+| Ballots Submitted | 1573 |
 |---|---|
 | Ballots Accepted | 1522 |
 
@@ -57,7 +57,7 @@ Those making nominations and voting were also asked "What is your current countr
 
 **Note:** For disputed areas I've tried to use use 3-letter code where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-| Country Code | Nominations | Voting |
+| Country Codes | Nominations | Voting |
 |---|---|---|
 | ARG |  | 1 |
 | AUS | 1 | 4 |
@@ -112,11 +112,11 @@ Those making nominations and voting were also asked "What is your current countr
 
 In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a normalised list isn't useful, but a word cloud shows some predictable professions leading significantly. The comparison is case insensitive, and removing all punctuation and spaces.
 
-#### **Nominators:** 
+#### **Nominators:**
 
 [![Word cloud of nominators](/assets/uploads/2025/04/Screenshot-from-2025-04-10-14-49-48-1024x689.png)](/assets/uploads/2025/04/Screenshot-from-2025-04-10-14-49-48.png)
 
-#### **Voters:** 
+#### **Voters:**
 
 [![Word cloud of vots](/assets/uploads/2025/04/Screenshot-from-2025-04-10-15-09-22-1024x449.png)](/assets/uploads/2025/04/Screenshot-from-2025-04-10-15-09-22.png)
 

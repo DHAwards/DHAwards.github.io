@@ -6,23 +6,23 @@ author: James-C
 layout: page
 ---
 
-As part of DH Awards 2023 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
+As part of **DH Awards 2023** we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
 
 ## Nomination Statistics
 
 Nominations are removed if they are duplicates of something already nominated (most common), are not in any way loosely 'DH', the nominations committee can't find any sign of update/release/modification that year, or if the resource owner requests to be removed. Also they may be removed if it is behind a paywall or members of the public can not get access to it.  Mostly, however, it is duplicates, and indeed, people confusing nominating with voting.
 
-| Nominations Submitted |  141 |
+| Nominations Submitted | 141 |
 |---|---|
-| Nominations Accepted |  104 |
+| Nominations Accepted | 104 |
 
 ## Ballot Statistics
 
 Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 or 3 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted over 3 times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already.
 
-| Ballots Submitted |  2355 |
+| Ballots Submitted | 2355 |
 |---|---|
-| Ballots Accepted |  2320 |
+| Ballots Accepted | 2320 |
 
 ## Optional Statistics on Nomination / Voting Form
 
@@ -30,7 +30,7 @@ Ballots are only removed where it is evident that someone has voted multiple tim
 
 The nomination and voting form asked "What is your gender? (Optional)" and instead of limiting it to a small set of choices of Male/Female/Other we gave multiple standard gender identities and related categories and enabled people to select more than one. The question was optional and there was no requirement to answer it.
 
-| **(Optional) What is your current gender identity?** | **Nominations** | **Voting** |
+| **Gender** | **Nominations** | **Voting** |
 |---|---|---|
 | Female | 53 | 870 |
 | Male | 55 | 532 |
@@ -61,7 +61,7 @@ Those making nominations and voting were also asked "What is your current countr
 
 **Note:** For disputed areas I've tried to use use 3-letter code where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-| **(Optional) Current country of residence?** | **Nominations** | **Voting** |
+| Country Codes | Nominations | Voting |
 |---|---|---|
 | ABW | 0 | 1 |
 | ARG | 3 | 4 |
@@ -130,11 +130,11 @@ Those making nominations and voting were also asked "What is your current countr
 
 In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a normalised list isn't useful, but a word cloud shows some predictable professions leading significantly. The comparison is case insensitive, and removing all punctuation and spaces.
 
-#### **Nominators:** 
+#### **Nominators:**
 
 [![Word cloud of nominators' professions](/assets/uploads/2024/04/image-1024x452.png)](/assets/uploads/2024/04/image.png)
 
-#### **Voters:** 
+#### **Voters:**
 
 [![Word cloud of voters' professions](/assets/uploads/2024/04/image-1-1024x636.png)](/assets/uploads/2024/04/image-1.png)
 

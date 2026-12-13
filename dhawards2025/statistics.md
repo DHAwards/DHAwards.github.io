@@ -20,7 +20,7 @@ Nominations are removed if they are duplicates of something already nominated (m
 
 Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted 3 or more times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already.
 
-| Ballots Submitted |  1919 |
+| Ballots Submitted | 1919 |
 |---|---|
 | Ballots Accepted | 1883 |
 
@@ -129,11 +129,11 @@ Those making nominations and voting were also asked "(Optional) Current country 
 
 In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a truly normalised list isn't useful, but some basic orthographic tidying has been undertaken, so a word cloud shows some predictable professions leading significantly. The comparison is case insensitive and removing all punctuation.
 
-#### **Nominators:** 
+#### **Nominators:**
 
 [![Word Cloud of nominator's professions](/assets/uploads/2026/04/image-1024x431.png)](/assets/uploads/2026/04/image.png)
 
-#### **Voters:** 
+#### **Voters:**
 
 [![Word cloud of voters professions](/assets/uploads/2026/04/image-1-1024x609.png)](/assets/uploads/2026/04/image-1.png)
 

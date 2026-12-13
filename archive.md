@@ -24,7 +24,7 @@ This is the archive of **Digital Humanities Awards: Highlighting Resources in Di
 - **[DH Awards 2015](/dhawards2015/)** – [Nominations](/dhawards2015/nominations/) · [Voting Announcement](/dhawards2015/voting-announcement/) · [Voting](/dhawards2015/voting/) · [Results](/dhawards2015/results/) · [Statistics](/dhawards2015/statistics/) · [Committee](/dhawards2015/committee/) · [FAQs](/dhawards2015/faqs2015/)
 - **[DH Awards 2014](/dhawards2014/)** – [Nominations](/dhawards2014/nominations/) · [Voting Announcement](/dhawards2014/voting-announcement/) · [Voting](/dhawards2014/voting/) · [Results](/dhawards2014/results/) · [Statistics](/dhawards2014/statistics/) · [Committee](/dhawards2014/committee/) · [FAQs](/dhawards2014/faqs2014/)
 - **[DH Awards 2013](/dhawards2013/)** – [Nominations](/dhawards2013/nominations/) · [Voting](/dhawards2013/voting/) · [Results](/dhawards2013/results/) · [Statistics](/dhawards2013/statistics/) · [Committee](/dhawards2013/committee/) · [FAQs](/dhawards2013/faqs2013/)
-- **[DH Awards 2012](/dhawards2012/)** – [Nominations](/dhawards2012/nominations/) · [Voting](/dhawards2012/voting/) · [Results](/dhawards2012/results/) · [Committee](/dhawards2012/committee/) · [FAQs](/dhawards2012/faqs/)
+- **[DH Awards 2012](/dhawards2012/)** – [Nominations](/dhawards2012/nominations/) · [Voting](/dhawards2012/voting/) · [Results](/dhawards2012/results/) · [Statistics](/dhawards2012/statistics/) · [Committee](/dhawards2012/committee/) · [FAQs](/dhawards2012/faqs/)
 
 ## About the awards
 

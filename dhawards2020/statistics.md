@@ -6,7 +6,7 @@ author: James-C
 layout: page
 ---
 
-As part of DH Awards 2020 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
+As part of **DH Awards 2020** we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them.
 
 ## Nomination Statistics
 
@@ -30,7 +30,7 @@ Ballots are only removed where it is evident that someone has voted multiple tim
 
 The nomination and voting form asked "What is your gender? (Optional)" and instead of limiting it to a small set of choices of Male/Female/Other we gave multiple standard gender identities and related categories and enabled people to select more than one. The question was optional and there was no requirement to answer it.
 
-| (Optional) What is your current gender identity? | Nominations | Voting |
+| **Gender** | **Nominations** | **Voting** |
 |---|---|---|
 | Female | 51 | 901 |
 | Male | 43 | 607 |
@@ -61,76 +61,76 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
-| **ISO Country Codes** | **Nominations** | **Voting** |
+**Note:** For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Where multiple countries are listed, I've taken the first one. Where someone specified a country which does not have a 3-letter ISO 3166 country code, like Scotland, I have tried to use official ISO variant codes from that country's implementation (e.g. ISO 3166-2:GB which uses GB-SCT for Scotland). Apologies if in cleansing the data I've flattened anyone's national self-determination.
+
+| Country Codes | Nominations | Voting |
 |---|---|---|
-| ARE |   | 2 |
-| ARG |   | 4 |
+| ARE |  | 2 |
+| ARG |  | 4 |
 | AUS | 1 | 10 |
 | AUT | 5 | 29 |
-| BEL |   | 4 |
-| BRA |   | 9 |
+| BEL |  | 4 |
+| BRA |  | 9 |
 | CAN | 9 | 144 |
-| CHE |   | 4 |
-| CHL |   | 1 |
+| CHE |  | 4 |
+| CHL |  | 1 |
 | CHN | 6 | 20 |
 | COL | 2 | 413 |
-| CYP |   | 1 |
+| CYP |  | 1 |
 | DEU | 6 | 44 |
-| DNK |   | 3 |
-| ECU |   | 2 |
-| EGY |   | 1 |
-| ES-CT |   | 1 |
+| DNK |  | 3 |
+| ECU |  | 2 |
+| EGY |  | 1 |
+| ES-CT |  | 1 |
 | ESP | 1 | 19 |
-| FIN |   | 1 |
+| FIN |  | 1 |
 | FRA | 1 | 12 |
-| GB-ENG |   | 1 |
-| GB-NIR |   | 1 |
-| GB-SCT |   | 3 |
-| GB-WLS |   | 1 |
+| GB-ENG |  | 1 |
+| GB-NIR |  | 1 |
+| GB-SCT |  | 3 |
+| GB-WLS |  | 1 |
 | GBR | 16 | 96 |
-| GER |   | 3 |
+| GER |  | 3 |
 | GRC | 2 | 55 |
-| HRV |   | 1 |
+| HRV |  | 1 |
 | IND | 1 | 21 |
 | IRL | 3 | 102 |
-| ISL |   | 1 |
+| ISL |  | 1 |
 | ITA | 3 | 23 |
 | JPN | 2 | 0 |
 | KOR | 1 | 7 |
-| LBN |   | 1 |
+| LBN |  | 1 |
 | LKA | 1 | 0 |
-| LTU |   | 1 |
+| LTU |  | 1 |
 | MEX | 1 | 29 |
 | NGA | 1 | 74 |
-| NLD |   | 8 |
-| NOR |   | 1 |
+| NLD |  | 8 |
+| NOR |  | 1 |
 | NZL | 1 | 1 |
 | POL | 1 | 5 |
-| PRI |   | 1 |
-| QAT |   | 1 |
-| ROU |   | 2 |
-| RUS |   | 1 |
-| SAU |   | 1 |
-| SGP |   | 1 |
-| SVN |   | 1 |
+| PRI |  | 1 |
+| QAT |  | 1 |
+| ROU |  | 2 |
+| RUS |  | 1 |
+| SAU |  | 1 |
+| SGP |  | 1 |
+| SVN |  | 1 |
 | SWE | 2 | 12 |
 | TWN | 1 | 1 |
-| URY |   | 6 |
+| URY |  | 6 |
 | USA | 55 | 394 |
-| VEN |   | 1 |
-| VNM |   | 1 |
-
-**Note:** For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Where multiple countries are listed, I've taken the first one. Where someone specified a country which does not have a 3-letter ISO 3166 country code, like Scotland, I have tried to use official ISO variant codes from that country's implementation (e.g. ISO 3166-2:GB which uses GB-SCT for Scotland). Apologies if in cleansing the data I've flattened anyone's national self-determination.
+| VEN |  | 1 |
+| VNM |  | 1 |
 
 ### Professions
 
 In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a normalised list isn't useful, but a word cloud shows some predictable professions leading significantly.
 
-#### Nominators: 
+#### **Nominators:**
 
 [![Word cloud of nominators' professions](/assets/uploads/2021/03/DHAwards2020-professions-nominators-1024x661.png)](/assets/uploads/2021/03/DHAwards2020-professions-nominators.png)
 
-#### **Voters:** 
+#### **Voters:**
 
 [![Word cloud of voters' professions](/assets/uploads/2021/03/DHAwards2020-professions-voters-1024x665.png)](/assets/uploads/2021/03/DHAwards2020-professions-voters.png)
 

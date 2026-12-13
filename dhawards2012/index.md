@@ -32,5 +32,6 @@ layout: page
 - [Nominations](/dhawards2012/nominations/)
 - [Voting](/dhawards2012/voting/)
 - [Results](/dhawards2012/results/)
+- [Statistics](/dhawards2012/statistics/)
 - [Nominations Committee](/dhawards2012/committee/)
 - [Frequently Asked Questions](/dhawards2012/faqs/)

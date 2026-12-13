@@ -614,6 +614,8 @@
           url: "/dhawards2012/voting/"
         - title: "Results"
           url: "/dhawards2012/results/"
+        - title: "Statistics"
+          url: "/dhawards2012/statistics/"
         - title: "Nominations Committee"
           url: "/dhawards2012/committee/"
         - title: "Frequently Asked Questions"
