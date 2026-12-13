@@ -1,5 +1,5 @@
 ---
-title: 'DH Awards 2026 – Frequently Asked Questions'
+title: 'DH Awards 2025 – Frequently Asked Questions'
 description: 'Answers to frequently asked questions about nominating, voting and running the DH Awards 2025.'
 date: '2025-12-30T17:43:53+00:00'
 author: James-C
@@ -18,7 +18,7 @@ layout: page
 
 - **Does the project/resource/work I nominate have to have been completed/updated in the year of the awards?**
 
-> Yes! We will remove any that don’t seem to have had a major update or have not been launched, created, started, finished, enacted or had something significant happen in **2026**.
+> Yes! We will remove any that don’t seem to have had a major update or have not been launched, created, started, finished, enacted or had something significant happen in **2025**.
 
 - **Can I nominate more than one project/resource/work?**
 
@@ -30,7 +30,7 @@ layout: page
 
 - **Something I nominated hasn’t appeared in the list of projects I can vote for, did you ignore my nomination?**
 
-> No! We won’t ignore any nomination, but we get a lot of them in each category so the [nominations committee](/dhawards2026/committee/) will review these and reserves the right to whittle them down slightly by seeing if they are appropriate to the category they were nominated in, created/modified in that year.  If the public is unable to get to your resource without registering, paying, or some other barrier we might not include it. Also, the owner of the resource may have declined to participate. We are very sorry that your nomination did not make it through that process, but the decision of the nominations committee is final. We won’t add things to the ballot once it has been announced.
+> No! We won’t ignore any nomination, but we get a lot of them in each category so the [nominations committee](/dhawards2025/committee/) will review these and reserves the right to whittle them down slightly by seeing if they are appropriate to the category they were nominated in, created/modified in that year.  If the public is unable to get to your resource without registering, paying, or some other barrier we might not include it. Also, the owner of the resource may have declined to participate. We are very sorry that your nomination did not make it through that process, but the decision of the nominations committee is final. We won’t add things to the ballot once it has been announced.
 
 - **How are the categories decided? Will they be the same next year?**
 
@@ -86,7 +86,7 @@ layout: page
 
 - **Your website starts with 'http' rather than 'https', does that mean that my data is at risk or it is a dodgy website?**
 
-> **No!** It is true that the installation uses\| 'http' rather than 'https' (http with SSL). The latter *is* better and more secure. However, this site is a mirrored sub-domain which does not allow 'https' without full proper hosting. This would cost us money rather than just using an existing site. However, and this is important, **the forms for nominations and voting are always done using secure Google Forms using an https URL**. If your browser warns you about getting to the DH Awards site, http://dhawards.org/ it is safe it ignore this warning in this instance. We do plan to migrate away from our current hosting setup at some point. (This happened in 2026.)
+> **No!** It is true that the installation uses\| 'http' rather than 'https' (http with SSL). The latter *is* better and more secure. However, this site is a mirrored sub-domain which does not allow 'https' without full proper hosting. This would cost us money rather than just using an existing site. However, and this is important, **the forms for nominations and voting are always done using secure Google Forms using an https URL**. If your browser warns you about getting to the DH Awards site, http://dhawards.org/ it is safe it ignore this warning in this instance. We do plan to migrate away from our current hosting setup at some point. (This has now happened. So this is no longer an issue.)
 
 ### VOTING
 
