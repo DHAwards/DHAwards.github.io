@@ -1,0 +1,58 @@
+name: html-proofer
+
+# Builds the site exactly as GitHub Pages does and checks INTERNAL links only
+# (pages, anchors, images and assets that live on this site).
+#
+# External links are never checked and never changed. Old years' resource lists
+# are historical records: a link there that has since died is left in place on
+# purpose. This workflow only reads the repository (contents: read) and never
+# commits, rewrites or removes anything.
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: html-proofer-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  internal-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Build the site (same toolchain as GitHub Pages)
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      - name: Install html-proofer
+        run: gem install --no-document html-proofer -v '~> 5.0'
+
+      - name: Check internal links only
+        run: |
+          cat > "$RUNNER_TEMP/proof.rb" <<'RUBY'
+          require "html-proofer"
+
+          options = {
+            disable_external: true,   # never request, check or report external URLs
+            enforce_https: false,     # old pages legitimately contain http:// links
+            ignore_missing_alt: true, # this job is about links, not alt text
+            allow_hash_href: true,    # href="#" used by the menu
+            checks: %w[Links Images Scripts]
+          }
+
+          HTMLProofer.check_directory("./_site", options).run
+          RUBY
+          ruby "$RUNNER_TEMP/proof.rb"
