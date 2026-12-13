@@ -12,8 +12,10 @@ As part of **DH Awards 2012** we published a few statistics, on the [results pag
 
 Once 'accidental' duplicates were removed there were **4101** ballots cast by members of the public over two weeks voting for one or more of the categories.
 
-| Ballots Accepted | 4101 |
+| Ballots | Number |
 |---|---|
+| Accepted | 4101 |
+
 
 ## Links to Google Analytics Data
 

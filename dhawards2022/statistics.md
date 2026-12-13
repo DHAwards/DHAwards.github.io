@@ -12,17 +12,19 @@ As part of **DH Awards 2022** we collected a variety of statistics. These includ
 
 Nominations are removed if they are duplicates of something already nominated (most common), are not in any way loosely 'DH', the nominations committee can't find any sign of update/release/modification that year, or if the resource owner requests to be removed. Also they may be removed if it is behind a paywall or members of the public can not get access to it.  Mostly, however, it is duplicates, and indeed, people confusing nominating with voting.
 
-| Nominations Submitted | 150 |
+| Nominations | Number |
 |---|---|
-| Nominations Accepted | 113 |
+| Submitted | 150 |
+| Accepted | 113 |
 
 ## Ballot Statistics
 
 Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 or 3 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted over 3 times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already.
 
-| Ballots Submitted | 2877 |
+| Ballots | Number |
 |---|---|
-| Ballots Accepted | 2794 |
+| Submitted | 2877 |
+| Accepted | 2794 |
 
 ## Optional Statistics on Nomination / Voting Form
 

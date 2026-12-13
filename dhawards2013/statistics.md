@@ -10,9 +10,10 @@ As part of **DH Awards 2013** we collected a variety of statistics.  These incl
 
 ## Ballot Statistics
 
-| Ballots Submitted | 1704 |
+| Ballots | Number |
 |---|---|
-| Ballots Accepted | 1644 |
+| Submitted | 1704 |
+| Accepted | 1644 |
 
 ## Links to Google Analytics Data
 

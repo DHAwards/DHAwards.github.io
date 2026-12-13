@@ -12,17 +12,19 @@ As part of **DH Awards 2015** we collected a variety of statistics. These includ
 
 Nominations are removed if they are duplicates of something already nominated (most common), are not in any way loosely 'DH', the nominations committee can't find any sign of update/release/modification that year, or if the resource owner requests to be removed. (Mostly this year it was duplicates of two resources.)
 
-| Nominations Submitted | 140 |
+| Nominations | Number |
 |---|---|
-| Nominations Accepted | 54 |
+| Submitted | 140 |
+| Accepted | 54 |
 
 ## Ballot Statistics
 
 Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 or 3 times (e.g. using the same email address) then we'll take the last ballot cast. If they have voted over 3 times, we remove all of their votes. In general people sometimes accidentally submit the form more than once.
 
-| Ballots Submitted | 1922 |
+| Ballots | Number |
 |---|---|
-| Ballots Accepted | 1862 |
+| Submitted | 1922 |
+| Accepted | 1862 |
 
 ## Optional Statistics on Nomination / Voting Form
 
