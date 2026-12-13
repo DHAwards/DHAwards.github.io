@@ -6,7 +6,7 @@ author: James-C
 layout: page
 ---
 
-As part of DH Awards 2017 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. In addition we collected a variety of statistics through standard use of Google Analytics.
+As part of DH Awards 2017 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. 
 
 ## Nomination Statistics
 
@@ -24,13 +24,6 @@ As part of DH Awards 2017 we collected a variety of statistics. These included o
 |---|---|
 | Ballots Accepted | 4069 |
 
-## Links to Google Analytics Data
-
- Google Analytics is running on this website and thus we're able to make available some other sorts of anonymous data. 
-
-- - Awaiting free time to look at google analytics data
- 
- 
 
 ## Optional Statistics on Nomination / Voting Form
 

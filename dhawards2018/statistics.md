@@ -6,7 +6,7 @@ author: James-C
 layout: page
 ---
 
-As part of DH Awards 2018 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. In addition we collected a variety of statistics through standard use of Google Analytics.
+As part of DH Awards 2018 we collected a variety of statistics. These included optional ones collected on the nominations and voting where users chose to submit them. 
 
 ## Nomination Statistics
 
