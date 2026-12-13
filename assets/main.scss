@@ -248,7 +248,7 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 
 /* the "Nominate something here" call to action stays link-blue, visited or not */
 #nominate-something-here a,
-#nominate-something-here a:visited { color: $dh-link; }
+#nominate-something-here a:visited { color: $dh-link; text-decoration:underline;}
 #nominate-something-here a:hover,
 #nominate-something-here a:focus,
 #nominate-something-here a:active { color: $dh-green; }
