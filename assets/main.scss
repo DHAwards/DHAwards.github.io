@@ -91,12 +91,19 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
 
 /* ---- Header: centred title and tagline, menu bar underneath ---- */
 .site-header { border: 0; min-height: 0; padding: 28px 0 28px; }
+
+
 .site-header .site-title,
 .site-header .site-title:visited,
 .site-header .site-title:hover {
-  color: #000; display: block; float: none; font: bold 40px/46px $dh-sans; letter-spacing: -0.03em;
-  margin: 0; text-align: center; text-decoration: none;
+  background: #000; color: #fff; display: block; float: none;
+  font: bold 40px/1.15 $dh-sans; letter-spacing: -0.03em;
+  margin: 0 auto 10px; max-width: 100%; padding: 0.12em 0.4em 0.14em;
+  text-align: center; text-decoration: none; width: fit-content;
 }
+.site-header .site-title:hover,
+.site-header .site-title:focus { background: $dh-menu-hover; color: #fff; }
+
 .site-description { color: #000; font: 20px $dh-sans; margin: 0 0 9px; text-align: center; }
 
 /* ---- Menu (driven by _data/menu.yml; markup in _includes/header.html) ---- */
