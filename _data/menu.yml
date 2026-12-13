@@ -154,8 +154,8 @@
           url: "/dhawards2025/statistics/"
         - title: "Nominations Committee"
           url: "/dhawards2025/committee/"
-    - title: "Frequently Asked Questions"
-      url: "/dhawards2025/faqs/"
+        - title: "Frequently Asked Questions"
+          url: "/dhawards2025/faqs/"
     - title: "2024"
       url: "/dhawards2024/"
       children:

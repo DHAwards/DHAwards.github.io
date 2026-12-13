@@ -1,7 +1,7 @@
 ---
 title: 'DH Awards 2026 – Frequently Asked Questions'
 description: 'Answers to frequently asked questions about nominating, voting and running the DH Awards 2026.'
-date: '2025-12-30T17:43:53+00:00'
+date: '2026-12-12T23:36:15+00:00'
 author: James-C
 layout: page
 ---
@@ -86,7 +86,8 @@ layout: page
 
 - **Your website starts with 'http' rather than 'https', does that mean that my data is at risk or it is a dodgy website?**
 
-> **No!** Previous to 2026 the website used 'http' rather than 'https' (http with SSL). The latter *is* better and more secure. However, this site is a mirrored sub-domain which does not allow 'https' without full proper hosting. This would cost us money rather than just using an existing site. However, and this is important, **the forms for nominations and voting are always done using secure Google Forms using an https URL**. If your browser warns you about getting to the DH Awards site, http://dhawards.org/ it is safe it ignore this warning in this instance. Since 2026 when this migrated to other hosting, this is no longer an issue.
+> **No!** This is no longer the case. The website url starts with 'https' from 2026 onwards. It is true that the installation used to use 'http' rather than 'https' (http with SSL). The latter *is* better and more secure. However, this site previous was a mirrored sub-domain which did not allow 'https' without full proper hosting. This would cost us money rather than just using an existing site. However, and this is important, **the forms for nominations and voting were always done using secure Google Forms using an https URL**. This should not be a concern from DH Awards 2026 onwards since the site has been migrated. 
+
 
 ### VOTING
 
@@ -134,11 +135,11 @@ layout: page
 
 -  **Do you list exactly how many votes each resource got?**
 
-> **No.** We’re not into embarrassing people. We list which resources were candidates for voting on the nominations page, we list the winners in each category (and 1st and 2nd runners up),  and we list the total number of ballots on the statistics page. We do not list the total number of votes for any particular resource. We do tend to make overall aggregate [statistics](/dhawards2025/statistics) available as well.
+> **No.** We’re not into embarrassing people. We list which resources were candidates for voting on the nominations page, we list the winners in each category (and 1st and 2nd runners up),  and we list the total number of ballots on the statistics page. We do not list the total number of votes for any particular resource. We do tend to make overall aggregate [statistics](/dhawards2026/statistics) available as well.
 
 - **Where are voters from? What languages do they speak? What browsers do they use? What data do you collect from those visiting the website?**
 
-> We used to use Google Analytics on the website to track this kind of information but rather that use people’s data this way we instead ask a variety of (optional) demographic questions to produce aggregate statistics. For example, here are the [statistics for the previous year.](/dhawards2025/statistics)
+> We used to use Google Analytics on the website to track this kind of information but rather that use people’s data this way we instead ask a variety of (optional) demographic questions to produce aggregate statistics. For example, here are the [statistics for the previous year.](/dhawards2026/statistics)
 
 - **I want to do an academic study using the DH Awards Nomination and Voting data you have collected. Is this allowed?**
 

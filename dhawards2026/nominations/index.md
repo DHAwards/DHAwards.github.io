@@ -1,7 +1,7 @@
 ---
 title: 'DH Awards 2026 – Call For Nominations'
 description: 'The call for nominations for the DH Awards 2026: how to nominate digital humanities resources in any language.'
-date: '2026-07-20T11:31:55+00:00'
+date: '2026-12-12T23:36:15+00:00'
 author: James-C
 layout: page
 ---
@@ -35,6 +35,6 @@ The categories for the open **DH Awards 2026** are:
 - **BEST DH RESOURCE**  
     (e.g. digital scholarly edition, archive, or repository for DH)
 
-To nominate something for the **DH Awards 2026** use the form at:
+To nominate something for the DH Awards 2026 use the form at:
 
-## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**
+## [**NOMINATE SOMETHING HERE**](https://forms.gle/2W8m4X1kaCkVcMBE8)

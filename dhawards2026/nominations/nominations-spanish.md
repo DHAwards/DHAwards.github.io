@@ -1,6 +1,6 @@
 ---
 title: 'DH Awards 2026 – Call For Nominations (Spanish)'
-date: '2026-07-20T11:52:19+00:00'
+date: '2026-12-12T23:36:15+00:00'
 author: James-C
 layout: page
 lang: es
@@ -33,4 +33,4 @@ Las categorías para los premios abiertos **DH Awards 2026** son las siguientes
 
 Las nominaciones para los **DH Awards 2026**, favor de visitar la página de nominaciones en:
 
-## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**
+## [**NOMINATE SOMETHING HERE!**](https://forms.gle/2W8m4X1kaCkVcMBE8)

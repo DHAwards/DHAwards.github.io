@@ -1,6 +1,6 @@
 ---
 title: 'DH Awards 2026 – Call For Nominations (French)'
-date: '2026-07-20T11:47:06+00:00'
+date: '2026-12-12T23:36:15+00:00'
 author: James-C
 layout: page
 lang: fr
@@ -35,4 +35,4 @@ Les catégories des **DH Awards 2026** sont:
 
 Pour nommer une ressources pour les **DH Awards 2026**, visitez la page des nominations ici:
 
-## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**
+## [**NOMINATE SOMETHING HERE!**](https://forms.gle/2W8m4X1kaCkVcMBE8)

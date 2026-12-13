@@ -1,6 +1,6 @@
 ---
 title: 'DH Awards 2026 – Call For Nominations (Japanese)'
-date: '2026-07-20T11:49:01+00:00'
+date: '2026-12-12T23:36:15+00:00'
 author: James-C
 layout: page
 lang: ja
@@ -33,4 +33,4 @@ lang: ja
 
 デジタル人文学アウォーズ **2026**への推薦をするにあたっては、以下の推薦サイトにアクセスしてください。
 
-## **[NOMINATE SOMETHING HERE](https://forms.gle/2W8m4X1kaCkVcMBE8)**
+## **[NOMINATE SOMETHING HERE!](https://forms.gle/2W8m4X1kaCkVcMBE8)**

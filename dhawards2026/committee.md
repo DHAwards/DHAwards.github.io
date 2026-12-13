@@ -1,19 +1,19 @@
 ---
 title: 'DH Awards 2026 – Nominations Committee'
 description: 'The international nominations committee that oversaw the DH Awards 2026.'
-date: '2026-07-20T11:40:26+00:00'
+date: '2026-12-12T23:36:15+00:00'
 author: James-C
 layout: page
 ---
 
-The **DH Awards 2026** are overseen by an international Nominations Committee of volunteers whose role it is to check that nominations are in the right category, available, are DH in some loose sense, and have had some update that year. For this year's DH Awards this consists of:
+The **DH Awards 2026** are overseen by an international Nominations Committee of volunteers whose role it is to check that nominations are in the right category, available, are DH in some loose sense, and have had some update that year. For this year's DH Awards this consisted of:
 
 - Felix Bayode Oke — Loyola University Chicago (USA)
+- Byungjun Kim 김병준 — The Academy of Korean Studies 한국학중앙연구원 (South Korea)
 - Jing Chen (CJ Chen) — Nanjing University (China)
 - James Cummings (Founder/Director) — Newcastle University (United Kingdom)
 - Dinara Gagarina — Friedrich-Alexander-Universität Erlangen-Nürnberg (Germany)
 - Rachel Hendery — Western Sydney University (Australia)
-- Byungjun Kim 김병준 — The Academy of Korean Studies 한국학중앙연구원 (South Korea)
 - Kiyonori Nagasaki — International Institute for Digital Humanities 一般財団法人 人文情報学研究所 (Japan)
 - Miriam Peña Pimentel — UNAM: Universidad Nacional Autónoma de México (México)
 - Ricardo Pimenta — Instituto Brasileiro de Informação em Ciência e Tecnologia – IBICT (Brazil)

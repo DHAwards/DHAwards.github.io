@@ -33,6 +33,6 @@ lang: zh-Hant
 - **最佳數位人文資源**
     - BEST DH RESOURCE (e.g. digital scholarly edition, archive, or repository for DH)
 
-**2024**年度數位人文大獎開放提名！ 請用此表單連結提交您的提名。
+**2025**年度數位人文大獎開放提名！ 請用此表單連結提交您的提名。
 
 ## **[NOMINATE SOMETHING HERE!](https://forms.gle/EAH5Btxp3RsLvSuB8)**
