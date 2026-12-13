@@ -148,5 +148,5 @@ layout: page
 
 - **I want to donate to the running of DH Awards, can I do that?**
 
-> Yes. Always happy to receive donations. See [https://paypal.me/jamescharlescummings] to donate.
+> Yes. Always happy to receive donations. See [https://paypal.me/jamescharlescummings](https://paypal.me/jamescharlescummings) to donate.
 
