@@ -244,3 +244,12 @@ table tbody tr:nth-child(odd) td { background: #f2f7fc; }
   justify-content: space-between; margin-top: 2.4em; padding-top: 0.9em; }
 .dh-yearnav a, .dh-yearnav a:visited { text-decoration: none; }
 .dh-yearnav a:hover { text-decoration: underline; }
+
+
+/* the "Nominate something here" call to action stays link-blue, visited or not */
+#nominate-something-here a,
+#nominate-something-here a:visited { color: $dh-link; }
+#nominate-something-here a:hover,
+#nominate-something-here a:focus,
+#nominate-something-here a:active { color: $dh-green; }
+
