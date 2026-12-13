@@ -144,3 +144,8 @@ layout: page
 - **I want to do an academic study using the DH Awards Nomination and Voting data you have collected. Is this allowed?**
 
 > Yes … but we would strictly control access to personal data like email addresses and would at very least pseudonymise data before giving anyone access to it. This would only take place in a collaborative project or co-authored publication so that we would have input into how the data was used and presented. Get in touch.
+
+
+- **I want to donate to the running of DH Awards, can I do that?**
+
+> Yes. Always happy to receive donations. See https://paypal.me/jamescharlescummings to donate.

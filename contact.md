@@ -14,3 +14,6 @@ Remember that DH Awards is an entirely volunteer run activity. You can contact u
 - **Twitter** (we still call it that)**:** I don't use this any more.
 
 However, please see the FAQs (on the menu for each year) in the first instance.
+
+If you wish to donate to DH Awards for costs then see <https://paypal.me/jamescharlescummings>.
+
