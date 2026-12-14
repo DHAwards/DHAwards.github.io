@@ -52,58 +52,58 @@ The nomination and voting form asked "What is your gender? (Optional)" and gave 
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. A map of the countries on the voting form created by Sheila Brennan is available at: <https://www.google.com/maps/d/edit?mid=zo9DMbHeZEas.k7sWNQn7u5_4>.
 
-| Country | Nominations | Voting |
-|---|---|---|
-| Argentina | 4 | 5 |
-| Australia | 1 | 65 |
-| Austria | 1 | 5 |
-| Belgium | 2 | 82 |
-| Brazil | 1 | 2 |
-| Bulgaria | 0 | 1 |
-| Canada | 5 | 51 |
-| Chile | 0 | 1 |
-| China | 0 | 1 |
-| Cyprus | 0 | 1 |
-| Denmark | 1 | 6 |
-| Ecuador | 0 | 1 |
-| Egypt | 0 | 2 |
-| Estonia | 0 | 1 |
-| Finland | 0 | 4 |
-| France | 5 | 115 |
-| Germany | 4 | 52 |
-| Greece | 0 | 2 |
-| Haiti | 0 | 1 |
-| Hong Kong | 0 | 1 |
-| Hungary | 0 | 2 |
-| India | 0 | 3 |
-| Indonesia | 0 | 2 |
-| Ireland | 5 | 37 |
-| Israel | 0 | 4 |
-| Italy | 4 | 103 |
-| Japan | 0 | 3 |
-| Korea | 0 | 1 |
-| Lithuania | 0 | 3 |
-| Luxembourg | 1 | 12 |
-| Malaysia | 0 | 1 |
-| Mexico | 2 | 15 |
-| Nepal | 0 | 1 |
-| Netherlands | 1 | 112 |
-| New Zealand | 2 | 6 |
-| Norway | 0 | 2 |
-| Poland | 0 | 2 |
-| Portugal | 0 | 1 |
-| Romania | 0 | 8 |
-| Russia | 0 | 2 |
-| Saudi Arabia | 0 | 1 |
-| Singapore | 0 | 3 |
-| Slovenia | 0 | 1 |
-| South Africa | 0 | 1 |
-| Spain | 4 | 34 |
-| Sweden | 0 | 2 |
-| Switzerland | 3 | 9 |
-| Taiwan | 0 | 1 |
-| Turkey | 0 | 2 |
-| UK | 13 | 167 |
-| USA | 19 | 554 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ARG | Argentina | 4 | 5 |
+| AUS | Australia | 1 | 65 |
+| AUT | Austria | 1 | 5 |
+| BEL | Belgium | 2 | 82 |
+| BGR | Bulgaria | 0 | 1 |
+| BRA | Brazil | 1 | 2 |
+| CAN | Canada | 5 | 51 |
+| CHE | Switzerland | 3 | 9 |
+| CHL | Chile | 0 | 1 |
+| CHN | China | 0 | 1 |
+| CYP | Cyprus | 0 | 1 |
+| DEU | Germany | 4 | 52 |
+| DNK | Denmark | 1 | 6 |
+| ECU | Ecuador | 0 | 1 |
+| EGY | Egypt | 0 | 2 |
+| ESP | Spain | 4 | 34 |
+| EST | Estonia | 0 | 1 |
+| FIN | Finland | 0 | 4 |
+| FRA | France | 5 | 115 |
+| GBR | United Kingdom | 13 | 167 |
+| GRC | Greece | 0 | 2 |
+| HKG | Hong Kong | 0 | 1 |
+| HTI | Haiti | 0 | 1 |
+| HUN | Hungary | 0 | 2 |
+| IDN | Indonesia | 0 | 2 |
+| IND | India | 0 | 3 |
+| IRL | Ireland | 5 | 37 |
+| ISR | Israel | 0 | 4 |
+| ITA | Italy | 4 | 103 |
+| JPN | Japan | 0 | 3 |
+| KOR | South Korea | 0 | 1 |
+| LTU | Lithuania | 0 | 3 |
+| LUX | Luxembourg | 1 | 12 |
+| MEX | Mexico | 2 | 15 |
+| MYS | Malaysia | 0 | 1 |
+| NLD | Netherlands | 1 | 112 |
+| NOR | Norway | 0 | 2 |
+| NPL | Nepal | 0 | 1 |
+| NZL | New Zealand | 2 | 6 |
+| POL | Poland | 0 | 2 |
+| PRT | Portugal | 0 | 1 |
+| ROU | Romania | 0 | 8 |
+| RUS | Russia | 0 | 2 |
+| SAU | Saudi Arabia | 0 | 1 |
+| SGP | Singapore | 0 | 3 |
+| SVN | Slovenia | 0 | 1 |
+| SWE | Sweden | 0 | 2 |
+| TUR | Turkey | 0 | 2 |
+| TWN | Taiwan | 0 | 1 |
+| USA | United States | 19 | 554 |
+| ZAF | South Africa | 0 | 1 |
 
 **Totals:** Nominations 78, Voting 1494

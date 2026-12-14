@@ -57,63 +57,60 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part.
 
-**Note:** 'Other' includes a variety of entries where people had likely put in USA State abbreviations but I could not reliably tell if it was that or a typo for a different ISO 3166 country code. For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Where someone specified a country which does not have a 3-letter ISO 3166 country code, like Scotland, I have tried to use official ISO variant codes from that country's implementation (e.g. ISO 3166-2:GB which uses GB-SCT for Scotland). Apologies if in cleansing the data I've flattened anyone's national self-determination.
+**Note:** 'Other' includes a variety of entries where people had likely put in USA State abbreviations but I could not reliably tell if it was that or a typo for a different ISO 3166 country code. For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-| Country Codes | Nominations | Voting |
-|---|---|---|
-| ARG | 3 | 6 |
-| AUS | 1 | 11 |
-| AUT | 2 | 6 |
-| BEL | 1 | 8 |
-| BGR |  | 1 |
-| BRA |  | 1 |
-| CAN | 3 | 18 |
-| CHE |  | 13 |
-| CHN | 1 | 14 |
-| CYP |  | 12 |
-| CZE |  | 2 |
-| DEU | 6 | 51 |
-| DZA |  | 1 |
-| EGY |  | 2 |
-| ESP | 2 | 26 |
-| FIN | 1 | 1 |
-| FRA | 2 | 56 |
-| GB-SCT |  | 4 |
-| GBR | 9 | 117 |
-| GCR | 2 | 8 |
-| GHA |  | 1 |
-| GRC |  | 85 |
-| GTM |  | 1 |
-| HKG | 1 | 4 |
-| HUN |  | 2 |
-| IND |  | 6 |
-| IRL | 1 | 13 |
-| ISL |  | 1 |
-| ISR |  | 1 |
-| ITA | 1 | 55 |
-| JPN | 1 | 5 |
-| KEN |  | 7 |
-| KOR | 1 | 0 |
-| LUX |  | 7 |
-| MAR |  | 1 |
-| MEX |  | 2 |
-| NER |  | 1 |
-| NGA | 5 | 14 |
-| NGR |  | 1 |
-| NLD |  | 2 |
-| NOR |  | 2 |
-| NZL | 2 | 8 |
-| PAK |  | 1 |
-| PAN |  | 1 |
-| POL | 1 | 1 |
-| QAT |  | 37 |
-| ROU | 1 | 48 |
-| RUS |  | 1 |
-| SGP |  | 1 |
-| SWE |  | 1 |
-| TWN |  | 3 |
-| USA | 37 | 374 |
-| ZMB |  | 1 |
-| OTHER\* |  | 6 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ARG | Argentina | 3 | 6 |
+| AUS | Australia | 1 | 11 |
+| AUT | Austria | 2 | 6 |
+| BEL | Belgium | 1 | 8 |
+| BGR | Bulgaria |  | 1 |
+| BRA | Brazil |  | 1 |
+| CAN | Canada | 3 | 18 |
+| CHE | Switzerland |  | 13 |
+| CHN | China | 1 | 14 |
+| CYP | Cyprus |  | 12 |
+| CZE | Czechia |  | 2 |
+| DEU | Germany | 6 | 51 |
+| DZA | Algeria |  | 1 |
+| EGY | Egypt |  | 2 |
+| ESP | Spain | 2 | 26 |
+| FIN | Finland | 1 | 1 |
+| FRA | France | 2 | 56 |
+| GBR | United Kingdom | 9 | 121 |
+| GHA | Ghana |  | 1 |
+| GRC | Greece | 2 | 93 |
+| GTM | Guatemala |  | 1 |
+| HKG | Hong Kong | 1 | 4 |
+| HUN | Hungary |  | 2 |
+| IND | India |  | 6 |
+| IRL | Ireland | 1 | 13 |
+| ISL | Iceland |  | 1 |
+| ISR | Israel |  | 1 |
+| ITA | Italy | 1 | 55 |
+| JPN | Japan | 1 | 5 |
+| KEN | Kenya |  | 7 |
+| KOR | South Korea | 1 | 0 |
+| LUX | Luxembourg |  | 7 |
+| MAR | Morocco |  | 1 |
+| MEX | Mexico |  | 2 |
+| NER | Niger |  | 2 |
+| NGA | Nigeria | 5 | 14 |
+| NLD | Netherlands |  | 2 |
+| NOR | Norway |  | 2 |
+| NZL | New Zealand | 2 | 8 |
+| PAK | Pakistan |  | 1 |
+| PAN | Panama |  | 1 |
+| POL | Poland | 1 | 1 |
+| QAT | Qatar |  | 37 |
+| ROU | Romania | 1 | 48 |
+| RUS | Russia |  | 1 |
+| SGP | Singapore |  | 1 |
+| SWE | Sweden |  | 1 |
+| TWN | Taiwan |  | 3 |
+| USA | United States | 37 | 374 |
+| ZMB | Zambia |  | 1 |
+| OTHER | Other |  | 6 |
 
 If you make use of any of these statistics we'd appreciate it if you got in touch.

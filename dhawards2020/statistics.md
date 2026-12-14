@@ -63,66 +63,60 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
-**Note:** For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Where multiple countries are listed, I've taken the first one. Where someone specified a country which does not have a 3-letter ISO 3166 country code, like Scotland, I have tried to use official ISO variant codes from that country's implementation (e.g. ISO 3166-2:GB which uses GB-SCT for Scotland). Apologies if in cleansing the data I've flattened anyone's national self-determination.
+**Note:** For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-| Country Codes | Nominations | Voting |
-|---|---|---|
-| ARE |  | 2 |
-| ARG |  | 4 |
-| AUS | 1 | 10 |
-| AUT | 5 | 29 |
-| BEL |  | 4 |
-| BRA |  | 9 |
-| CAN | 9 | 144 |
-| CHE |  | 4 |
-| CHL |  | 1 |
-| CHN | 6 | 20 |
-| COL | 2 | 413 |
-| CYP |  | 1 |
-| DEU | 6 | 44 |
-| DNK |  | 3 |
-| ECU |  | 2 |
-| EGY |  | 1 |
-| ES-CT |  | 1 |
-| ESP | 1 | 19 |
-| FIN |  | 1 |
-| FRA | 1 | 12 |
-| GB-ENG |  | 1 |
-| GB-NIR |  | 1 |
-| GB-SCT |  | 3 |
-| GB-WLS |  | 1 |
-| GBR | 16 | 96 |
-| GER |  | 3 |
-| GRC | 2 | 55 |
-| HRV |  | 1 |
-| IND | 1 | 21 |
-| IRL | 3 | 102 |
-| ISL |  | 1 |
-| ITA | 3 | 23 |
-| JPN | 2 | 0 |
-| KOR | 1 | 7 |
-| LBN |  | 1 |
-| LKA | 1 | 0 |
-| LTU |  | 1 |
-| MEX | 1 | 29 |
-| NGA | 1 | 74 |
-| NLD |  | 8 |
-| NOR |  | 1 |
-| NZL | 1 | 1 |
-| POL | 1 | 5 |
-| PRI |  | 1 |
-| QAT |  | 1 |
-| ROU |  | 2 |
-| RUS |  | 1 |
-| SAU |  | 1 |
-| SGP |  | 1 |
-| SVN |  | 1 |
-| SWE | 2 | 12 |
-| TWN | 1 | 1 |
-| URY |  | 6 |
-| USA | 55 | 394 |
-| VEN |  | 1 |
-| VNM |  | 1 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ARE | United Arab Emirates |  | 2 |
+| ARG | Argentina |  | 4 |
+| AUS | Australia | 1 | 10 |
+| AUT | Austria | 5 | 29 |
+| BEL | Belgium |  | 4 |
+| BRA | Brazil |  | 9 |
+| CAN | Canada | 9 | 144 |
+| CHE | Switzerland |  | 4 |
+| CHL | Chile |  | 1 |
+| CHN | China | 6 | 20 |
+| COL | Colombia | 2 | 413 |
+| CYP | Cyprus |  | 1 |
+| DEU | Germany | 6 | 47 |
+| DNK | Denmark |  | 3 |
+| ECU | Ecuador |  | 2 |
+| EGY | Egypt |  | 1 |
+| ESP | Spain | 1 | 20 |
+| FIN | Finland |  | 1 |
+| FRA | France | 1 | 12 |
+| GBR | United Kingdom | 16 | 102 |
+| GRC | Greece | 2 | 55 |
+| HRV | Croatia |  | 1 |
+| IND | India | 1 | 21 |
+| IRL | Ireland | 3 | 102 |
+| ISL | Iceland |  | 1 |
+| ITA | Italy | 3 | 23 |
+| JPN | Japan | 2 | 0 |
+| KOR | South Korea | 1 | 7 |
+| LBN | Lebanon |  | 1 |
+| LKA | Sri Lanka | 1 | 0 |
+| LTU | Lithuania |  | 1 |
+| MEX | Mexico | 1 | 29 |
+| NGA | Nigeria | 1 | 74 |
+| NLD | Netherlands |  | 8 |
+| NOR | Norway |  | 1 |
+| NZL | New Zealand | 1 | 1 |
+| POL | Poland | 1 | 5 |
+| PRI | Puerto Rico |  | 1 |
+| QAT | Qatar |  | 1 |
+| ROU | Romania |  | 2 |
+| RUS | Russia |  | 1 |
+| SAU | Saudi Arabia |  | 1 |
+| SGP | Singapore |  | 1 |
+| SVN | Slovenia |  | 1 |
+| SWE | Sweden | 2 | 12 |
+| TWN | Taiwan | 1 | 1 |
+| URY | Uruguay |  | 6 |
+| USA | United States | 55 | 394 |
+| VEN | Venezuela |  | 1 |
+| VNM | Vietnam |  | 1 |
 
 ### Professions
 

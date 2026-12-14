@@ -61,64 +61,64 @@ Those making nominations and voting were also asked "What is your current countr
 
 **Note:** For disputed areas (like Taiwan) I've tried to use use 3-letter code for Taiwan where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-| Country Codes | Nominations | Voting |
-|---|---|---|
-| ALB |  | 4 |
-| ARG | 2 | 3 |
-| AUS | 3 | 9 |
-| AUT | 3 | 31 |
-| BEL | 4 | 86 |
-| BRA | 3 | 5 |
-| CAN | 4 | 85 |
-| CHE |  | 9 |
-| CHL |  | 2 |
-| CHN | 2 | 8 |
-| COD |  | 1 |
-| COL |  | 1 |
-| CYP | 1 | 5 |
-| CZE |  | 3 |
-| DEU | 9 | 40 |
-| DNK |  | 2 |
-| DZA |  | 1 |
-| EGY |  | 5 |
-| ESP | 2 | 7 |
-| FIN |  | 2 |
-| FRA | 3 | 58 |
-| GBR | 23 | 96 |
-| GRC | 5 | 692 |
-| GTM |  | 1 |
-| HKG | 1 | 13 |
-| HRV |  | 2 |
-| HUN | 2 | 51 |
-| IND | 4 | 6 |
-| IRL |  | 2 |
-| ISR | 1 | 2 |
-| ITA | 4 | 144 |
-| JPN | 5 | 3 |
-| LBN |  | 3 |
-| LKA |  | 7 |
-| LUX |  | 2 |
-| MEX | 2 | 39 |
-| MKD |  | 1 |
-| MYS |  | 2 |
-| NLD | 2 | 14 |
-| NOR |  | 2 |
-| NZL |  | 6 |
-| PHL |  | 1 |
-| POL | 2 | 5 |
-| PRT | 1 | 8 |
-| ROU |  | 1 |
-| RUS |  | 1 |
-| SAU |  | 1 |
-| SGP |  | 7 |
-| SRB |  | 2 |
-| SVN |  | 2 |
-| SWE |  | 8 |
-| TWN |  | 1 |
-| UAE |  | 2 |
-| URY |  | 1 |
-| USA | 36 | 257 |
-| ZAF | 3 | 2 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ALB | Albania |  | 4 |
+| ARE | United Arab Emirates |  | 2 |
+| ARG | Argentina | 2 | 3 |
+| AUS | Australia | 3 | 9 |
+| AUT | Austria | 3 | 31 |
+| BEL | Belgium | 4 | 86 |
+| BRA | Brazil | 3 | 5 |
+| CAN | Canada | 4 | 85 |
+| CHE | Switzerland |  | 9 |
+| CHL | Chile |  | 2 |
+| CHN | China | 2 | 8 |
+| COD | Democratic Republic of the Congo |  | 1 |
+| COL | Colombia |  | 1 |
+| CYP | Cyprus | 1 | 5 |
+| CZE | Czechia |  | 3 |
+| DEU | Germany | 9 | 40 |
+| DNK | Denmark |  | 2 |
+| DZA | Algeria |  | 1 |
+| EGY | Egypt |  | 5 |
+| ESP | Spain | 2 | 7 |
+| FIN | Finland |  | 2 |
+| FRA | France | 3 | 58 |
+| GBR | United Kingdom | 23 | 96 |
+| GRC | Greece | 5 | 692 |
+| GTM | Guatemala |  | 1 |
+| HKG | Hong Kong | 1 | 13 |
+| HRV | Croatia |  | 2 |
+| HUN | Hungary | 2 | 51 |
+| IND | India | 4 | 6 |
+| IRL | Ireland |  | 2 |
+| ISR | Israel | 1 | 2 |
+| ITA | Italy | 4 | 144 |
+| JPN | Japan | 5 | 3 |
+| LBN | Lebanon |  | 3 |
+| LKA | Sri Lanka |  | 7 |
+| LUX | Luxembourg |  | 2 |
+| MEX | Mexico | 2 | 39 |
+| MKD | North Macedonia |  | 1 |
+| MYS | Malaysia |  | 2 |
+| NLD | Netherlands | 2 | 14 |
+| NOR | Norway |  | 2 |
+| NZL | New Zealand |  | 6 |
+| PHL | Philippines |  | 1 |
+| POL | Poland | 2 | 5 |
+| PRT | Portugal | 1 | 8 |
+| ROU | Romania |  | 1 |
+| RUS | Russia |  | 1 |
+| SAU | Saudi Arabia |  | 1 |
+| SGP | Singapore |  | 7 |
+| SRB | Serbia |  | 2 |
+| SVN | Slovenia |  | 2 |
+| SWE | Sweden |  | 8 |
+| TWN | Taiwan |  | 1 |
+| URY | Uruguay |  | 1 |
+| USA | United States | 36 | 257 |
+| ZAF | South Africa | 3 | 2 |
 
 ### Professions
 

@@ -50,58 +50,55 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part.
 
-| Country Codes | Nominations | Voting |
-|---|---|---|
-| ARG | 4 | 10 |
-| AUS | 5 | 20 |
-| AUT |  | 15 |
-| BEL |  | 3 |
-| BGR |  | 1 |
-| BRA |  | 1 |
-| BRB |  | 1 |
-| CAN | 1 | 11 |
-| CAT |  | 1 |
-| CHE |  | 2 |
-| CHL | 1 | 66 |
-| CHN | 2 | 1 |
-| COL |  | 4 |
-| DEU | 6 | 104 |
-| ESP | 2 | 1 |
-| ESP-CT |  | 1 |
-| FRA | 1 | 32 |
-| GBR | 6 | 192 |
-| GEO |  | 1 |
-| GIB |  | 1 |
-| GRC |  | 8 |
-| HKG |  | 5 |
-| IND |  | 10 |
-| IRL | 3 | 44 |
-| ISR |  | 1 |
-| ITA | 22 | 179 |
-| JPN | 1 | 16 |
-| KOR |  | 1 |
-| MAC | 1 |  |
-| MCD |  | 1 |
-| MEX |  | 7 |
-| MKD |  | 2 |
-| MLT |  | 5 |
-| MYS | 1 | 6 |
-| NIC |  | 1 |
-| NLD | 1 | 20 |
-| PER |  | 1 |
-| PHL |  | 4 |
-| POL |  | 1 |
-| RUS | 2 | 6 |
-| SGP |  | 1 |
-| SRB |  | 3 |
-| SVN |  | 6 |
-| SWE |  | 2 |
-| THA |  | 1 |
-| TUN |  | 8 |
-| TUR |  | 4 |
-| TWN | 2 | 3 |
-| UAE |  | 4 |
-| USA | 18 | 123 |
-| VNM |  | 1 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ARE | United Arab Emirates |  | 4 |
+| ARG | Argentina | 4 | 10 |
+| AUS | Australia | 5 | 20 |
+| AUT | Austria |  | 15 |
+| BEL | Belgium |  | 3 |
+| BGR | Bulgaria |  | 1 |
+| BRA | Brazil |  | 1 |
+| BRB | Barbados |  | 1 |
+| CAN | Canada | 1 | 11 |
+| CHE | Switzerland |  | 2 |
+| CHL | Chile | 1 | 66 |
+| CHN | China | 2 | 1 |
+| COL | Colombia |  | 4 |
+| DEU | Germany | 6 | 104 |
+| ESP | Spain | 2 | 3 |
+| FRA | France | 1 | 32 |
+| GBR | United Kingdom | 6 | 192 |
+| GEO | Georgia |  | 1 |
+| GIB | Gibraltar |  | 1 |
+| GRC | Greece |  | 8 |
+| HKG | Hong Kong |  | 5 |
+| IND | India |  | 10 |
+| IRL | Ireland | 3 | 44 |
+| ISR | Israel |  | 1 |
+| ITA | Italy | 22 | 179 |
+| JPN | Japan | 1 | 16 |
+| KOR | South Korea |  | 1 |
+| MAC | Macao | 1 |  |
+| MEX | Mexico |  | 7 |
+| MKD | North Macedonia |  | 3 |
+| MLT | Malta |  | 5 |
+| MYS | Malaysia | 1 | 6 |
+| NIC | Nicaragua |  | 1 |
+| NLD | Netherlands | 1 | 20 |
+| PER | Peru |  | 1 |
+| PHL | Philippines |  | 4 |
+| POL | Poland |  | 1 |
+| RUS | Russia | 2 | 6 |
+| SGP | Singapore |  | 1 |
+| SRB | Serbia |  | 3 |
+| SVN | Slovenia |  | 6 |
+| SWE | Sweden |  | 2 |
+| THA | Thailand |  | 1 |
+| TUN | Tunisia |  | 8 |
+| TUR | Turkey |  | 4 |
+| TWN | Taiwan | 2 | 3 |
+| USA | United States | 18 | 123 |
+| VNM | Vietnam |  | 1 |
 
 If you make use of any of these statistics we'd appreciate it if you got in touch.

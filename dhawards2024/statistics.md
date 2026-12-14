@@ -59,56 +59,55 @@ Those making nominations and voting were also asked "What is your current countr
 
 **Note:** For disputed areas I've tried to use use 3-letter code where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-| Country Codes | Nominations | Voting |
-|---|---|---|
-| ARG |  | 1 |
-| AUS | 1 | 4 |
-| AUT | 3 | 1 |
-| BEL |  | 1 |
-| BRA |  | 1 |
-| CAN | 4 | 63 |
-| CHE | 1 | 2 |
-| CHN | 3 | 15 |
-| COL |  | 1 |
-| DEU | 2 | 20 |
-| EGY |  | 1 |
-| ESP | 2 | 36 |
-| EST |  | 1 |
-| FIN | 3 | 13 |
-| FRA | 1 | 3 |
-| GBR | 2 | 30 |
-| GRC |  | 1 |
-| HKG | 4 | 38 |
-| HUN |  | 1 |
-| IND | 1 | 13 |
-| IRL | 1 | 25 |
-| IRN |  | 1 |
-| ISR |  | 1 |
-| ITA | 3 | 19 |
-| JPN | 2 | 3 |
-| KAZ |  | 3 |
-| KOR |  | 2 |
-| LTU |  | 1 |
-| LVA | 1 | 1 |
-| NIG |  | 1 |
-| NLD | 4 | 10 |
-| NPL |  | 1 |
-| NZL |  | 1 |
-| POL |  | 6 |
-| POR |  | 1 |
-| PRI | 1 | 59 |
-| PRT | 1 | 15 |
-| ROU |  | 1 |
-| RUS | 18 | 62 |
-| SGP | 1 | 2 |
-| SRB |  | 3 |
-| SWE |  | 1 |
-| THA |  | 1 |
-| TUR |  | 1 |
-| TWN |  | 1 |
-| USA | 28 | 162 |
-| YEM |  | 2 |
-| ZAF |  | 1 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ARG | Argentina |  | 1 |
+| AUS | Australia | 1 | 4 |
+| AUT | Austria | 3 | 1 |
+| BEL | Belgium |  | 1 |
+| BRA | Brazil |  | 1 |
+| CAN | Canada | 4 | 63 |
+| CHE | Switzerland | 1 | 2 |
+| CHN | China | 3 | 15 |
+| COL | Colombia |  | 1 |
+| DEU | Germany | 2 | 20 |
+| EGY | Egypt |  | 1 |
+| ESP | Spain | 2 | 36 |
+| EST | Estonia |  | 1 |
+| FIN | Finland | 3 | 13 |
+| FRA | France | 1 | 3 |
+| GBR | United Kingdom | 2 | 30 |
+| GRC | Greece |  | 1 |
+| HKG | Hong Kong | 4 | 38 |
+| HUN | Hungary |  | 1 |
+| IND | India | 1 | 13 |
+| IRL | Ireland | 1 | 25 |
+| IRN | Iran |  | 1 |
+| ISR | Israel |  | 1 |
+| ITA | Italy | 3 | 19 |
+| JPN | Japan | 2 | 3 |
+| KAZ | Kazakhstan |  | 3 |
+| KOR | South Korea |  | 2 |
+| LTU | Lithuania |  | 1 |
+| LVA | Latvia | 1 | 1 |
+| NGA | Nigeria |  | 1 |
+| NLD | Netherlands | 4 | 10 |
+| NPL | Nepal |  | 1 |
+| NZL | New Zealand |  | 1 |
+| POL | Poland |  | 6 |
+| PRI | Puerto Rico | 1 | 59 |
+| PRT | Portugal | 1 | 16 |
+| ROU | Romania |  | 1 |
+| RUS | Russia | 18 | 62 |
+| SGP | Singapore | 1 | 2 |
+| SRB | Serbia |  | 3 |
+| SWE | Sweden |  | 1 |
+| THA | Thailand |  | 1 |
+| TUR | Turkey |  | 1 |
+| TWN | Taiwan |  | 1 |
+| USA | United States | 28 | 162 |
+| YEM | Yemen |  | 2 |
+| ZAF | South Africa |  | 1 |
 
 ### Professions
 

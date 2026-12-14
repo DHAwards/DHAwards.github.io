@@ -65,84 +65,82 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
-**Note:** For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan where it exists. Where multiple countries are listed, I've taken the first one. Where someone specified a country which does not have a 3-letter ISO 3166 country code, like Scotland, I have tried to use official ISO variant codes from that country's implementation (e.g. ISO 3166-2:GB which uses GB-SCT for Scotland). Apologies if in cleansing the data I've flattened anyone's national self-determination.
+**Note:** For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
-| Country Codes | Nominations | Voting |
-|---|---|---|
-| ALB |  | 1 |
-| ARE |  | 1 |
-| ARG | 4 | 19 |
-| AUS | 2 | 35 |
-| AUT | 1 | 22 |
-| BEL | 1 | 72 |
-| BHR |  | 1 |
-| BRA |  | 7 |
-| BRN |  | 1 |
-| CAN | 5 | 108 |
-| CHE |  | 5 |
-| CHL | 2 | 26 |
-| CHN | 3 | 14 |
-| COL | 1 | 20 |
-| CRI |  | 1 |
-| CYP | 1 | 26 |
-| CZE |  | 1 |
-| DEU | 9 | 58 |
-| DNK |  | 3 |
-| ECU |  | 1 |
-| EGY |  | 2 |
-| ESP | 2 | 148 |
-| ESP-EU |  | 2 |
-| FIN |  | 1 |
-| FRA | 1 | 21 |
-| GBR | 4 | 72 |
-| GBR-SCT | 1 |  |
-| GEO |  | 1 |
-| GHA |  | 1 |
-| GRC | 3 | 136 |
-| HKG | 1 | 191 |
-| HND |  | 1 |
-| HUN | 2 | 35 |
-| IND |  | 3 |
-| IRL | 1 | 7 |
-| ISR |  | 2 |
-| ITA | 7 | 53 |
-| JPN |  | 1 |
-| KHM |  | 2 |
-| LBN |  | 1 |
-| LBY |  | 1 |
-| LVA |  | 1 |
-| MEX | 1 | 181 |
-| MKD |  | 1 |
-| MLI |  | 1 |
-| MLT |  | 1 |
-| MNE |  | 1 |
-| MYS |  | 1 |
-| NER |  | 3 |
-| NGA | 1 | 44 |
-| NLD | 2 | 14 |
-| NOR |  | 2 |
-| NZL |  | 2 |
-| OTHER | 2 | 2 |
-| PER |  | 1 |
-| PHL | 1 | 34 |
-| POL |  | 1 |
-| PRT |  | 2 |
-| PRY |  | 1 |
-| ROU |  | 12 |
-| SAU |  | 2 |
-| SEN |  | 1 |
-| SGP |  | 4 |
-| SRB |  | 9 |
-| SUR |  | 1 |
-| SWE |  | 2 |
-| THA |  | 1 |
-| TUR | 1 | 1 |
-| TWN | 1 | 4 |
-| USA | 49 | 317 |
-| VAT |  | 1 |
-| VNM |  | 1 |
-| ZAF |  | 1 |
-| ZMB |  | 1 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ALB | Albania |  | 1 |
+| ARE | United Arab Emirates |  | 1 |
+| ARG | Argentina | 4 | 19 |
+| AUS | Australia | 2 | 35 |
+| AUT | Austria | 1 | 22 |
+| BEL | Belgium | 1 | 72 |
+| BHR | Bahrain |  | 1 |
+| BRA | Brazil |  | 7 |
+| BRN | Brunei |  | 1 |
+| CAN | Canada | 5 | 108 |
+| CHE | Switzerland |  | 5 |
+| CHL | Chile | 2 | 26 |
+| CHN | China | 3 | 14 |
+| COL | Colombia | 1 | 20 |
+| CRI | Costa Rica |  | 1 |
+| CYP | Cyprus | 1 | 26 |
+| CZE | Czechia |  | 1 |
+| DEU | Germany | 9 | 58 |
+| DNK | Denmark |  | 3 |
+| ECU | Ecuador |  | 1 |
+| EGY | Egypt |  | 2 |
+| ESP | Spain | 2 | 150 |
+| FIN | Finland |  | 1 |
+| FRA | France | 1 | 21 |
+| GBR | United Kingdom | 5 | 72 |
+| GEO | Georgia |  | 1 |
+| GHA | Ghana |  | 1 |
+| GRC | Greece | 3 | 136 |
+| HKG | Hong Kong | 1 | 191 |
+| HND | Honduras |  | 1 |
+| HUN | Hungary | 2 | 35 |
+| IND | India |  | 3 |
+| IRL | Ireland | 1 | 7 |
+| ISR | Israel |  | 2 |
+| ITA | Italy | 7 | 53 |
+| JPN | Japan |  | 1 |
+| KHM | Cambodia |  | 2 |
+| LBN | Lebanon |  | 1 |
+| LBY | Libya |  | 1 |
+| LVA | Latvia |  | 1 |
+| MEX | Mexico | 1 | 181 |
+| MKD | North Macedonia |  | 1 |
+| MLI | Mali |  | 1 |
+| MLT | Malta |  | 1 |
+| MNE | Montenegro |  | 1 |
+| MYS | Malaysia |  | 1 |
+| NER | Niger |  | 3 |
+| NGA | Nigeria | 1 | 44 |
+| NLD | Netherlands | 2 | 14 |
+| NOR | Norway |  | 2 |
+| NZL | New Zealand |  | 2 |
+| PER | Peru |  | 1 |
+| PHL | Philippines | 1 | 34 |
+| POL | Poland |  | 1 |
+| PRT | Portugal |  | 2 |
+| PRY | Paraguay |  | 1 |
+| ROU | Romania |  | 12 |
+| SAU | Saudi Arabia |  | 2 |
+| SEN | Senegal |  | 1 |
+| SGP | Singapore |  | 4 |
+| SRB | Serbia |  | 9 |
+| SUR | Suriname |  | 1 |
+| SWE | Sweden |  | 2 |
+| THA | Thailand |  | 1 |
+| TUR | Turkey | 1 | 1 |
+| TWN | Taiwan | 1 | 4 |
+| USA | United States | 49 | 317 |
+| VAT | Vatican City |  | 1 |
+| VNM | Vietnam |  | 1 |
+| ZAF | South Africa |  | 1 |
+| ZMB | Zambia |  | 1 |
+| OTHER | Other | 2 | 2 |
 
 ### Professions
 

@@ -45,64 +45,58 @@ The nomination and voting form asked "What is your gender? (Optional)" and this 
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part.
 
-| Country Codes | Nominations | Voting |
-|---|---|---|
-| al |  | 1 |
-| ar | 1 | 9 |
-| at | 2 | 10 |
-| au | 1 | 6 |
-| be |  | 13 |
-| br |  | 7 |
-| ca | 1 | 23 |
-| ch | 1 | 4 |
-| cl |  | 1 |
-| co |  | 1 |
-| cy |  | 2 |
-| de | 3 | 30 |
-| dk |  | 2 |
-| eg |  | 1 |
-| es | 1 | 20 |
-| fi |  | 2 |
-| fr | 1 | 16 |
-| gd |  | 1 |
-| gr | 2 | 313 |
-| gr |  | 3 |
-| hk |  | 1 |
-| hu |  | 1 |
-| ie |  | 19 |
-| ie | 2 | 1 |
-| il |  | 4 |
-| in |  | 1 |
-| it | 4 | 136 |
-| ja | 2 | 2 |
-| jp |  | 7 |
-| kr |  | 2 |
-| mx | 1 | 46 |
-| ne |  | 1 |
-| nl | 1 | 24 |
-| no |  | 1 |
-| nz |  | 3 |
-| pl |  | 3 |
-| pr |  | 5 |
-| pt |  | 2 |
-| ro |  | 1 |
-| ru | 1 | 1 |
-| sc |  | 1 |
-| se |  | 3 |
-| sg |  | 2 |
-| sl |  | 1 |
-| tr |  | 1 |
-| tw |  | 4 |
-| uk | 5 | 112 |
-| us | 19 | 325 |
-| us |  | 11 |
-| uy |  | 2 |
-| vn |  | 1 |
-| za |  | 4 |
-| zm |  | 2 |
-| zw |  | 4 |
-| zw |  | 4 |
-| zw |  | 4 |
+| Code | Country | Nominations | Voting |
+|---|---|---|---|
+| ALB | Albania |  | 1 |
+| ARG | Argentina | 1 | 9 |
+| AUS | Australia | 1 | 6 |
+| AUT | Austria | 2 | 10 |
+| BEL | Belgium |  | 13 |
+| BRA | Brazil |  | 7 |
+| CAN | Canada | 1 | 23 |
+| CHE | Switzerland | 1 | 4 |
+| CHL | Chile |  | 1 |
+| COL | Colombia |  | 1 |
+| CYP | Cyprus |  | 2 |
+| DEU | Germany | 3 | 30 |
+| DNK | Denmark |  | 2 |
+| EGY | Egypt |  | 1 |
+| ESP | Spain | 1 | 20 |
+| FIN | Finland |  | 2 |
+| FRA | France | 1 | 16 |
+| GBR | United Kingdom | 5 | 112 |
+| GRC | Greece | 2 | 316 |
+| GRD | Grenada |  | 1 |
+| HKG | Hong Kong |  | 1 |
+| HUN | Hungary |  | 1 |
+| IND | India |  | 1 |
+| IRL | Ireland | 2 | 20 |
+| ISR | Israel |  | 4 |
+| ITA | Italy | 4 | 136 |
+| JPN | Japan | 2 | 9 |
+| KOR | South Korea |  | 2 |
+| MEX | Mexico | 1 | 46 |
+| NER | Niger |  | 1 |
+| NLD | Netherlands | 1 | 24 |
+| NOR | Norway |  | 1 |
+| NZL | New Zealand |  | 3 |
+| POL | Poland |  | 3 |
+| PRI | Puerto Rico |  | 5 |
+| PRT | Portugal |  | 2 |
+| ROU | Romania |  | 1 |
+| RUS | Russia | 1 | 1 |
+| SGP | Singapore |  | 2 |
+| SLE | Sierra Leone |  | 1 |
+| SWE | Sweden |  | 3 |
+| SYC | Seychelles |  | 1 |
+| TUR | Turkey |  | 1 |
+| TWN | Taiwan |  | 4 |
+| URY | Uruguay |  | 2 |
+| USA | United States | 19 | 336 |
+| VNM | Vietnam |  | 1 |
+| ZAF | South Africa |  | 4 |
+| ZMB | Zambia |  | 2 |
+| ZWE | Zimbabwe |  | 12 |
 
 **Totals:** Nominations 48, Voting 1207
 
