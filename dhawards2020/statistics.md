@@ -1,6 +1,6 @@
 ---
 title: 'DH Awards 2020 – Statistics'
-description: 'Statistics about nominations and voting in the DH Awards 2020, including who nominated and voted.'
+description: 'Statistics about nominations and voting in the DH Awards 2020.'
 date: '2021-03-07T12:45:38+00:00'
 author: James-C
 layout: page
@@ -63,7 +63,6 @@ The nomination and voting form asked "What is your gender? (Optional)" and inste
 
 Those making nominations and voting were also asked "What is your current country of residence? (Optional)". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
 
-**Note:** For disputed areas (like Taiwan) I've used use 3-letter code for Taiwan. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 ---
 title: 'DH Awards 2025 – Statistics'
-description: 'Statistics about nominations and voting in the DH Awards 2025, including who nominated and voted.'
+description: 'Statistics about nominations and voting in the DH Awards 2025.'
 date: '2026-04-19T18:17:25+00:00'
 author: James-C
 layout: page
@@ -69,8 +69,6 @@ The nomination and voting form asked "(Optional) What is your current gender ide
 ### Countries
 
 Those making nominations and voting were also asked "(Optional) Current country of residence?". This is a clearer demographic marker of whether we're expanding our international population of voters than asking "Where they are from/born/etc." since people move around so where they are born often has little to do with the community of which they are now a part. These are normalised to ISO 3166-1 alpha-3 codes.
-
-**Note:** For disputed areas I've tried to use use 3-letter code where it exists. Where multiple countries are listed, I've taken the first one. Apologies if in cleansing the data I've flattened anyone's national self-determination.
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
