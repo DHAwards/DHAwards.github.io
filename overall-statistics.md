@@ -1,7 +1,7 @@
 ---
 title: 'DH Awards – Overall Statistics (2012–2025)'
 description: 'Nominations, ballots, gender, countries and professions across every year of the DH Awards, 2012–2025.'
-date: '2026-12-15T23:17:03+00:00'
+date: '2026-12-15T23:38:39+00:00'
 author: James-C
 layout: page
 permalink: /overall-statistics/
@@ -752,15 +752,15 @@ Year by year, the share of each group (each column adds up to 100% of that year�
 </figure>
 </div>
 
-**How the groups are built.** Labels are grouped strictly by what the table says, never by guessing:
+**How the groups are built.** Labels are grouped strictly by what the optional survey data says:
 
-- **Female**, **Male**, **Non-binary**: the label is exactly that one identity.
+- **Female**, **Male**, **Non-binary**: the label is show as exactly that one identity.
 - **Other single identities**: any other single label (Agender, Genderfluid, Other, Questioning or Unsure, Transgender).
-- **More than one selected**: the label contains a comma (outside brackets), such as “Agender, Male” – 67 different combinations so far.
-- **Did not answer**: “Not Answered”, or “I do not wish to answer (…)” on its own.
-- **Women / men, any mention**: every label that names Female (or Male), alone or in a combination, counts for that gender as well as for its other identities; the denominator is everyone who gave an answer other than “did not answer”.
+- **More than one selected**: the label contains a comma, such as “Agender, Male” – 67 different combinations so far.
+- **Did not answer**: “Not Answered”, or “I do not wish to answer (…)” on its own. (Note: this does not usually include people who just did not answer, but those who chose to answer with this value.)
+- **Women / men, any mention**: every label that names Female (or Male), alone or in a combination with other values, counts for that gender as well as for its other identities; the denominator is everyone who gave an answer other than “did not answer”.
 
-**Comparing years.** Be careful: in 2015–2016 the voting table accounts for every accepted ballot, with people who skipped the question shown as “did not answer”; in 2013–2014 and 2017–2025 it counts fewer people than there were accepted ballots (up to 965 fewer, in 2021), because people who skipped the question simply do not appear; in 2015, 2018–2019 and 2021–2025 the nominations table counts more people than there were accepted nominations (by up to 86, in 2015: 140 against 54), so it evidently includes entries that were not accepted. Because several identities could be ticked from 2017, the Female and Male rows then mean “only that identity”; use the “any mention” rows to follow women and men across all years.
+**Comparing years.** Be careful: in 2015–2016 the voting table accounts for every accepted ballot, with people who skipped the question shown as “did not answer”; in 2013–2014 and 2017–2025 it counts fewer people than there were accepted ballots (up to 965 fewer, in 2021), because people who skipped the question simply do not appear; in 2015, 2018–2019 and 2021–2025 the nominations table counts more people than there were accepted nominations (by up to 86, in 2015: 140 against 54), because it includes entries from nominators whose nominations were not accepted (e.g. because of duplicates, etc.). Because several identities could be ticked from 2017, the Female and Male rows then mean “only that identity”; use the “any mention” rows to follow women and men across all years. We have tried to process the data this way to retain self-declared identities as much as possible while enabling some comparisons. 
 
 The grouped counts for voting, year by year:
 
