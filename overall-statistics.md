@@ -1,7 +1,7 @@
 ---
 title: 'DH Awards – Overall Statistics (2012–2025)'
 description: 'Nominations, ballots, gender, countries and professions across every year of the DH Awards, 2012–2025.'
-date: '2026-12-15T23:38:39+00:00'
+date: '2026-12-15T23:59:12+00:00'
 author: James-C
 layout: page
 permalink: /overall-statistics/
@@ -11,7 +11,7 @@ permalink: /overall-statistics/
 <script src="{{ '/assets/overall-statistics.js' | relative_url }}?v=381a9522" defer></script>
 <div class="dhs-root"></div>
 
-Every DH Awards year publishes its own statistics page. This page puts them all side by side, so you can see how the awards have grown and who has taken part. Every figure and sentence below is calculated from those pages ([2012](/dhawards2012/statistics/) · [2013](/dhawards2013/statistics/) · [2014](/dhawards2014/statistics/) · [2015](/dhawards2015/statistics/) · [2016](/dhawards2016/statistics/) · [2017](/dhawards2017/statistics/) · [2018](/dhawards2018/statistics/) · [2019](/dhawards2019/statistics/) · [2020](/dhawards2020/statistics/) · [2021](/dhawards2021/statistics/) · [2022](/dhawards2022/statistics/) · [2023](/dhawards2023/statistics/) · [2024](/dhawards2024/statistics/) · [2025](/dhawards2025/statistics/)) and is rebuilt whenever a new year is added.
+Every DH Awards year publishes its own statistics page. This page puts them all side by side, so you can see how the awards have grown and who has taken part. Every figure and sentence below is calculated from those pages ([2012](/dhawards2012/statistics/) · [2013](/dhawards2013/statistics/) · [2014](/dhawards2014/statistics/) · [2015](/dhawards2015/statistics/) · [2016](/dhawards2016/statistics/) · [2017](/dhawards2017/statistics/) · [2018](/dhawards2018/statistics/) · [2019](/dhawards2019/statistics/) · [2020](/dhawards2020/statistics/) · [2021](/dhawards2021/statistics/) · [2022](/dhawards2022/statistics/) · [2023](/dhawards2023/statistics/) · [2024](/dhawards2024/statistics/) · [2025](/dhawards2025/statistics/)) and is rebuilt whenever a new year is added. NOTE: This page is constructed entirely using AI and could contain errors. Please consult the individual statistics pages (manually created) or contact us if you want to use the data in other ways.
 
 **Jump to:** [Headline numbers](#headline-numbers) · [Nominations and ballots](#nominations-and-ballots) · [Gender](#gender) · [Countries](#countries) · [Professions](#professions)
 
@@ -21,7 +21,7 @@ Across **14** editions of the DH Awards (2012–2025) the community has cast **3
 
 <div class="dhs-cards" markdown="1">
 
-- 🗳️ **32,457** ballots accepted, from 29,065 submitted (counted for 13 of 14 years)
+- 🗳️ **32,457** ballots accepted (28,356 of the 29,065 submitted in the 13 years where both were recorded; 2012 has no submitted figure)
 - 📝 **1,008** nominations accepted, from 1,340 submitted
 - 📅 **14** editions, 2012–2025
 - 📊 **2,318** accepted ballots a year on average (84 nominations)
@@ -259,7 +259,7 @@ Three small charts show the trend; the table underneath holds every number (blan
 </figure>
 </div>
 
-Every figure side by side, with totals. Greyed, empty cells were not recorded; the acceptance rows only use years where both counts exist.
+Every figure side by side, with totals. Greyed, empty cells were not recorded; the acceptance rows only use years where both counts exist. The accepted-ballots total includes 2012 (4,101 accepted, no submitted figure recorded), so it is not comparable with the submitted total; over the years with both figures, 28,356 of 29,065 submitted ballots were accepted.
 
 <!-- table:overview -->
 <div class="dhs-scroll dhs-sticky" markdown="1">
