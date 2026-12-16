@@ -11,7 +11,7 @@
   --dhs-bal-acc: #0060ff; --dhs-bal-sub: #a9c4f5; --dhs-nom-acc: #1a1a1a; --dhs-nom-sub: #b3b3b3;
   --dhs-c1: #0060ff; --dhs-c2: #222; --dhs-c3: #e07000; --dhs-c4: #00a39b; --dhs-c5: #b0289a; --dhs-c6: #b8b8b8;
   --dhs-sans: "Helvetica Neue", Arial, Helvetica, "Nimbus Sans L", sans-serif;
-  --dhs-c1w: 3.6rem; --dhs-hh: 2.1rem;
+  --dhs-c1w: 5.3rem; --dhs-hh: 2.1rem;
 }
 
 /* ---- headline cards (a plain Markdown list inside a div) ---- */
@@ -136,7 +136,7 @@ dialog.dhs-dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
 
 /* ---- phones ---- */
 @media (max-width: 600px) {
-  :root { --dhs-c1w: 3.1rem; }
+  :root { --dhs-c1w: 4.7rem; }
   .dhs-cards ul { grid-template-columns: repeat(2, 1fr); }
   .dhs-cards li { font-size: 13.5px; padding: 10px 11px 12px; }
   .dhs-cards li strong { font-size: 1.85em; }
