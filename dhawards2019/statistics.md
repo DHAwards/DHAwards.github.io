@@ -60,56 +60,56 @@ Those making nominations and voting were also asked "What is your current count
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| ARG | Argentina | 3 | 6 |
-| AUS | Australia | 1 | 11 |
-| AUT | Austria | 2 | 6 |
-| BEL | Belgium | 1 | 8 |
-| BGR | Bulgaria |  | 1 |
-| BRA | Brazil |  | 1 |
-| CAN | Canada | 3 | 18 |
-| CHE | Switzerland |  | 13 |
-| CHN | China | 1 | 14 |
-| CYP | Cyprus |  | 12 |
-| CZE | Czechia |  | 2 |
-| DEU | Germany | 6 | 51 |
-| DZA | Algeria |  | 1 |
-| EGY | Egypt |  | 2 |
-| ESP | Spain | 2 | 26 |
-| FIN | Finland | 1 | 1 |
-| FRA | France | 2 | 56 |
-| GBR | United Kingdom | 9 | 121 |
-| GHA | Ghana |  | 1 |
-| GRC | Greece | 2 | 93 |
-| GTM | Guatemala |  | 1 |
-| HKG | Hong Kong | 1 | 4 |
-| HUN | Hungary |  | 2 |
-| IND | India |  | 6 |
-| IRL | Ireland | 1 | 13 |
-| ISL | Iceland |  | 1 |
-| ISR | Israel |  | 1 |
-| ITA | Italy | 1 | 55 |
-| JPN | Japan | 1 | 5 |
-| KEN | Kenya |  | 7 |
-| KOR | South Korea | 1 | 0 |
-| LUX | Luxembourg |  | 7 |
-| MAR | Morocco |  | 1 |
-| MEX | Mexico |  | 2 |
-| NER | Niger |  | 2 |
-| NGA | Nigeria | 5 | 14 |
-| NLD | Netherlands |  | 2 |
-| NOR | Norway |  | 2 |
-| NZL | New Zealand | 2 | 8 |
-| PAK | Pakistan |  | 1 |
-| PAN | Panama |  | 1 |
-| POL | Poland | 1 | 1 |
-| QAT | Qatar |  | 37 |
-| ROU | Romania | 1 | 48 |
-| RUS | Russia |  | 1 |
-| SGP | Singapore |  | 1 |
-| SWE | Sweden |  | 1 |
-| TWN | Taiwan |  | 3 |
-| USA | United States | 37 | 374 |
-| ZMB | Zambia |  | 1 |
+| ARG 🇦🇷 | Argentina | 3 | 6 |
+| AUS 🇦🇺 | Australia | 1 | 11 |
+| AUT 🇦🇹 | Austria | 2 | 6 |
+| BEL 🇧🇪 | Belgium | 1 | 8 |
+| BGR 🇧🇬 | Bulgaria |  | 1 |
+| BRA 🇧🇷 | Brazil |  | 1 |
+| CAN 🇨🇦 | Canada | 3 | 18 |
+| CHE 🇨🇭 | Switzerland |  | 13 |
+| CHN 🇨🇳 | China | 1 | 14 |
+| CYP 🇨🇾 | Cyprus |  | 12 |
+| CZE 🇨🇿 | Czechia |  | 2 |
+| DEU 🇩🇪 | Germany | 6 | 51 |
+| DZA 🇩🇿 | Algeria |  | 1 |
+| EGY 🇪🇬 | Egypt |  | 2 |
+| ESP 🇪🇸 | Spain | 2 | 26 |
+| FIN 🇫🇮 | Finland | 1 | 1 |
+| FRA 🇫🇷 | France | 2 | 56 |
+| GBR 🇬🇧 | United Kingdom | 9 | 121 |
+| GHA 🇬🇭 | Ghana |  | 1 |
+| GRC 🇬🇷 | Greece | 2 | 93 |
+| GTM 🇬🇹 | Guatemala |  | 1 |
+| HKG 🇭🇰 | Hong Kong | 1 | 4 |
+| HUN 🇭🇺 | Hungary |  | 2 |
+| IND 🇮🇳 | India |  | 6 |
+| IRL 🇮🇪 | Ireland | 1 | 13 |
+| ISL 🇮🇸 | Iceland |  | 1 |
+| ISR 🇮🇱 | Israel |  | 1 |
+| ITA 🇮🇹 | Italy | 1 | 55 |
+| JPN 🇯🇵 | Japan | 1 | 5 |
+| KEN 🇰🇪 | Kenya |  | 7 |
+| KOR 🇰🇷 | South Korea | 1 | 0 |
+| LUX 🇱🇺 | Luxembourg |  | 7 |
+| MAR 🇲🇦 | Morocco |  | 1 |
+| MEX 🇲🇽 | Mexico |  | 2 |
+| NER 🇳🇪 | Niger |  | 2 |
+| NGA 🇳🇬 | Nigeria | 5 | 14 |
+| NLD 🇳🇱 | Netherlands |  | 2 |
+| NOR 🇳🇴 | Norway |  | 2 |
+| NZL 🇳🇿 | New Zealand | 2 | 8 |
+| PAK 🇵🇰 | Pakistan |  | 1 |
+| PAN 🇵🇦 | Panama |  | 1 |
+| POL 🇵🇱 | Poland | 1 | 1 |
+| QAT 🇶🇦 | Qatar |  | 37 |
+| ROU 🇷🇴 | Romania | 1 | 48 |
+| RUS 🇷🇺 | Russia |  | 1 |
+| SGP 🇸🇬 | Singapore |  | 1 |
+| SWE 🇸🇪 | Sweden |  | 1 |
+| TWN 🇹🇼 | Taiwan |  | 3 |
+| USA 🇺🇸 | United States | 37 | 374 |
+| ZMB 🇿🇲 | Zambia |  | 1 |
 | OTHER | Other |  | 6 |
 
 If you make use of any of these statistics we'd appreciate it if you got in touch.

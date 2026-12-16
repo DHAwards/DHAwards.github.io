@@ -59,53 +59,53 @@ Those making nominations and voting were also asked "What is your current countr
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| ARG | Argentina |  | 1 |
-| AUS | Australia | 1 | 4 |
-| AUT | Austria | 3 | 1 |
-| BEL | Belgium |  | 1 |
-| BRA | Brazil |  | 1 |
-| CAN | Canada | 4 | 63 |
-| CHE | Switzerland | 1 | 2 |
-| CHN | China | 3 | 15 |
-| COL | Colombia |  | 1 |
-| DEU | Germany | 2 | 20 |
-| EGY | Egypt |  | 1 |
-| ESP | Spain | 2 | 36 |
-| EST | Estonia |  | 1 |
-| FIN | Finland | 3 | 13 |
-| FRA | France | 1 | 3 |
-| GBR | United Kingdom | 2 | 30 |
-| GRC | Greece |  | 1 |
-| HKG | Hong Kong | 4 | 38 |
-| HUN | Hungary |  | 1 |
-| IND | India | 1 | 13 |
-| IRL | Ireland | 1 | 25 |
-| IRN | Iran |  | 1 |
-| ISR | Israel |  | 1 |
-| ITA | Italy | 3 | 19 |
-| JPN | Japan | 2 | 3 |
-| KAZ | Kazakhstan |  | 3 |
-| KOR | South Korea |  | 2 |
-| LTU | Lithuania |  | 1 |
-| LVA | Latvia | 1 | 1 |
-| NGA | Nigeria |  | 1 |
-| NLD | Netherlands | 4 | 10 |
-| NPL | Nepal |  | 1 |
-| NZL | New Zealand |  | 1 |
-| POL | Poland |  | 6 |
-| PRI | Puerto Rico | 1 | 59 |
-| PRT | Portugal | 1 | 16 |
-| ROU | Romania |  | 1 |
-| RUS | Russia | 18 | 62 |
-| SGP | Singapore | 1 | 2 |
-| SRB | Serbia |  | 3 |
-| SWE | Sweden |  | 1 |
-| THA | Thailand |  | 1 |
-| TUR | Turkey |  | 1 |
-| TWN | Taiwan |  | 1 |
-| USA | United States | 28 | 162 |
-| YEM | Yemen |  | 2 |
-| ZAF | South Africa |  | 1 |
+| ARG 🇦🇷 | Argentina |  | 1 |
+| AUS 🇦🇺 | Australia | 1 | 4 |
+| AUT 🇦🇹 | Austria | 3 | 1 |
+| BEL 🇧🇪 | Belgium |  | 1 |
+| BRA 🇧🇷 | Brazil |  | 1 |
+| CAN 🇨🇦 | Canada | 4 | 63 |
+| CHE 🇨🇭 | Switzerland | 1 | 2 |
+| CHN 🇨🇳 | China | 3 | 15 |
+| COL 🇨🇴 | Colombia |  | 1 |
+| DEU 🇩🇪 | Germany | 2 | 20 |
+| EGY 🇪🇬 | Egypt |  | 1 |
+| ESP 🇪🇸 | Spain | 2 | 36 |
+| EST 🇪🇪 | Estonia |  | 1 |
+| FIN 🇫🇮 | Finland | 3 | 13 |
+| FRA 🇫🇷 | France | 1 | 3 |
+| GBR 🇬🇧 | United Kingdom | 2 | 30 |
+| GRC 🇬🇷 | Greece |  | 1 |
+| HKG 🇭🇰 | Hong Kong | 4 | 38 |
+| HUN 🇭🇺 | Hungary |  | 1 |
+| IND 🇮🇳 | India | 1 | 13 |
+| IRL 🇮🇪 | Ireland | 1 | 25 |
+| IRN 🇮🇷 | Iran |  | 1 |
+| ISR 🇮🇱 | Israel |  | 1 |
+| ITA 🇮🇹 | Italy | 3 | 19 |
+| JPN 🇯🇵 | Japan | 2 | 3 |
+| KAZ 🇰🇿 | Kazakhstan |  | 3 |
+| KOR 🇰🇷 | South Korea |  | 2 |
+| LTU 🇱🇹 | Lithuania |  | 1 |
+| LVA 🇱🇻 | Latvia | 1 | 1 |
+| NGA 🇳🇬 | Nigeria |  | 1 |
+| NLD 🇳🇱 | Netherlands | 4 | 10 |
+| NPL 🇳🇵 | Nepal |  | 1 |
+| NZL 🇳🇿 | New Zealand |  | 1 |
+| POL 🇵🇱 | Poland |  | 6 |
+| PRI 🇵🇷 | Puerto Rico | 1 | 59 |
+| PRT 🇵🇹 | Portugal | 1 | 16 |
+| ROU 🇷🇴 | Romania |  | 1 |
+| RUS 🇷🇺 | Russia | 18 | 62 |
+| SGP 🇸🇬 | Singapore | 1 | 2 |
+| SRB 🇷🇸 | Serbia |  | 3 |
+| SWE 🇸🇪 | Sweden |  | 1 |
+| THA 🇹🇭 | Thailand |  | 1 |
+| TUR 🇹🇷 | Turkey |  | 1 |
+| TWN 🇹🇼 | Taiwan |  | 1 |
+| USA 🇺🇸 | United States | 28 | 162 |
+| YEM 🇾🇪 | Yemen |  | 2 |
+| ZAF 🇿🇦 | South Africa |  | 1 |
 
 ### Professions
 

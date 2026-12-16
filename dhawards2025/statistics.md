@@ -72,58 +72,58 @@ Those making nominations and voting were also asked "(Optional) Current country 
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| AFG | Afghanistan |  | 30 |
-| ALB | Albania |  | 1 |
-| ARE | United Arab Emirates |  | 1 |
-| ARG | Argentina | 4 | 2 |
-| AUS | Australia | 1 | 4 |
-| AUT | Austria | 5 | 25 |
-| BEL | Belgium |  | 7 |
-| BRA | Brazil | 1 | 23 |
-| CAN | Canada | 4 | 18 |
-| CHL | Chile |  | 1 |
-| CHN | China | 15 | 32 |
-| COL | Colombia | 3 | 116 |
-| CZE | Czechia | 1 | 10 |
-| DEU | Germany | 8 | 34 |
-| ESP | Spain | 2 | 4 |
-| EST | Estonia |  | 1 |
-| FIN | Finland |  | 4 |
-| FRA | France | 4 | 64 |
-| GBR | United Kingdom | 19 | 123 |
-| GEO | Georgia |  | 1 |
-| GHA | Ghana |  | 1 |
-| GRC | Greece | 6 | 9 |
-| HKG | Hong Kong | 3 | 22 |
-| HRV | Croatia |  | 1 |
-| IND | India | 1 | 37 |
-| IRL | Ireland |  | 3 |
-| IRQ | Iraq |  | 1 |
-| ISL | Iceland | 2 |  |
-| ITA | Italy | 5 | 17 |
-| JPN | Japan |  | 12 |
-| KOR | South Korea | 5 | 7 |
-| LBN | Lebanon |  | 1 |
-| LTU | Lithuania |  | 4 |
-| LUX | Luxembourg |  | 1 |
-| LVA | Latvia |  | 1 |
-| MEX | Mexico | 1 | 2 |
-| NGA | Nigeria | 1 | 23 |
-| NLD | Netherlands | 2 | 2 |
-| NOR | Norway |  | 3 |
-| PAK | Pakistan |  | 2 |
-| PER | Peru |  | 1 |
-| POL | Poland |  | 10 |
-| PRI | Puerto Rico |  | 1 |
-| PRT | Portugal |  | 3 |
-| RUS | Russia | 8 | 13 |
-| SVN | Slovenia |  | 1 |
-| SWE | Sweden | 3 | 6 |
-| TGO | Togo |  | 1 |
-| TUR | Turkey |  | 1 |
-| USA | United States | 33 | 178 |
-| VEN | Venezuela |  | 2 |
-| ZAF | South Africa |  | 3 |
+| AFG 🇦🇫 | Afghanistan |  | 30 |
+| ALB 🇦🇱 | Albania |  | 1 |
+| ARE 🇦🇪 | United Arab Emirates |  | 1 |
+| ARG 🇦🇷 | Argentina | 4 | 2 |
+| AUS 🇦🇺 | Australia | 1 | 4 |
+| AUT 🇦🇹 | Austria | 5 | 25 |
+| BEL 🇧🇪 | Belgium |  | 7 |
+| BRA 🇧🇷 | Brazil | 1 | 23 |
+| CAN 🇨🇦 | Canada | 4 | 18 |
+| CHL 🇨🇱 | Chile |  | 1 |
+| CHN 🇨🇳 | China | 15 | 32 |
+| COL 🇨🇴 | Colombia | 3 | 116 |
+| CZE 🇨🇿 | Czechia | 1 | 10 |
+| DEU 🇩🇪 | Germany | 8 | 34 |
+| ESP 🇪🇸 | Spain | 2 | 4 |
+| EST 🇪🇪 | Estonia |  | 1 |
+| FIN 🇫🇮 | Finland |  | 4 |
+| FRA 🇫🇷 | France | 4 | 64 |
+| GBR 🇬🇧 | United Kingdom | 19 | 123 |
+| GEO 🇬🇪 | Georgia |  | 1 |
+| GHA 🇬🇭 | Ghana |  | 1 |
+| GRC 🇬🇷 | Greece | 6 | 9 |
+| HKG 🇭🇰 | Hong Kong | 3 | 22 |
+| HRV 🇭🇷 | Croatia |  | 1 |
+| IND 🇮🇳 | India | 1 | 37 |
+| IRL 🇮🇪 | Ireland |  | 3 |
+| IRQ 🇮🇶 | Iraq |  | 1 |
+| ISL 🇮🇸 | Iceland | 2 |  |
+| ITA 🇮🇹 | Italy | 5 | 17 |
+| JPN 🇯🇵 | Japan |  | 12 |
+| KOR 🇰🇷 | South Korea | 5 | 7 |
+| LBN 🇱🇧 | Lebanon |  | 1 |
+| LTU 🇱🇹 | Lithuania |  | 4 |
+| LUX 🇱🇺 | Luxembourg |  | 1 |
+| LVA 🇱🇻 | Latvia |  | 1 |
+| MEX 🇲🇽 | Mexico | 1 | 2 |
+| NGA 🇳🇬 | Nigeria | 1 | 23 |
+| NLD 🇳🇱 | Netherlands | 2 | 2 |
+| NOR 🇳🇴 | Norway |  | 3 |
+| PAK 🇵🇰 | Pakistan |  | 2 |
+| PER 🇵🇪 | Peru |  | 1 |
+| POL 🇵🇱 | Poland |  | 10 |
+| PRI 🇵🇷 | Puerto Rico |  | 1 |
+| PRT 🇵🇹 | Portugal |  | 3 |
+| RUS 🇷🇺 | Russia | 8 | 13 |
+| SVN 🇸🇮 | Slovenia |  | 1 |
+| SWE 🇸🇪 | Sweden | 3 | 6 |
+| TGO 🇹🇬 | Togo |  | 1 |
+| TUR 🇹🇷 | Turkey |  | 1 |
+| USA 🇺🇸 | United States | 33 | 178 |
+| VEN 🇻🇪 | Venezuela |  | 2 |
+| ZAF 🇿🇦 | South Africa |  | 3 |
 
 ### Professions
 

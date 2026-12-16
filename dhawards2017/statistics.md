@@ -69,71 +69,71 @@ Those making nominations and voting were also asked "What is your current count
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| ARE | United Arab Emirates |  | 1 |
-| ARG | Argentina | 1 | 13 |
-| AUS | Australia | 2 | 45 |
-| AUT | Austria | 2 | 16 |
-| BEL | Belgium |  | 5 |
-| BOL | Bolivia |  | 2 |
-| BRA | Brazil |  | 21 |
-| CAN | Canada | 2 | 36 |
-| CCK | Cocos (Keeling) Islands |  | 1 |
-| CHE | Switzerland |  | 22 |
-| CHL | Chile | 1 | 513 |
-| CHN | China |  | 26 |
-| COD | Democratic Republic of the Congo |  | 1 |
-| COK | Cook Islands |  | 1 |
-| COL | Colombia | 2 | 820 |
-| CRI | Costa Rica |  | 3 |
-| CYP | Cyprus |  | 1 |
-| DEU | Germany |  | 42 |
-| DNK | Denmark |  | 2 |
-| ECU | Ecuador |  | 2 |
-| ESP | Spain | 2 | 60 |
-| FIN | Finland |  | 1 |
-| FRA | France |  | 17 |
-| GAB | Gabon |  | 3 |
-| GBR | United Kingdom | 5 | 112 |
-| GEO | Georgia |  | 1 |
-| GRC | Greece | 2 | 420 |
-| HKG | Hong Kong | 1 | 4 |
-| HUN | Hungary |  | 2 |
-| IND | India |  | 1 |
-| IRL | Ireland | 3 | 101 |
-| IRN | Iran |  | 2 |
-| ISR | Israel |  | 1 |
-| ITA | Italy | 2 | 97 |
-| JPN | Japan | 1 | 39 |
-| KAZ | Kazakhstan |  | 1 |
-| KOR | South Korea |  | 1 |
-| MAC | Macao |  | 1 |
-| MEX | Mexico | 1 | 26 |
-| MKD | North Macedonia |  | 1 |
-| MLT | Malta |  | 1 |
-| MUS | Mauritius |  | 1 |
-| NER | Niger |  | 1 |
-| NLD | Netherlands | 1 | 31 |
-| NOR | Norway |  | 1 |
-| NZL | New Zealand |  | 2 |
-| PAN | Panama |  | 1 |
-| PER | Peru |  | 2 |
-| POL | Poland |  | 1 |
-| PRI | Puerto Rico |  | 1 |
-| PRT | Portugal | 1 | 15 |
-| ROU | Romania |  | 2 |
-| RUS | Russia |  | 21 |
-| SAU | Saudi Arabia |  | 1 |
-| SRB | Serbia |  | 1 |
-| SWE | Sweden |  | 5 |
-| TUR | Turkey |  | 3 |
-| TWN | Taiwan | 2 | 5 |
-| URY | Uruguay |  | 3 |
-| USA | United States | 17 | 382 |
-| VAT | Vatican City |  | 1 |
-| VEN | Venezuela |  | 3 |
-| ZAF | South Africa |  | 2 |
-| ZMB | Zambia |  | 1 |
-| ZWE | Zimbabwe |  | 16 |
+| ARE 🇦🇪 | United Arab Emirates |  | 1 |
+| ARG 🇦🇷 | Argentina | 1 | 13 |
+| AUS 🇦🇺 | Australia | 2 | 45 |
+| AUT 🇦🇹 | Austria | 2 | 16 |
+| BEL 🇧🇪 | Belgium |  | 5 |
+| BOL 🇧🇴 | Bolivia |  | 2 |
+| BRA 🇧🇷 | Brazil |  | 21 |
+| CAN 🇨🇦 | Canada | 2 | 36 |
+| CCK 🇨🇨 | Cocos (Keeling) Islands |  | 1 |
+| CHE 🇨🇭 | Switzerland |  | 22 |
+| CHL 🇨🇱 | Chile | 1 | 513 |
+| CHN 🇨🇳 | China |  | 26 |
+| COD 🇨🇩 | Democratic Republic of the Congo |  | 1 |
+| COK 🇨🇰 | Cook Islands |  | 1 |
+| COL 🇨🇴 | Colombia | 2 | 820 |
+| CRI 🇨🇷 | Costa Rica |  | 3 |
+| CYP 🇨🇾 | Cyprus |  | 1 |
+| DEU 🇩🇪 | Germany |  | 42 |
+| DNK 🇩🇰 | Denmark |  | 2 |
+| ECU 🇪🇨 | Ecuador |  | 2 |
+| ESP 🇪🇸 | Spain | 2 | 60 |
+| FIN 🇫🇮 | Finland |  | 1 |
+| FRA 🇫🇷 | France |  | 17 |
+| GAB 🇬🇦 | Gabon |  | 3 |
+| GBR 🇬🇧 | United Kingdom | 5 | 112 |
+| GEO 🇬🇪 | Georgia |  | 1 |
+| GRC 🇬🇷 | Greece | 2 | 420 |
+| HKG 🇭🇰 | Hong Kong | 1 | 4 |
+| HUN 🇭🇺 | Hungary |  | 2 |
+| IND 🇮🇳 | India |  | 1 |
+| IRL 🇮🇪 | Ireland | 3 | 101 |
+| IRN 🇮🇷 | Iran |  | 2 |
+| ISR 🇮🇱 | Israel |  | 1 |
+| ITA 🇮🇹 | Italy | 2 | 97 |
+| JPN 🇯🇵 | Japan | 1 | 39 |
+| KAZ 🇰🇿 | Kazakhstan |  | 1 |
+| KOR 🇰🇷 | South Korea |  | 1 |
+| MAC 🇲🇴 | Macao |  | 1 |
+| MEX 🇲🇽 | Mexico | 1 | 26 |
+| MKD 🇲🇰 | North Macedonia |  | 1 |
+| MLT 🇲🇹 | Malta |  | 1 |
+| MUS 🇲🇺 | Mauritius |  | 1 |
+| NER 🇳🇪 | Niger |  | 1 |
+| NLD 🇳🇱 | Netherlands | 1 | 31 |
+| NOR 🇳🇴 | Norway |  | 1 |
+| NZL 🇳🇿 | New Zealand |  | 2 |
+| PAN 🇵🇦 | Panama |  | 1 |
+| PER 🇵🇪 | Peru |  | 2 |
+| POL 🇵🇱 | Poland |  | 1 |
+| PRI 🇵🇷 | Puerto Rico |  | 1 |
+| PRT 🇵🇹 | Portugal | 1 | 15 |
+| ROU 🇷🇴 | Romania |  | 2 |
+| RUS 🇷🇺 | Russia |  | 21 |
+| SAU 🇸🇦 | Saudi Arabia |  | 1 |
+| SRB 🇷🇸 | Serbia |  | 1 |
+| SWE 🇸🇪 | Sweden |  | 5 |
+| TUR 🇹🇷 | Turkey |  | 3 |
+| TWN 🇹🇼 | Taiwan | 2 | 5 |
+| URY 🇺🇾 | Uruguay |  | 3 |
+| USA 🇺🇸 | United States | 17 | 382 |
+| VAT 🇻🇦 | Vatican City |  | 1 |
+| VEN 🇻🇪 | Venezuela |  | 3 |
+| ZAF 🇿🇦 | South Africa |  | 2 |
+| ZMB 🇿🇲 | Zambia |  | 1 |
+| ZWE 🇿🇼 | Zimbabwe |  | 16 |
 
 **Totals:** Nominations 48, Voting 2967
 

@@ -52,53 +52,53 @@ Those making nominations and voting were also asked "What is your current count
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| ARE | United Arab Emirates |  | 4 |
-| ARG | Argentina | 4 | 10 |
-| AUS | Australia | 5 | 20 |
-| AUT | Austria |  | 15 |
-| BEL | Belgium |  | 3 |
-| BGR | Bulgaria |  | 1 |
-| BRA | Brazil |  | 1 |
-| BRB | Barbados |  | 1 |
-| CAN | Canada | 1 | 11 |
-| CHE | Switzerland |  | 2 |
-| CHL | Chile | 1 | 66 |
-| CHN | China | 2 | 1 |
-| COL | Colombia |  | 4 |
-| DEU | Germany | 6 | 104 |
-| ESP | Spain | 2 | 3 |
-| FRA | France | 1 | 32 |
-| GBR | United Kingdom | 6 | 192 |
-| GEO | Georgia |  | 1 |
-| GIB | Gibraltar |  | 1 |
-| GRC | Greece |  | 8 |
-| HKG | Hong Kong |  | 5 |
-| IND | India |  | 10 |
-| IRL | Ireland | 3 | 44 |
-| ISR | Israel |  | 1 |
-| ITA | Italy | 22 | 179 |
-| JPN | Japan | 1 | 16 |
-| KOR | South Korea |  | 1 |
-| MAC | Macao | 1 |  |
-| MEX | Mexico |  | 7 |
-| MKD | North Macedonia |  | 3 |
-| MLT | Malta |  | 5 |
-| MYS | Malaysia | 1 | 6 |
-| NIC | Nicaragua |  | 1 |
-| NLD | Netherlands | 1 | 20 |
-| PER | Peru |  | 1 |
-| PHL | Philippines |  | 4 |
-| POL | Poland |  | 1 |
-| RUS | Russia | 2 | 6 |
-| SGP | Singapore |  | 1 |
-| SRB | Serbia |  | 3 |
-| SVN | Slovenia |  | 6 |
-| SWE | Sweden |  | 2 |
-| THA | Thailand |  | 1 |
-| TUN | Tunisia |  | 8 |
-| TUR | Turkey |  | 4 |
-| TWN | Taiwan | 2 | 3 |
-| USA | United States | 18 | 123 |
-| VNM | Vietnam |  | 1 |
+| ARE 🇦🇪 | United Arab Emirates |  | 4 |
+| ARG 🇦🇷 | Argentina | 4 | 10 |
+| AUS 🇦🇺 | Australia | 5 | 20 |
+| AUT 🇦🇹 | Austria |  | 15 |
+| BEL 🇧🇪 | Belgium |  | 3 |
+| BGR 🇧🇬 | Bulgaria |  | 1 |
+| BRA 🇧🇷 | Brazil |  | 1 |
+| BRB 🇧🇧 | Barbados |  | 1 |
+| CAN 🇨🇦 | Canada | 1 | 11 |
+| CHE 🇨🇭 | Switzerland |  | 2 |
+| CHL 🇨🇱 | Chile | 1 | 66 |
+| CHN 🇨🇳 | China | 2 | 1 |
+| COL 🇨🇴 | Colombia |  | 4 |
+| DEU 🇩🇪 | Germany | 6 | 104 |
+| ESP 🇪🇸 | Spain | 2 | 3 |
+| FRA 🇫🇷 | France | 1 | 32 |
+| GBR 🇬🇧 | United Kingdom | 6 | 192 |
+| GEO 🇬🇪 | Georgia |  | 1 |
+| GIB 🇬🇮 | Gibraltar |  | 1 |
+| GRC 🇬🇷 | Greece |  | 8 |
+| HKG 🇭🇰 | Hong Kong |  | 5 |
+| IND 🇮🇳 | India |  | 10 |
+| IRL 🇮🇪 | Ireland | 3 | 44 |
+| ISR 🇮🇱 | Israel |  | 1 |
+| ITA 🇮🇹 | Italy | 22 | 179 |
+| JPN 🇯🇵 | Japan | 1 | 16 |
+| KOR 🇰🇷 | South Korea |  | 1 |
+| MAC 🇲🇴 | Macao | 1 |  |
+| MEX 🇲🇽 | Mexico |  | 7 |
+| MKD 🇲🇰 | North Macedonia |  | 3 |
+| MLT 🇲🇹 | Malta |  | 5 |
+| MYS 🇲🇾 | Malaysia | 1 | 6 |
+| NIC 🇳🇮 | Nicaragua |  | 1 |
+| NLD 🇳🇱 | Netherlands | 1 | 20 |
+| PER 🇵🇪 | Peru |  | 1 |
+| PHL 🇵🇭 | Philippines |  | 4 |
+| POL 🇵🇱 | Poland |  | 1 |
+| RUS 🇷🇺 | Russia | 2 | 6 |
+| SGP 🇸🇬 | Singapore |  | 1 |
+| SRB 🇷🇸 | Serbia |  | 3 |
+| SVN 🇸🇮 | Slovenia |  | 6 |
+| SWE 🇸🇪 | Sweden |  | 2 |
+| THA 🇹🇭 | Thailand |  | 1 |
+| TUN 🇹🇳 | Tunisia |  | 8 |
+| TUR 🇹🇷 | Turkey |  | 4 |
+| TWN 🇹🇼 | Taiwan | 2 | 3 |
+| USA 🇺🇸 | United States | 18 | 123 |
+| VNM 🇻🇳 | Vietnam |  | 1 |
 
 If you make use of any of these statistics we'd appreciate it if you got in touch.

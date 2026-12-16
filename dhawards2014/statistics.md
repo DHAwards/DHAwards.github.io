@@ -54,56 +54,56 @@ Those making nominations and voting were also asked "What is your current count
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| ARG | Argentina | 4 | 5 |
-| AUS | Australia | 1 | 65 |
-| AUT | Austria | 1 | 5 |
-| BEL | Belgium | 2 | 82 |
-| BGR | Bulgaria | 0 | 1 |
-| BRA | Brazil | 1 | 2 |
-| CAN | Canada | 5 | 51 |
-| CHE | Switzerland | 3 | 9 |
-| CHL | Chile | 0 | 1 |
-| CHN | China | 0 | 1 |
-| CYP | Cyprus | 0 | 1 |
-| DEU | Germany | 4 | 52 |
-| DNK | Denmark | 1 | 6 |
-| ECU | Ecuador | 0 | 1 |
-| EGY | Egypt | 0 | 2 |
-| ESP | Spain | 4 | 34 |
-| EST | Estonia | 0 | 1 |
-| FIN | Finland | 0 | 4 |
-| FRA | France | 5 | 115 |
-| GBR | United Kingdom | 13 | 167 |
-| GRC | Greece | 0 | 2 |
-| HKG | Hong Kong | 0 | 1 |
-| HTI | Haiti | 0 | 1 |
-| HUN | Hungary | 0 | 2 |
-| IDN | Indonesia | 0 | 2 |
-| IND | India | 0 | 3 |
-| IRL | Ireland | 5 | 37 |
-| ISR | Israel | 0 | 4 |
-| ITA | Italy | 4 | 103 |
-| JPN | Japan | 0 | 3 |
-| KOR | South Korea | 0 | 1 |
-| LTU | Lithuania | 0 | 3 |
-| LUX | Luxembourg | 1 | 12 |
-| MEX | Mexico | 2 | 15 |
-| MYS | Malaysia | 0 | 1 |
-| NLD | Netherlands | 1 | 112 |
-| NOR | Norway | 0 | 2 |
-| NPL | Nepal | 0 | 1 |
-| NZL | New Zealand | 2 | 6 |
-| POL | Poland | 0 | 2 |
-| PRT | Portugal | 0 | 1 |
-| ROU | Romania | 0 | 8 |
-| RUS | Russia | 0 | 2 |
-| SAU | Saudi Arabia | 0 | 1 |
-| SGP | Singapore | 0 | 3 |
-| SVN | Slovenia | 0 | 1 |
-| SWE | Sweden | 0 | 2 |
-| TUR | Turkey | 0 | 2 |
-| TWN | Taiwan | 0 | 1 |
-| USA | United States | 19 | 554 |
-| ZAF | South Africa | 0 | 1 |
+| ARG 🇦🇷 | Argentina | 4 | 5 |
+| AUS 🇦🇺 | Australia | 1 | 65 |
+| AUT 🇦🇹 | Austria | 1 | 5 |
+| BEL 🇧🇪 | Belgium | 2 | 82 |
+| BGR 🇧🇬 | Bulgaria | 0 | 1 |
+| BRA 🇧🇷 | Brazil | 1 | 2 |
+| CAN 🇨🇦 | Canada | 5 | 51 |
+| CHE 🇨🇭 | Switzerland | 3 | 9 |
+| CHL 🇨🇱 | Chile | 0 | 1 |
+| CHN 🇨🇳 | China | 0 | 1 |
+| CYP 🇨🇾 | Cyprus | 0 | 1 |
+| DEU 🇩🇪 | Germany | 4 | 52 |
+| DNK 🇩🇰 | Denmark | 1 | 6 |
+| ECU 🇪🇨 | Ecuador | 0 | 1 |
+| EGY 🇪🇬 | Egypt | 0 | 2 |
+| ESP 🇪🇸 | Spain | 4 | 34 |
+| EST 🇪🇪 | Estonia | 0 | 1 |
+| FIN 🇫🇮 | Finland | 0 | 4 |
+| FRA 🇫🇷 | France | 5 | 115 |
+| GBR 🇬🇧 | United Kingdom | 13 | 167 |
+| GRC 🇬🇷 | Greece | 0 | 2 |
+| HKG 🇭🇰 | Hong Kong | 0 | 1 |
+| HTI 🇭🇹 | Haiti | 0 | 1 |
+| HUN 🇭🇺 | Hungary | 0 | 2 |
+| IDN 🇮🇩 | Indonesia | 0 | 2 |
+| IND 🇮🇳 | India | 0 | 3 |
+| IRL 🇮🇪 | Ireland | 5 | 37 |
+| ISR 🇮🇱 | Israel | 0 | 4 |
+| ITA 🇮🇹 | Italy | 4 | 103 |
+| JPN 🇯🇵 | Japan | 0 | 3 |
+| KOR 🇰🇷 | South Korea | 0 | 1 |
+| LTU 🇱🇹 | Lithuania | 0 | 3 |
+| LUX 🇱🇺 | Luxembourg | 1 | 12 |
+| MEX 🇲🇽 | Mexico | 2 | 15 |
+| MYS 🇲🇾 | Malaysia | 0 | 1 |
+| NLD 🇳🇱 | Netherlands | 1 | 112 |
+| NOR 🇳🇴 | Norway | 0 | 2 |
+| NPL 🇳🇵 | Nepal | 0 | 1 |
+| NZL 🇳🇿 | New Zealand | 2 | 6 |
+| POL 🇵🇱 | Poland | 0 | 2 |
+| PRT 🇵🇹 | Portugal | 0 | 1 |
+| ROU 🇷🇴 | Romania | 0 | 8 |
+| RUS 🇷🇺 | Russia | 0 | 2 |
+| SAU 🇸🇦 | Saudi Arabia | 0 | 1 |
+| SGP 🇸🇬 | Singapore | 0 | 3 |
+| SVN 🇸🇮 | Slovenia | 0 | 1 |
+| SWE 🇸🇪 | Sweden | 0 | 2 |
+| TUR 🇹🇷 | Turkey | 0 | 2 |
+| TWN 🇹🇼 | Taiwan | 0 | 1 |
+| USA 🇺🇸 | United States | 19 | 554 |
+| ZAF 🇿🇦 | South Africa | 0 | 1 |
 
 **Totals:** Nominations 78, Voting 1494

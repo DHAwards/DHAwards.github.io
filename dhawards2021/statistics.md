@@ -68,77 +68,77 @@ Those making nominations and voting were also asked "What is your current countr
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| ALB | Albania |  | 1 |
-| ARE | United Arab Emirates |  | 1 |
-| ARG | Argentina | 4 | 19 |
-| AUS | Australia | 2 | 35 |
-| AUT | Austria | 1 | 22 |
-| BEL | Belgium | 1 | 72 |
-| BHR | Bahrain |  | 1 |
-| BRA | Brazil |  | 7 |
-| BRN | Brunei |  | 1 |
-| CAN | Canada | 5 | 108 |
-| CHE | Switzerland |  | 5 |
-| CHL | Chile | 2 | 26 |
-| CHN | China | 3 | 14 |
-| COL | Colombia | 1 | 20 |
-| CRI | Costa Rica |  | 1 |
-| CYP | Cyprus | 1 | 26 |
-| CZE | Czechia |  | 1 |
-| DEU | Germany | 9 | 58 |
-| DNK | Denmark |  | 3 |
-| ECU | Ecuador |  | 1 |
-| EGY | Egypt |  | 2 |
-| ESP | Spain | 2 | 150 |
-| FIN | Finland |  | 1 |
-| FRA | France | 1 | 21 |
-| GBR | United Kingdom | 5 | 72 |
-| GEO | Georgia |  | 1 |
-| GHA | Ghana |  | 1 |
-| GRC | Greece | 3 | 136 |
-| HKG | Hong Kong | 1 | 191 |
-| HND | Honduras |  | 1 |
-| HUN | Hungary | 2 | 35 |
-| IND | India |  | 3 |
-| IRL | Ireland | 1 | 7 |
-| ISR | Israel |  | 2 |
-| ITA | Italy | 7 | 53 |
-| JPN | Japan |  | 1 |
-| KHM | Cambodia |  | 2 |
-| LBN | Lebanon |  | 1 |
-| LBY | Libya |  | 1 |
-| LVA | Latvia |  | 1 |
-| MEX | Mexico | 1 | 181 |
-| MKD | North Macedonia |  | 1 |
-| MLI | Mali |  | 1 |
-| MLT | Malta |  | 1 |
-| MNE | Montenegro |  | 1 |
-| MYS | Malaysia |  | 1 |
-| NER | Niger |  | 3 |
-| NGA | Nigeria | 1 | 44 |
-| NLD | Netherlands | 2 | 14 |
-| NOR | Norway |  | 2 |
-| NZL | New Zealand |  | 2 |
-| PER | Peru |  | 1 |
-| PHL | Philippines | 1 | 34 |
-| POL | Poland |  | 1 |
-| PRT | Portugal |  | 2 |
-| PRY | Paraguay |  | 1 |
-| ROU | Romania |  | 12 |
-| SAU | Saudi Arabia |  | 2 |
-| SEN | Senegal |  | 1 |
-| SGP | Singapore |  | 4 |
-| SRB | Serbia |  | 9 |
-| SUR | Suriname |  | 1 |
-| SWE | Sweden |  | 2 |
-| THA | Thailand |  | 1 |
-| TUR | Turkey | 1 | 1 |
-| TWN | Taiwan | 1 | 4 |
-| USA | United States | 49 | 317 |
-| VAT | Vatican City |  | 1 |
-| VNM | Vietnam |  | 1 |
-| ZAF | South Africa |  | 1 |
-| ZMB | Zambia |  | 1 |
+| ALB 🇦🇱 | Albania |  | 1 |
+| ARE 🇦🇪 | United Arab Emirates |  | 1 |
+| ARG 🇦🇷 | Argentina | 4 | 19 |
+| AUS 🇦🇺 | Australia | 2 | 35 |
+| AUT 🇦🇹 | Austria | 1 | 22 |
+| BEL 🇧🇪 | Belgium | 1 | 72 |
+| BHR 🇧🇭 | Bahrain |  | 1 |
+| BRA 🇧🇷 | Brazil |  | 7 |
+| BRN 🇧🇳 | Brunei |  | 1 |
+| CAN 🇨🇦 | Canada | 5 | 108 |
+| CHE 🇨🇭 | Switzerland |  | 5 |
+| CHL 🇨🇱 | Chile | 2 | 26 |
+| CHN 🇨🇳 | China | 3 | 14 |
+| COL 🇨🇴 | Colombia | 1 | 20 |
+| CRI 🇨🇷 | Costa Rica |  | 1 |
+| CYP 🇨🇾 | Cyprus | 1 | 26 |
+| CZE 🇨🇿 | Czechia |  | 1 |
+| DEU 🇩🇪 | Germany | 9 | 58 |
+| DNK 🇩🇰 | Denmark |  | 3 |
+| ECU 🇪🇨 | Ecuador |  | 1 |
+| EGY 🇪🇬 | Egypt |  | 2 |
+| ESP 🇪🇸 | Spain | 2 | 150 |
+| FIN 🇫🇮 | Finland |  | 1 |
+| FRA 🇫🇷 | France | 1 | 21 |
+| GBR 🇬🇧 | United Kingdom | 5 | 72 |
+| GEO 🇬🇪 | Georgia |  | 1 |
+| GHA 🇬🇭 | Ghana |  | 1 |
+| GRC 🇬🇷 | Greece | 3 | 136 |
+| HKG 🇭🇰 | Hong Kong | 1 | 191 |
+| HND 🇭🇳 | Honduras |  | 1 |
+| HUN 🇭🇺 | Hungary | 2 | 35 |
+| IND 🇮🇳 | India |  | 3 |
+| IRL 🇮🇪 | Ireland | 1 | 7 |
+| ISR 🇮🇱 | Israel |  | 2 |
+| ITA 🇮🇹 | Italy | 7 | 53 |
+| JPN 🇯🇵 | Japan |  | 1 |
+| KHM 🇰🇭 | Cambodia |  | 2 |
+| LBN 🇱🇧 | Lebanon |  | 1 |
+| LBY 🇱🇾 | Libya |  | 1 |
+| LVA 🇱🇻 | Latvia |  | 1 |
+| MEX 🇲🇽 | Mexico | 1 | 181 |
+| MKD 🇲🇰 | North Macedonia |  | 1 |
+| MLI 🇲🇱 | Mali |  | 1 |
+| MLT 🇲🇹 | Malta |  | 1 |
+| MNE 🇲🇪 | Montenegro |  | 1 |
+| MYS 🇲🇾 | Malaysia |  | 1 |
+| NER 🇳🇪 | Niger |  | 3 |
+| NGA 🇳🇬 | Nigeria | 1 | 44 |
+| NLD 🇳🇱 | Netherlands | 2 | 14 |
+| NOR 🇳🇴 | Norway |  | 2 |
+| NZL 🇳🇿 | New Zealand |  | 2 |
+| PER 🇵🇪 | Peru |  | 1 |
+| PHL 🇵🇭 | Philippines | 1 | 34 |
+| POL 🇵🇱 | Poland |  | 1 |
+| PRT 🇵🇹 | Portugal |  | 2 |
+| PRY 🇵🇾 | Paraguay |  | 1 |
+| ROU 🇷🇴 | Romania |  | 12 |
+| SAU 🇸🇦 | Saudi Arabia |  | 2 |
+| SEN 🇸🇳 | Senegal |  | 1 |
+| SGP 🇸🇬 | Singapore |  | 4 |
+| SRB 🇷🇸 | Serbia |  | 9 |
+| SUR 🇸🇷 | Suriname |  | 1 |
+| SWE 🇸🇪 | Sweden |  | 2 |
+| THA 🇹🇭 | Thailand |  | 1 |
+| TUR 🇹🇷 | Turkey | 1 | 1 |
+| TWN 🇹🇼 | Taiwan | 1 | 4 |
+| USA 🇺🇸 | United States | 49 | 317 |
+| VAT 🇻🇦 | Vatican City |  | 1 |
+| VNM 🇻🇳 | Vietnam |  | 1 |
+| ZAF 🇿🇦 | South Africa |  | 1 |
+| ZMB 🇿🇲 | Zambia |  | 1 |
 | OTHER | Other | 2 | 2 |
 
 ### Professions

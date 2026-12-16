@@ -63,68 +63,68 @@ Those making nominations and voting were also asked "What is your current countr
 
 | Code | Country | Nominations | Voting |
 |---|---|---|---|
-| ABW | Aruba | 0 | 1 |
-| ARG | Argentina | 3 | 4 |
-| ARM | Armenia | 0 | 2 |
-| AUS | Australia | 0 | 4 |
-| AUT | Austria | 4 | 10 |
-| BEL | Belgium | 0 | 5 |
-| BGR | Bulgaria | 0 | 5 |
-| BHR | Bahrain | 0 | 1 |
-| BRA | Brazil | 0 | 5 |
-| CAN | Canada | 5 | 63 |
-| CHE | Switzerland | 1 | 7 |
-| CHL | Chile | 0 | 1 |
-| CHN | China | 8 | 7 |
-| COD | Democratic Republic of the Congo | 0 | 1 |
-| COL | Colombia | 2 | 3 |
-| CYP | Cyprus | 0 | 1 |
-| CZE | Czechia | 1 | 8 |
-| DEU | Germany | 7 | 66 |
-| DNK | Denmark | 0 | 4 |
-| ECU | Ecuador | 0 | 2 |
-| ESP | Spain | 0 | 11 |
-| ETH | Ethiopia | 0 | 3 |
-| FIN | Finland | 2 | 39 |
-| FRA | France | 1 | 0 |
-| GBR | United Kingdom | 14 | 108 |
-| GRC | Greece | 3 | 266 |
-| HKG | Hong Kong | 1 | 5 |
-| HRV | Croatia | 0 | 11 |
-| IDN | Indonesia | 0 | 1 |
-| IND | India | 2 | 31 |
-| IRL | Ireland | 0 | 30 |
-| IRN | Iran | 0 | 2 |
-| ISL | Iceland | 0 | 1 |
-| ISR | Israel | 0 | 1 |
-| ITA | Italy | 2 | 62 |
-| JPN | Japan | 0 | 1 |
-| KAZ | Kazakhstan | 1 | 3 |
-| KOR | South Korea | 0 | 1 |
-| LUX | Luxembourg | 2 | 5 |
-| LVA | Latvia | 0 | 1 |
-| MAR | Morocco | 0 | 3 |
-| MEX | Mexico | 5 | 54 |
-| MKD | North Macedonia | 0 | 1 |
-| MLT | Malta | 0 | 1 |
-| NLD | Netherlands | 2 | 10 |
-| NOR | Norway | 0 | 4 |
-| NZL | New Zealand | 0 | 1 |
-| PAK | Pakistan | 0 | 1 |
-| POL | Poland | 1 | 7 |
-| PRT | Portugal | 0 | 4 |
-| ROU | Romania | 0 | 1 |
-| RUS | Russia | 10 | 29 |
-| SGP | Singapore | 6 | 30 |
-| SLV | El Salvador | 0 | 1 |
-| SRB | Serbia | 0 | 1 |
-| SVN | Slovenia | 0 | 1 |
-| SWE | Sweden | 1 | 1 |
-| TUR | Turkey | 1 | 0 |
-| TWN | Taiwan | 1 | 7 |
-| USA | United States | 28 | 222 |
-| UZB | Uzbekistan | 3 | 1 |
-| ZAF | South Africa | 1 | 3 |
+| ABW 🇦🇼 | Aruba | 0 | 1 |
+| ARG 🇦🇷 | Argentina | 3 | 4 |
+| ARM 🇦🇲 | Armenia | 0 | 2 |
+| AUS 🇦🇺 | Australia | 0 | 4 |
+| AUT 🇦🇹 | Austria | 4 | 10 |
+| BEL 🇧🇪 | Belgium | 0 | 5 |
+| BGR 🇧🇬 | Bulgaria | 0 | 5 |
+| BHR 🇧🇭 | Bahrain | 0 | 1 |
+| BRA 🇧🇷 | Brazil | 0 | 5 |
+| CAN 🇨🇦 | Canada | 5 | 63 |
+| CHE 🇨🇭 | Switzerland | 1 | 7 |
+| CHL 🇨🇱 | Chile | 0 | 1 |
+| CHN 🇨🇳 | China | 8 | 7 |
+| COD 🇨🇩 | Democratic Republic of the Congo | 0 | 1 |
+| COL 🇨🇴 | Colombia | 2 | 3 |
+| CYP 🇨🇾 | Cyprus | 0 | 1 |
+| CZE 🇨🇿 | Czechia | 1 | 8 |
+| DEU 🇩🇪 | Germany | 7 | 66 |
+| DNK 🇩🇰 | Denmark | 0 | 4 |
+| ECU 🇪🇨 | Ecuador | 0 | 2 |
+| ESP 🇪🇸 | Spain | 0 | 11 |
+| ETH 🇪🇹 | Ethiopia | 0 | 3 |
+| FIN 🇫🇮 | Finland | 2 | 39 |
+| FRA 🇫🇷 | France | 1 | 0 |
+| GBR 🇬🇧 | United Kingdom | 14 | 108 |
+| GRC 🇬🇷 | Greece | 3 | 266 |
+| HKG 🇭🇰 | Hong Kong | 1 | 5 |
+| HRV 🇭🇷 | Croatia | 0 | 11 |
+| IDN 🇮🇩 | Indonesia | 0 | 1 |
+| IND 🇮🇳 | India | 2 | 31 |
+| IRL 🇮🇪 | Ireland | 0 | 30 |
+| IRN 🇮🇷 | Iran | 0 | 2 |
+| ISL 🇮🇸 | Iceland | 0 | 1 |
+| ISR 🇮🇱 | Israel | 0 | 1 |
+| ITA 🇮🇹 | Italy | 2 | 62 |
+| JPN 🇯🇵 | Japan | 0 | 1 |
+| KAZ 🇰🇿 | Kazakhstan | 1 | 3 |
+| KOR 🇰🇷 | South Korea | 0 | 1 |
+| LUX 🇱🇺 | Luxembourg | 2 | 5 |
+| LVA 🇱🇻 | Latvia | 0 | 1 |
+| MAR 🇲🇦 | Morocco | 0 | 3 |
+| MEX 🇲🇽 | Mexico | 5 | 54 |
+| MKD 🇲🇰 | North Macedonia | 0 | 1 |
+| MLT 🇲🇹 | Malta | 0 | 1 |
+| NLD 🇳🇱 | Netherlands | 2 | 10 |
+| NOR 🇳🇴 | Norway | 0 | 4 |
+| NZL 🇳🇿 | New Zealand | 0 | 1 |
+| PAK 🇵🇰 | Pakistan | 0 | 1 |
+| POL 🇵🇱 | Poland | 1 | 7 |
+| PRT 🇵🇹 | Portugal | 0 | 4 |
+| ROU 🇷🇴 | Romania | 0 | 1 |
+| RUS 🇷🇺 | Russia | 10 | 29 |
+| SGP 🇸🇬 | Singapore | 6 | 30 |
+| SLV 🇸🇻 | El Salvador | 0 | 1 |
+| SRB 🇷🇸 | Serbia | 0 | 1 |
+| SVN 🇸🇮 | Slovenia | 0 | 1 |
+| SWE 🇸🇪 | Sweden | 1 | 1 |
+| TUR 🇹🇷 | Turkey | 1 | 0 |
+| TWN 🇹🇼 | Taiwan | 1 | 7 |
+| USA 🇺🇸 | United States | 28 | 222 |
+| UZB 🇺🇿 | Uzbekistan | 3 | 1 |
+| ZAF 🇿🇦 | South Africa | 1 | 3 |
 
 ### Professions
 
