@@ -6,14 +6,25 @@ author: James-C
 layout: page
 ---
 
-As part of **DH Awards 2012** we published a few statistics, on the [results page](/dhawards2012/results/ "DH Awards 2012 Results"). They are repeated here with the other years' statistics.
+As part of **DH Awards 2012** we published a few statistics, on the [results page](/dhawards2012/results/ "DH Awards 2012 Results"). 
+
+## Nomination Statistics
+
+Nominations are removed if they are duplicates of something already nominated (most common), are not in any way loosely 'DH', the nominations committee can't find any sign of update/release/modification that year, or if the resource owner requests to be removed. Also they may be removed if it is behind a paywall or members of the public can not get access to it.  Mostly, however, it is duplicates, and indeed, people confusing nominating with voting.
+
+| Nominations | Number |
+|---|---|
+| Submitted | 108 |
+| Accepted | 63 |
+
 
 ## Ballot Statistics
 
-Once 'accidental' duplicates were removed there were **4101** ballots cast by members of the public over two weeks voting for one or more of the categories.
+Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted 3 or more times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already. (In a round-number coincidence, this process removed exactly 100 ballots this year.) 
 
 | Ballots | Number |
 |---|---|
+| Submitted | 4201 |
 | Accepted | 4101 |
 
 
