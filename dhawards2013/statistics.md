@@ -8,7 +8,19 @@ layout: page
 
 As part of **DH Awards 2013** we collected a variety of statistics.  These included optional ones collected on the nominations and voting where users chose to submit them. In addition we collected a variety of statistics through standard use of Google Analytics.
 
+## Nomination Statistics
+
+Nominations are removed if they are duplicates of something already nominated (most common), are not in any way loosely 'DH', the nominations committee can't find any sign of update/release/modification that year, or if the resource owner requests to be removed. Also they may be removed if it is behind a paywall or members of the public can not get access to it.  Mostly, however, it is duplicates, and indeed, people confusing nominating with voting.
+
+| Nominations | Number |
+|---|---|
+| Submitted | 75 |
+| Accepted | 58 |
+
+
 ## Ballot Statistics
+
+Ballots are only removed where it is evident that someone has voted multiple times. The rule of thumb is that if they have voted 2 times (e.g. using the same email address) then we'll assume it is an accident and take the last ballot cast. If they have voted 3 or more times, we remove all of their votes. In general it is mostly people sometimes accidentally forgetting whether they have voted already. (In a round-number coincidence, this process removed exactly 100 ballots this year.) 
 
 | Ballots | Number |
 |---|---|

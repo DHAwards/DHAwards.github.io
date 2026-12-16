@@ -15,7 +15,6 @@ The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not s
 - **Winner:** [Eä - Revista de Humanidades Médicas &amp; Estudios Sociales de la Ciencia y la Tecnología](http://www.ea-journal.com/)
 - **First Runner Up:** [Mapping Controversies 2013: The Protests in Brazil](http://www.labic.net/cartografia-das-controversias/a-batalha-do-vinagre-por-que-o-protestosp-nao-teve-uma-mas-muitas-hashtags/)
 - **Second Runner Up:** [Woordenboek Grieks/Nederlands](http://www.woordenboekgrieks.nl/)
-- **Votes cast in this category:** 870
 - **Other entrants (alphabetically):**
     - [digilibLT: Biblioteca digitale di testi latini tardoantichi](http://www.digiliblt.unipmn.it)
     - [Edição de Textos](http://www.eulaliomotta.com.br/)
@@ -34,7 +33,6 @@ The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not s
 - **Winner:** [Serendip-o-matic](http://serendipomatic.org/)
 - **First Runner Up:** [Technecolor: A digital meditation on communication and culture](http://joanvt33.wix.com/technecolor)
 - **Second Runner Up:** [Textal](http://www.textal.org/)
-- **Votes cast in this category:** 505
 - **Other entrants (alphabetically):**
     - [Funk's SoundBox](http://harp.njit.edu/~funkhous/chercher/home.html)
     - [Trove News Bot](http://twitter.com/TroveNewsBot)
@@ -47,7 +45,6 @@ The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not s
 - **Winner:** [Infographic - the Humanities Matter](http://4humanities.org/wp-content/uploads/2013/07/humanitiesmatter300.pdf)
 - **First Runner Up:** [The Hiroshima Atomic Bomb Archive](http://hiroshima.mapping.jp/)
 - **Second Runner Up:** [Kindred Britain](http://kindred.stanford.edu/)
-- **Votes cast in this category:** 529
 - **Other entrants (alphabetically):**
     - [Aceh Tsunami Archive](http://aceh.mapping.jp/)
     - [Illustrations for Six Degrees of Alexander](https://www.academia.edu/4571447/Six_Degrees_of_Alexander_Social_Network_Analysis_as_a_Tool_for_Ancient_History#1)
@@ -64,7 +61,6 @@ The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not s
 - **Winner:** [Commons In A Box](http://commonsinabox.org/)
 - **First Runner Up:** [Augmented Notes](http://www.augmentednotes.com/)
 - **Second Runner Up:** [UNC Digital Innovation Lab's DH Press](http://dhpress.org/)
-- **Votes cast in this category:** 511
 - **Other entrants (alphabetically):**
     - [Corpus corporum](http://www.mlat.uzh.ch/)
     - [Franken+](http://dh-emopweb.tamu.edu/Franken+/)
@@ -80,7 +76,6 @@ The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not s
 - **Winner:** ["'Psychopower' of Cultural Diplomacy in the Information Age" by Natalia Grincheva](http://uscpublicdiplomacy.org/publications/perspectives/CPDPerspectivesPaper3_2013_Psychopower.pdf)
 - **First Runner Up:** ["Digital Literary Pedagogy: An Experiment in Process-Oriented Pedagogy" by Roger Whitson, Kimon Keramidas, and Amanda Licastro](http://jitp.commons.gc.cuny.edu/digital-literary-pedagogy-an-experiment-in-process-oriented-publishing/)
 - **Second Runner Up:** ["The Digital Humanities Is about Breaking Stuff" by Jesse Stommel](http://www.hybridpedagogy.com/Journal/the-digital-humanities-is-about-breaking-stuff/)
-- **Votes cast in this category:** 673
 - **Other entrants (alphabetically):**
     - ["I'm not going to edit your £10,000 pay-to-open-access-publish monograph series for you" by Melissa Terras ](http://melissaterras.blogspot.co.uk/2013/11/im-not-going-to-edit-your-10000-pay-to.html)
     - ["Just Google It - Digital Research Practices of Humanities Scholars" by Max Kemman, Martijn Kleppe, and Stef Scagliola](http://arxiv.org/abs/1309.2434)
@@ -98,7 +93,6 @@ The winners of the DH Awards 2013 are as follows. Once 'accidental'  (and not s
 - **Winner:** [Our Marathon: The Boston Bombing Digital Archive](http://www.northeastern.edu/marathon)
 - **First Runner Up:** [I ♥ E-Poetry](http://iloveepoetry.com/)
 - **Second Runner Up:** [Texas Manuscript Cultures](http://txmscultures.writingstore.com/)
-- **Votes cast in this category:** 873
 - **Other entrants (alphabetically):**
     - [Ancient Lives](http://ancientlives.org/)
     - [Cymbals Magazine Online](http://cymbalsmagazine.wordpress.com/)
