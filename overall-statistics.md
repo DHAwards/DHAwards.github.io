@@ -1,7 +1,7 @@
 ---
 title: 'DH Awards – Overall Statistics (2012–2025)'
 description: 'Nominations, ballots, gender, countries and professions across every year of the DH Awards, 2012–2025.'
-date: '2026-12-16T00:10:19+00:00'
+date: '2026-12-16T22:27:09+00:00'
 author: James-C
 layout: page
 permalink: /overall-statistics/
@@ -17,23 +17,23 @@ Every DH Awards year publishes its own statistics page. This page puts them all 
 
 ## Headline numbers {#headline-numbers}
 
-Across **14** editions of the DH Awards (2012–2025) the community has cast **32,457 accepted ballots** and made **1,008 accepted nominations**, an average of 2,318 ballots a year. Voting peaked in **2012** with 4,101 ballots and nominations in **2020** with 124; overall **97.6%** of submitted ballots and **75.2%** of submitted nominations were accepted. People took part from **125** countries and territories; 🇺🇸 United States leads both the voting (23% of the 17,628 votes with a country) and the nominations (31% of 1,226).
+Across **14** editions of the DH Awards (2012–2025) the community has cast **32,457 accepted ballots** and made **1,071 accepted nominations**, an average of 2,318 ballots a year. Voting peaked in **2012** with 4,101 ballots and nominations in **2020** with 124; overall **97.6%** of submitted ballots and **74.0%** of submitted nominations were accepted. People took part from **125** countries and territories; 🇺🇸 United States leads both the voting (23% of the 17,628 votes with a country) and the nominations (31% of 1,226).
 
 <div class="dhs-cards" markdown="1">
 
-- 🗳️ **32,457** ballots accepted (28,356 of the 29,065 submitted in the 13 years where both were recorded; 2012 has no submitted figure)
-- 📝 **1,008** nominations accepted, from 1,340 submitted
+- 🗳️ **32,457** ballots accepted, from 33,266 submitted
+- 📝 **1,071** nominations accepted, from 1,448 submitted
 - 📅 **14** editions, 2012–2025
-- 📊 **2,318** accepted ballots a year on average (84 nominations)
+- 📊 **2,318** accepted ballots a year on average (82 nominations)
 - 🏆 **2012** the peak year for ballots (4,101 accepted)
 - 🌟 **2020** the peak year for nominations (124 accepted)
 - ✅ **97.6%** of ballots accepted
-- ✅ **75.2%** of nominations accepted
+- ✅ **74.0%** of nominations accepted
 - 🌍 **125** countries and territories
 
 </div>
 
-Acceptance rates use only the years in which both the submitted and accepted counts were published (ballots: 2013–2025; nominations: 2014–2025).
+Acceptance rates use only the years in which both the submitted and accepted counts were published (ballots: 2012–2025; nominations: 2012 and 2014–2025).
 
 The five most represented countries over all years, with each one’s share of everybody who gave a country (1,226 nominators and 17,628 voters):
 
@@ -67,7 +67,7 @@ The Women and Men rows are not exclusive: someone who ticked both Female and Mal
 
 ## Nominations and ballots {#nominations-and-ballots}
 
-**Ballots** are the headline act: the first year, 2012, with **4,101** accepted ballots, is still the high-water mark (the runner-up is 2017 with 4,069); 1,883 followed in 2025 (46% of the peak). The biggest jump from one year to the next was 2016→2017 (+2,417 ballots) and the biggest fall 2017→2018 (−2,540). **Nominations** have been counted since 2014: 78 accepted that year, a peak of **124** in **2020**, and 120 in 2025. Acceptance is where they differ: ballots are almost always kept (94.9% to 99.4%, lowest in 2020), while nominations are filtered much harder (38.6% to 93.6%, lowest in 2015, when only 54 of 140 submissions were accepted). Not every figure was published every year: the pages give no submitted ballots for 2012, submitted nominations for 2012–2013 and accepted nominations for 2012–2013.
+**Ballots** are the headline act: the first year, 2012, with **4,101** accepted ballots, is still the high-water mark (the runner-up is 2017 with 4,069); 1,883 followed in 2025 (46% of the peak). The biggest jump from one year to the next was 2016→2017 (+2,417 ballots) and the biggest fall 2017→2018 (−2,540). **Nominations** have been counted since 2012: 63 accepted that year, a peak of **124** in **2020**, and 120 in 2025. Acceptance is where they differ: ballots are almost always kept (94.9% to 99.4%, lowest in 2020), while nominations are filtered much harder (38.6% to 93.6%, lowest in 2015, when only 54 of 140 submissions were accepted). Not every figure was published every year: the pages give no submitted or accepted nominations for 2013.
 
 Three small charts show the trend; the table underneath holds every number (blank bars mean the figure was not recorded).
 
@@ -75,11 +75,11 @@ Three small charts show the trend; the table underneath holds every number (blan
 <figure class="dhs-fig">
 <svg class="dhs-chart" viewBox="0 0 420 250" role="img" aria-labelledby="dhs-ch-bal-t dhs-ch-bal-d">
 <title id="dhs-ch-bal-t">Ballots per year</title>
-<desc id="dhs-ch-bal-d">Ballots per year. Ballots submitted: 2013 1,704, 2014 2,162, 2015 1,922, 2016 1,726, 2017 4,130, 2018 1,539, 2019 1,660, 2020 2,553, 2021 2,945, 2022 2,877, 2023 2,355, 2024 1,573, 2025 1,919. Ballots accepted: 2012 4,101, 2013 1,644, 2014 2,117, 2015 1,862, 2016 1,652, 2017 4,069, 2018 1,529, 2019 1,630, 2020 2,424, 2021 2,910, 2022 2,794, 2023 2,320, 2024 1,522, 2025 1,883. The same figures are in the table below.</desc>
+<desc id="dhs-ch-bal-d">Ballots per year. Ballots submitted: 2012 4,201, 2013 1,704, 2014 2,162, 2015 1,922, 2016 1,726, 2017 4,130, 2018 1,539, 2019 1,660, 2020 2,553, 2021 2,945, 2022 2,877, 2023 2,355, 2024 1,573, 2025 1,919. Ballots accepted: 2012 4,101, 2013 1,644, 2014 2,117, 2015 1,862, 2016 1,652, 2017 4,069, 2018 1,529, 2019 1,630, 2020 2,424, 2021 2,910, 2022 2,794, 2023 2,320, 2024 1,522, 2025 1,883. The same figures are in the table below.</desc>
 <rect class="dhs-bal-sub" x="40.0" y="5.0" width="10" height="10" rx="2"/>
 <text class="dhs-leg" x="54.0" y="14.0">Ballots submitted</text>
-<rect class="dhs-bal-acc" x="161.2" y="5.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="175.2" y="14.0">Ballots accepted</text>
+<rect class="dhs-bal-acc" x="178.5" y="5.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="192.5" y="14.0">Ballots accepted</text>
 <line class="dhs-grid" x1="40" y1="226.0" x2="414" y2="226.0"/>
 <text class="dhs-axis" x="35" y="229.5" text-anchor="end">0</text>
 <line class="dhs-grid" x1="40" y1="190.0" x2="414" y2="190.0"/>
@@ -92,6 +92,7 @@ Three small charts show the trend; the table underneath holds every number (blan
 <text class="dhs-axis" x="35" y="85.5" text-anchor="end">4,000</text>
 <line class="dhs-grid" x1="40" y1="46.0" x2="414" y2="46.0"/>
 <text class="dhs-axis" x="35" y="49.5" text-anchor="end">5,000</text>
+<rect class="dhs-bal-sub" x="41.0" y="74.8" width="11.9" height="151.2" rx="1.5"><title>2012: 4,201 ballots submitted</title></rect>
 <rect class="dhs-bal-acc" x="53.9" y="78.4" width="11.9" height="147.6" rx="1.5"><title>2012: 4,101 ballots accepted</title></rect>
 <text class="dhs-axis" x="53.4" y="242" text-anchor="middle">’12</text>
 <rect class="dhs-bal-sub" x="67.7" y="164.7" width="11.9" height="61.3" rx="1.5"><title>2013: 1,704 ballots submitted</title></rect>
@@ -133,18 +134,18 @@ Three small charts show the trend; the table underneath holds every number (blan
 <rect class="dhs-bal-sub" x="388.3" y="156.9" width="11.9" height="69.1" rx="1.5"><title>2025: 1,919 ballots submitted</title></rect>
 <rect class="dhs-bal-acc" x="401.1" y="158.2" width="11.9" height="67.8" rx="1.5"><title>2025: 1,883 ballots accepted</title></rect>
 <text class="dhs-axis" x="400.6" y="242" text-anchor="middle">’25</text>
-<text class="dhs-val" x="47.4" y="74.4" text-anchor="start">4,101</text>
+<text class="dhs-val" x="47.4" y="70.8" text-anchor="start">4,101</text>
 </svg>
 <figcaption>Ballots submitted and accepted each year; the busiest year is labelled.</figcaption>
 </figure>
 <figure class="dhs-fig">
 <svg class="dhs-chart" viewBox="0 0 420 250" role="img" aria-labelledby="dhs-ch-nom-t dhs-ch-nom-d">
 <title id="dhs-ch-nom-t">Nominations per year</title>
-<desc id="dhs-ch-nom-d">Nominations per year. Nominations submitted: 2014 93, 2015 140, 2016 77, 2017 59, 2018 88, 2019 95, 2020 144, 2021 109, 2022 150, 2023 141, 2024 94, 2025 150. Nominations accepted: 2014 78, 2015 54, 2016 47, 2017 48, 2018 59, 2019 76, 2020 124, 2021 97, 2022 113, 2023 104, 2024 88, 2025 120. The same figures are in the table below.</desc>
+<desc id="dhs-ch-nom-d">Nominations per year. Nominations submitted: 2012 108, 2014 93, 2015 140, 2016 77, 2017 59, 2018 88, 2019 95, 2020 144, 2021 109, 2022 150, 2023 141, 2024 94, 2025 150. Nominations accepted: 2012 63, 2014 78, 2015 54, 2016 47, 2017 48, 2018 59, 2019 76, 2020 124, 2021 97, 2022 113, 2023 104, 2024 88, 2025 120. The same figures are in the table below.</desc>
 <rect class="dhs-nom-sub" x="40.0" y="5.0" width="10" height="10" rx="2"/>
 <text class="dhs-leg" x="54.0" y="14.0">Nominations submitted</text>
-<rect class="dhs-nom-acc" x="183.6" y="5.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="197.6" y="14.0">Nominations accepted</text>
+<rect class="dhs-nom-acc" x="204.5" y="5.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="218.5" y="14.0">Nominations accepted</text>
 <line class="dhs-grid" x1="40" y1="226.0" x2="414" y2="226.0"/>
 <text class="dhs-axis" x="35" y="229.5" text-anchor="end">0</text>
 <line class="dhs-grid" x1="40" y1="166.0" x2="414" y2="166.0"/>
@@ -153,6 +154,8 @@ Three small charts show the trend; the table underneath holds every number (blan
 <text class="dhs-axis" x="35" y="109.5" text-anchor="end">100</text>
 <line class="dhs-grid" x1="40" y1="46.0" x2="414" y2="46.0"/>
 <text class="dhs-axis" x="35" y="49.5" text-anchor="end">150</text>
+<rect class="dhs-nom-sub" x="41.0" y="96.4" width="11.9" height="129.6" rx="1.5"><title>2012: 108 nominations submitted</title></rect>
+<rect class="dhs-nom-acc" x="53.9" y="150.4" width="11.9" height="75.6" rx="1.5"><title>2012: 63 nominations accepted</title></rect>
 <text class="dhs-axis" x="53.4" y="242" text-anchor="middle">’12</text>
 <text class="dhs-axis" x="80.1" y="242" text-anchor="middle">’13</text>
 <rect class="dhs-nom-sub" x="94.4" y="114.4" width="11.9" height="111.6" rx="1.5"><title>2014: 93 nominations submitted</title></rect>
@@ -198,11 +201,11 @@ Three small charts show the trend; the table underneath holds every number (blan
 <figure class="dhs-fig">
 <svg class="dhs-chart" viewBox="0 0 420 250" role="img" aria-labelledby="dhs-ch-rate-t dhs-ch-rate-d">
 <title id="dhs-ch-rate-t">Share of submissions accepted</title>
-<desc id="dhs-ch-rate-d">Share of submissions accepted. Ballots: 2013 96.5%, 2014 97.9%, 2015 96.9%, 2016 95.7%, 2017 98.5%, 2018 99.4%, 2019 98.2%, 2020 94.9%, 2021 98.8%, 2022 97.1%, 2023 98.5%, 2024 96.8%, 2025 98.1%. Nominations: 2014 83.9%, 2015 38.6%, 2016 61.0%, 2017 81.4%, 2018 67.0%, 2019 80.0%, 2020 86.1%, 2021 89.0%, 2022 75.3%, 2023 73.8%, 2024 93.6%, 2025 80.0%. The same figures are in the table below.</desc>
+<desc id="dhs-ch-rate-d">Share of submissions accepted. Ballots: 2012 97.6%, 2013 96.5%, 2014 97.9%, 2015 96.9%, 2016 95.7%, 2017 98.5%, 2018 99.4%, 2019 98.2%, 2020 94.9%, 2021 98.8%, 2022 97.1%, 2023 98.5%, 2024 96.8%, 2025 98.1%. Nominations: 2012 58.3%, 2014 83.9%, 2015 38.6%, 2016 61.0%, 2017 81.4%, 2018 67.0%, 2019 80.0%, 2020 86.1%, 2021 89.0%, 2022 75.3%, 2023 73.8%, 2024 93.6%, 2025 80.0%. The same figures are in the table below.</desc>
 <rect class="dhs-bal-acc" x="40.0" y="5.0" width="10" height="10" rx="2"/>
 <text class="dhs-leg" x="54.0" y="14.0">Ballots</text>
-<rect class="dhs-nom-acc" x="105.2" y="5.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="119.2" y="14.0">Nominations</text>
+<rect class="dhs-nom-acc" x="113.5" y="5.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="127.5" y="14.0">Nominations</text>
 <line class="dhs-grid" x1="40" y1="226.0" x2="410" y2="226.0"/>
 <text class="dhs-axis" x="35" y="229.5" text-anchor="end">0%</text>
 <line class="dhs-grid" x1="40" y1="181.0" x2="410" y2="181.0"/>
@@ -227,7 +230,8 @@ Three small charts show the trend; the table underneath holds every number (blan
 <text class="dhs-axis" x="343.9" y="242" text-anchor="middle">’23</text>
 <text class="dhs-axis" x="370.4" y="242" text-anchor="middle">’24</text>
 <text class="dhs-axis" x="396.8" y="242" text-anchor="middle">’25</text>
-<polyline class="dhs-line dhs-lbal" points="79.6,52.3 106.1,49.7 132.5,51.6 158.9,53.7 185.4,48.7 211.8,47.2 238.2,49.3 264.6,55.1 291.1,48.1 317.5,51.2 343.9,48.7 370.4,51.8 396.8,49.4"/>
+<polyline class="dhs-line dhs-lbal" points="53.2,50.3 79.6,52.3 106.1,49.7 132.5,51.6 158.9,53.7 185.4,48.7 211.8,47.2 238.2,49.3 264.6,55.1 291.1,48.1 317.5,51.2 343.9,48.7 370.4,51.8 396.8,49.4"/>
+<circle class="dhs-bal-acc" cx="53.2" cy="50.3" r="3.2"><title>2012: 97.6% ballots</title></circle>
 <circle class="dhs-bal-acc" cx="79.6" cy="52.3" r="3.2"><title>2013: 96.5% ballots</title></circle>
 <circle class="dhs-bal-acc" cx="106.1" cy="49.7" r="3.2"><title>2014: 97.9% ballots</title></circle>
 <circle class="dhs-bal-acc" cx="132.5" cy="51.6" r="3.2"><title>2015: 96.9% ballots</title></circle>
@@ -242,6 +246,7 @@ Three small charts show the trend; the table underneath holds every number (blan
 <circle class="dhs-bal-acc" cx="370.4" cy="51.8" r="3.2"><title>2024: 96.8% ballots</title></circle>
 <circle class="dhs-bal-acc" cx="396.8" cy="49.4" r="3.2"><title>2025: 98.1% ballots</title></circle>
 <polyline class="dhs-line dhs-lnom" points="106.1,75.0 132.5,156.6 158.9,116.1 185.4,79.6 211.8,105.3 238.2,82.0 264.6,71.0 291.1,65.8 317.5,90.4 343.9,93.2 370.4,57.5 396.8,82.0"/>
+<circle class="dhs-nom-acc" cx="53.2" cy="121.0" r="3.2"><title>2012: 58.3% nominations</title></circle>
 <circle class="dhs-nom-acc" cx="106.1" cy="75.0" r="3.2"><title>2014: 83.9% nominations</title></circle>
 <circle class="dhs-nom-acc" cx="132.5" cy="156.6" r="3.2"><title>2015: 38.6% nominations</title></circle>
 <circle class="dhs-nom-acc" cx="158.9" cy="116.1" r="3.2"><title>2016: 61.0% nominations</title></circle>
@@ -259,19 +264,19 @@ Three small charts show the trend; the table underneath holds every number (blan
 </figure>
 </div>
 
-Every figure side by side, with totals. Greyed, empty cells were not recorded; the acceptance rows only use years where both counts exist. The accepted-ballots total includes 2012 (4,101 accepted, no submitted figure recorded), so it is not comparable with the submitted total; over the years with both figures, 28,356 of 29,065 submitted ballots were accepted.
+Every figure side by side, with totals. Greyed, empty cells were not recorded; the acceptance rows only use years where both counts exist.
 
 <!-- table:overview -->
 <div class="dhs-scroll dhs-sticky" markdown="1">
 
 | Measure | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Nominations submitted** |  |  | 93 | 140 | 77 | 59 | 88 | 95 | 144 | 109 | 150 | 141 | 94 | 150 | **1,340** |
-| **Nominations accepted** |  |  | 78 | 54 | 47 | 48 | 59 | 76 | 124 | 97 | 113 | 104 | 88 | 120 | **1,008** |
-| **Ballots submitted** |  | 1,704 | 2,162 | 1,922 | 1,726 | 4,130 | 1,539 | 1,660 | 2,553 | 2,945 | 2,877 | 2,355 | 1,573 | 1,919 | **29,065** |
+| **Nominations submitted** | 108 |  | 93 | 140 | 77 | 59 | 88 | 95 | 144 | 109 | 150 | 141 | 94 | 150 | **1,448** |
+| **Nominations accepted** | 63 |  | 78 | 54 | 47 | 48 | 59 | 76 | 124 | 97 | 113 | 104 | 88 | 120 | **1,071** |
+| **Ballots submitted** | 4,201 | 1,704 | 2,162 | 1,922 | 1,726 | 4,130 | 1,539 | 1,660 | 2,553 | 2,945 | 2,877 | 2,355 | 1,573 | 1,919 | **33,266** |
 | **Ballots accepted** | 4,101 | 1,644 | 2,117 | 1,862 | 1,652 | 4,069 | 1,529 | 1,630 | 2,424 | 2,910 | 2,794 | 2,320 | 1,522 | 1,883 | **32,457** |
-| Nominations accepted (%) |  |  | 83.9% | 38.6% | 61.0% | 81.4% | 67.0% | 80.0% | 86.1% | 89.0% | 75.3% | 73.8% | 93.6% | 80.0% | **75.2%** |
-| Ballots accepted (%) |  | 96.5% | 97.9% | 96.9% | 95.7% | 98.5% | 99.4% | 98.2% | 94.9% | 98.8% | 97.1% | 98.5% | 96.8% | 98.1% | **97.6%** |
+| Nominations accepted (%) | 58.3% |  | 83.9% | 38.6% | 61.0% | 81.4% | 67.0% | 80.0% | 86.1% | 89.0% | 75.3% | 73.8% | 93.6% | 80.0% | **74.0%** |
+| Ballots accepted (%) | 97.6% | 96.5% | 97.9% | 96.9% | 95.7% | 98.5% | 99.4% | 98.2% | 94.9% | 98.8% | 97.1% | 98.5% | 96.8% | 98.1% | **97.6%** |
 
 </div>
 
@@ -638,16 +643,16 @@ Year by year, the share of each group (each column adds up to 100% of that year�
 <text class="dhs-axis" x="399.6" y="233" text-anchor="middle">’25</text>
 <rect class="dhs-c1" x="40.0" y="245.0" width="10" height="10" rx="2"/>
 <text class="dhs-leg" x="54.0" y="254.0">Female</text>
-<rect class="dhs-c2" x="99.6" y="245.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="113.6" y="254.0">Male</text>
-<rect class="dhs-c3" x="148.0" y="245.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="162.0" y="254.0">Non-binary</text>
-<rect class="dhs-c4" x="230.0" y="245.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="244.0" y="254.0">Other single identities</text>
-<rect class="dhs-c5" x="40.0" y="260.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="54.0" y="269.0">More than one selected</text>
-<rect class="dhs-c6" x="189.2" y="260.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="203.2" y="269.0">Did not answer</text>
+<rect class="dhs-c2" x="107.0" y="245.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="121.0" y="254.0">Male</text>
+<rect class="dhs-c3" x="161.0" y="245.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="175.0" y="254.0">Non-binary</text>
+<rect class="dhs-c4" x="40.0" y="260.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="54.0" y="269.0">Other single identities</text>
+<rect class="dhs-c5" x="217.5" y="260.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="231.5" y="269.0">More than one selected</text>
+<rect class="dhs-c6" x="40.0" y="275.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="54.0" y="284.0">Did not answer</text>
 </svg>
 <figcaption>Voting: share of answers by group.</figcaption>
 </figure>
@@ -737,16 +742,16 @@ Year by year, the share of each group (each column adds up to 100% of that year�
 <text class="dhs-axis" x="399.6" y="233" text-anchor="middle">’25</text>
 <rect class="dhs-c1" x="40.0" y="245.0" width="10" height="10" rx="2"/>
 <text class="dhs-leg" x="54.0" y="254.0">Female</text>
-<rect class="dhs-c2" x="99.6" y="245.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="113.6" y="254.0">Male</text>
-<rect class="dhs-c3" x="148.0" y="245.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="162.0" y="254.0">Non-binary</text>
-<rect class="dhs-c4" x="230.0" y="245.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="244.0" y="254.0">Other single identities</text>
-<rect class="dhs-c5" x="40.0" y="260.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="54.0" y="269.0">More than one selected</text>
-<rect class="dhs-c6" x="189.2" y="260.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="203.2" y="269.0">Did not answer</text>
+<rect class="dhs-c2" x="107.0" y="245.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="121.0" y="254.0">Male</text>
+<rect class="dhs-c3" x="161.0" y="245.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="175.0" y="254.0">Non-binary</text>
+<rect class="dhs-c4" x="40.0" y="260.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="54.0" y="269.0">Other single identities</text>
+<rect class="dhs-c5" x="217.5" y="260.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="231.5" y="269.0">More than one selected</text>
+<rect class="dhs-c6" x="40.0" y="275.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="54.0" y="284.0">Did not answer</text>
 </svg>
 <figcaption>Nominating: share of answers by group (small numbers, so lumpy).</figcaption>
 </figure>
@@ -811,8 +816,8 @@ Taken together, **125 countries and territories** are represented between 2013 a
 <desc id="dhs-ch-cty-d">Countries represented per year. Countries with a nominator: 2013 18, 2014 19, 2015 19, 2016 17, 2017 18, 2018 18, 2019 22, 2020 23, 2021 25, 2022 25, 2023 28, 2024 22, 2025 24. Countries with a voter: 2013 41, 2014 51, 2015 52, 2016 50, 2017 65, 2018 47, 2019 49, 2020 48, 2021 71, 2022 56, 2023 60, 2024 47, 2025 51. The same figures are in the table below.</desc>
 <rect class="dhs-nom-acc" x="40.0" y="5.0" width="10" height="10" rx="2"/>
 <text class="dhs-leg" x="54.0" y="14.0">Countries with a nominator</text>
-<rect class="dhs-bal-acc" x="211.6" y="5.0" width="10" height="10" rx="2"/>
-<text class="dhs-leg" x="225.6" y="14.0">Countries with a voter</text>
+<rect class="dhs-bal-acc" x="237.0" y="5.0" width="10" height="10" rx="2"/>
+<text class="dhs-leg" x="251.0" y="14.0">Countries with a voter</text>
 <line class="dhs-grid" x1="40" y1="226.0" x2="414" y2="226.0"/>
 <text class="dhs-axis" x="35" y="229.5" text-anchor="end">0</text>
 <line class="dhs-grid" x1="40" y1="181.0" x2="414" y2="181.0"/>
