@@ -1,7 +1,7 @@
 ---
 title: 'DH Awards – Overall Statistics (2012–2025)'
 description: 'Nominations, ballots, gender, countries and professions across every year of the DH Awards, 2012–2025.'
-date: '2026-12-16T22:54:07+00:00'
+date: '2026-12-17T11:26:16+00:00'
 author: James-C
 layout: page
 permalink: /overall-statistics/
@@ -1091,11 +1091,11 @@ One row per country, one pair of columns per year (nominations, then voting) and
 </table>
 </div>
 
-**Notes.** Country names and codes are the ISO 3166-1 ones used on the yearly pages; the name shown is the most recent one. Heat shading is relative to the busiest cell of each kind. No subdivision codes (such as GB-ENG) occur in the data at the moment; if one does, it is added to its parent country and listed here. “Other / unspecified” collects the label OTHER and any blank or unrecognised label (years: 2019 and 2021).
+**Notes.** Country names and codes are the ISO 3166-1 ones used on the yearly pages; the name shown is the most recent one. Heat shading is relative to the busiest cell of each kind. We have normalised any subdivision codes (such as GB-SCT) to its parent country and listed here. Sorry if that squashes identities in the process of normalisation. “Other / unspecified” collects the label OTHER and any unrecognised label (years: 2019 and 2021).
 
 ## Professions {#professions}
 
-Since 2020 the form has also asked what job people do. There are no counts: the answers are too varied, so each year has a word cloud for nominators and one for voters (12 images over 6 years), where bigger words were typed by more people. As the 2025 page explains: “In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a truly normalised list isn't useful, but some basic orthographic tidying has been undertaken, so a word cloud shows some predictable professions leading significantly. The comparison is case insensitive and removing all punctuation.”
+Since 2020 the form has also asked what job people do as free text (but asked to give a single word). There are no counts: the answers are too varied, and lightly normalised before generating a word cloud for nominators and one for voters (12 images over 6 years), where bigger words were typed by more people. As the 2025 page explains: “In the optional demographic questions we ask what type of job people have. This has been to see what constituencies are most involved in DH Awards. There is so much individual variation that a truly normalised list isn't useful, but some basic orthographic tidying has been undertaken, so a word cloud shows some predictable professions leading significantly. The comparison is case insensitive and removing all punctuation.”
 
 Click a picture to see it larger in a pop-up (Esc closes it). Without JavaScript the picture is a plain link to the full-size file.
 
@@ -1112,3 +1112,5 @@ Click a picture to see it larger in a pop-up (Esc closes it). Without JavaScript
 ---
 
 *This page is generated from the yearly statistics pages. Counts are plain tallies of the optional questions, so they describe the people who chose to answer, not everyone who took part.*
+
+**If you make any use of these statistics please [contact](/contact/) us.**
