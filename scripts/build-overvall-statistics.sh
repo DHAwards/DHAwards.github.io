@@ -850,7 +850,7 @@ def render_page():
     src_links = ' · '.join('[%d](/dhawards%d/statistics/)' % (y, y) for y in sorted(BY))
     add('Every DH Awards year publishes its own statistics page. This page puts them all side by side, so you can see how the '
         'awards have grown and who has taken part. Every figure and sentence below is calculated from those pages '
-        '(%s) and is rebuilt whenever a new year is added. NOTE: This page is constructed entirely using AI and could contain errors. Please consult the individual statistics pages (manually created) or contact us if you want to use the data in other ways.' % src_links)
+        '(%s) and is rebuilt whenever a new year is added.' % src_links)
     add('')
     add('**Jump to:** [Headline numbers](#headline-numbers) · [Nominations and ballots](#nominations-and-ballots) · '
         '[Gender](#gender) · [Countries](#countries) · [Professions](#professions)')
@@ -1244,6 +1244,8 @@ def render_page():
     add('---')
     add('')
     add('*This page is generated from the yearly statistics pages. Counts are plain tallies of the optional questions, so they describe the people who chose to answer, not everyone who took part.*')
+    add('')
+    add('**NOTE:** This page is constructed by a script partly created using AI and thus could contain errors. Please consult the individual statistics pages or contact us if you want to use the data in other ways.')
     add('')
     add('**If you make any use of these statistics please [contact](/contact/) us.**')
     return '\n'.join(md) + '\n'

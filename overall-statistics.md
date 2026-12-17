@@ -1,7 +1,7 @@
 ---
 title: 'DH Awards – Overall Statistics (2012–2025)'
 description: 'Nominations, ballots, gender, countries and professions across every year of the DH Awards, 2012–2025.'
-date: '2026-12-17T11:26:16+00:00'
+date: '2026-12-17T11:36:04+00:00'
 author: James-C
 layout: page
 permalink: /overall-statistics/
@@ -11,7 +11,7 @@ permalink: /overall-statistics/
 <script src="{{ '/assets/overall-statistics.js' | relative_url }}?v=381a9522" defer></script>
 <div class="dhs-root"></div>
 
-Every DH Awards year publishes its own statistics page. This page puts them all side by side, so you can see how the awards have grown and who has taken part. Every figure and sentence below is calculated from those pages ([2012](/dhawards2012/statistics/) · [2013](/dhawards2013/statistics/) · [2014](/dhawards2014/statistics/) · [2015](/dhawards2015/statistics/) · [2016](/dhawards2016/statistics/) · [2017](/dhawards2017/statistics/) · [2018](/dhawards2018/statistics/) · [2019](/dhawards2019/statistics/) · [2020](/dhawards2020/statistics/) · [2021](/dhawards2021/statistics/) · [2022](/dhawards2022/statistics/) · [2023](/dhawards2023/statistics/) · [2024](/dhawards2024/statistics/) · [2025](/dhawards2025/statistics/)) and is rebuilt whenever a new year is added. NOTE: This page is constructed entirely using AI and could contain errors. Please consult the individual statistics pages (manually created) or contact us if you want to use the data in other ways.
+Every DH Awards year publishes its own statistics page. This page puts them all side by side, so you can see how the awards have grown and who has taken part. Every figure and sentence below is calculated from those pages ([2012](/dhawards2012/statistics/) · [2013](/dhawards2013/statistics/) · [2014](/dhawards2014/statistics/) · [2015](/dhawards2015/statistics/) · [2016](/dhawards2016/statistics/) · [2017](/dhawards2017/statistics/) · [2018](/dhawards2018/statistics/) · [2019](/dhawards2019/statistics/) · [2020](/dhawards2020/statistics/) · [2021](/dhawards2021/statistics/) · [2022](/dhawards2022/statistics/) · [2023](/dhawards2023/statistics/) · [2024](/dhawards2024/statistics/) · [2025](/dhawards2025/statistics/)) and is rebuilt whenever a new year is added.
 
 **Jump to:** [Headline numbers](#headline-numbers) · [Nominations and ballots](#nominations-and-ballots) · [Gender](#gender) · [Countries](#countries) · [Professions](#professions)
 
@@ -1112,5 +1112,7 @@ Click a picture to see it larger in a pop-up (Esc closes it). Without JavaScript
 ---
 
 *This page is generated from the yearly statistics pages. Counts are plain tallies of the optional questions, so they describe the people who chose to answer, not everyone who took part.*
+
+**NOTE:** This page is constructed by a script partly created using AI and thus could contain errors. Please consult the individual statistics pages or contact us if you want to use the data in other ways.
 
 **If you make any use of these statistics please [contact](/contact/) us.**
