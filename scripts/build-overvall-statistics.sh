@@ -1132,9 +1132,8 @@ def render_page():
     add('- **Other single identities**: any other single label (%s).' % (', '.join(other_lab) if other_lab else 'none yet'))
     add('- **More than one selected**: the label contains a comma, such as “Agender, Male” – %d different '
         'combinations so far.' % len(groups['multi']))
-    add('- **Did not answer**: “Not Answered”, or “I do not wish to answer (…)” on its own. (Note: this does not usually include people who just did not answer, but those who chose to answer with this value.)')
-    add('- **Women / men, any mention**: every label that names Female (or Male), alone or in a combination with other values, counts for that gender '
-        'as well as for its other identities; the denominator is everyone who gave an answer other than “did not answer”.')
+    add('- **Did not answer**: “Not Answered”, or “I do not wish to answer (…)” on its own. (**Note:** this does not usually include people who just did not answer, but those who chose to answer with this value.)')
+    add('- **Women / men, any mention**: every label that names Female (or Male), alone or in a combination with other values, counts for that gender as well as for its other identities; the denominator is everyone who gave an answer other than “did not answer”.')
     add('')
     # comparability
     cn = []
@@ -1245,7 +1244,7 @@ def render_page():
     add('')
     add('*This page is generated from the yearly statistics pages. Counts are plain tallies of the optional questions, so they describe the people who chose to answer, not everyone who took part.*')
     add('')
-    add('**NOTE:** This page is constructed by a script partly created using AI and thus could contain errors. Please consult the individual statistics pages or contact us if you want to use the data in other ways.')
+    add('**Note:** This page is constructed by a script partly created using AI and thus could contain errors. Please consult the individual statistics pages or contact us if you want to use the data in other ways.')
     add('')
     add('**If you make any use of these statistics please [contact](/contact/) us.**')
     return '\n'.join(md) + '\n'
@@ -1355,7 +1354,7 @@ def country_prose():
 
 def country_notes():
     n = []
-    n.append('**Notes.** Country names and codes are the ISO 3166-1 ones used on the yearly pages; the name shown is the most recent '
+    n.append('**Note:** Country names and codes are the ISO 3166-1 ones used on the yearly pages; the name shown is the most recent '
              'one. Heat shading is relative to the busiest cell of each kind.')
     if FOLDS:
         by_parent = collections.defaultdict(list)
@@ -1979,7 +1978,7 @@ def main():
     for w in WARNINGS:
         print('  warning: ' + w)
     for n in NOTES:
-        print('  note: ' + n)
+        print('  **Note:** ' + n)
     if not WARNINGS and not NOTES:
         print('  none')
     if OTHER_KEY in CTY:
