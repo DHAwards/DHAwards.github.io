@@ -113,6 +113,8 @@
 - title: "Archive"
   url: "/archive/"
   children:
+    - title: "Overall Statistics"
+      url: "/overall-statistics/"
     - title: "2025"
       url: "/dhawards2025/"
       children:
